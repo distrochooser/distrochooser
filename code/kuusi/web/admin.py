@@ -52,6 +52,7 @@ from web.models import (
     Violation,
     Stats,
     Click,
+    ResultListFilterConfigWidget,
 )
 
 from django.utils.timezone import now
@@ -307,6 +308,7 @@ class FacetteAssignmentAdmin(admin.ModelAdmin):
         (ResultShareWidget,),
         (ResultListWidget,),
         (SessionVersionWidget,),
+        (ResultListFilterConfigWidget,),
         (FacetteAssignment, FacetteAssignmentAdmin),
         (PageMarking,),
         (Feedback,),

@@ -439,7 +439,7 @@ class WidgetViewSet(ListModelMixin, GenericViewSet):
                         FeedbackWidgetSerializer,
                         MetaFilterWidgetSerializer,
                         OldVersionWidgetSerializer,
-                        ResultListFilterConfigWidget,
+                        ResultListFilterConfigWidgetSerializer,
                     ],
                     component_name="MetaWidget",
                     resource_type_field_name="widget_type",
