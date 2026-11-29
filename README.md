@@ -15,7 +15,7 @@ The Distrochooser is a service to help Linux beginners to orientate. The service
 ## Versions
 
 |Instance|Branch|Version|Remarks
-|--|--|--|
+|--|--|--|--|
 |distrochooser.de|`main`|6.x|current|
 |old.distrochooser.de|`viisi`|5.x|legacy version, EOL january 2027|
 |offline|`nuxt`|4.x|offline|
