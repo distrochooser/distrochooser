@@ -69,6 +69,7 @@ class Session(models.Model):
         CONTACT = "CONTACT", "Contact"
         PRIVACY = "PRIVACY", "Privacy"
         OUTGOING = "OUTGOING", "Outgoing link"
+        UNKNOWN = "UNKNOWN", "Unknown"
 
     entry_point = models.CharField(
         max_length=10,

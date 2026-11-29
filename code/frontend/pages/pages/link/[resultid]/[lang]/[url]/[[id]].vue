@@ -34,9 +34,7 @@ along with this program.  If not, see <http://www.gnu.org/licenses/>.
     </div>
 </template>
 <script setup lang="ts">
-import { computed, onMounted } from 'vue';
-import { useSessionStore } from '../../../../../states/session';
-import { EntryPointEnum } from '../../../../../sdk';
+import { computed } from 'vue';
 import { useRoute } from 'vue-router';
 
 declare module 'nuxt/app' {
@@ -49,27 +47,17 @@ definePageMeta({
     layout: 'page',
 })
 
-const sessionStore = useSessionStore()
 
 const router = useRoute();
-const lang: string = router.params.lang as string;
 const url: string = router.params.url as string;
+const resultId: string = router.params.resultid as string;
 const id: string = router.params.id as string;
-onMounted(async () => {
-    if (sessionStore.session == null) {
-        // FIXME: This session is _not_ the session the user comes from.
-        await sessionStore.createSession(lang, EntryPointEnum.Outgoing);
-    }
-});
-
-
 const basePath = useRuntimeConfig().public.basePath
 const decodedUrl = computed(() => decodeURI(atob(url)))
 const handleClick = async (e: MouseEvent) => {
     e.preventDefault();
-    const sessionId = sessionStore.session.id
     if (id) {
-        const target = basePath + "/out/" + sessionId.toString() + "/" + id.toString() + "/WEBSITE/"
+        const target = basePath + "/out/" + resultId + "/" + id.toString() + "/WEBSITE/"
         await fetch(target)
     }
 

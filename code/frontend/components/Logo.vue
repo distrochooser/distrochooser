@@ -16,17 +16,11 @@ You should have received a copy of the GNU Affero General Public License
 along with this program.  If not, see <http://www.gnu.org/licenses/>.
 -->
 <template>
-    <NuxtLink class="d-none d-xl-block" v-if="store.session && router.path.startsWith('/pages')"
-        :to="'/' + store.session.languageCode">
+    <NuxtLink class="d-none d-xl-block" :to="'/' + store.session.languageCode" v-if="store.session">
         <NuxtImg :src="store.session.meta['logo']" loading="lazy" />
     </NuxtLink>
-    <a class="mt-3 d-none d-xl-block" v-else-if="store.session && !router.path.startsWith('/pages')" href="#"
-        v-on:click="store.selectPage(-1)">
-        <NuxtImg :src="store.session.meta['logo']" loading="lazy" />
-    </a>
 </template>
 <script setup>
 import { useSessionStore } from "../states/session";
 const store = useSessionStore();
-const router = useRoute();
 </script>

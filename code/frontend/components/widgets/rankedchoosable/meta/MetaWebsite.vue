@@ -34,5 +34,5 @@ interface FlagProps {
 
 const props = defineProps<FlagProps>();
 const store = useSessionStore();
-const url = getExternalLink(store.session.baseUrl, store.session.languageCode, "noprefix", props.website, true) + "/" + props.id
+const url = getExternalLink(store.session.baseUrl, store.session.resultId, store.session.languageCode, "noprefix", props.website, true) + "/" + props.id
 </script>

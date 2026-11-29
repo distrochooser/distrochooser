@@ -52,9 +52,11 @@ import HardSessionFail from '../components/HardSessionFail.vue';
 const sessionStore = useSessionStore();
 const router = useRoute();
 const lang: string = router.params.lang as string;
+/** Use the injected meta entry point of the pages acutally using this layout */
+const entryPoint: EntryPointEnum = router.meta["entryPoint"] || EntryPointEnum.Unknown
 onMounted(async () => {
     if (sessionStore.session == null) {
-        await sessionStore.createSession(lang, EntryPointEnum.Contact);
+        await sessionStore.createSession(lang, entryPoint);
     }
 });
 </script>

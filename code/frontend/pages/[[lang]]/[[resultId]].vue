@@ -80,7 +80,6 @@ import HardSessionFail from "../../components/HardSessionFail.vue";
 const { start, finish } = useLoadingIndicator()
 const router = useRoute();
 const lang: string = router.params.lang as string;
-
 const id: string | null = (router.params.resultId as string) ?? null;
 
 const sessionStore = useSessionStore();
@@ -92,7 +91,9 @@ onMounted(async () => {
       replace: true,
     });
   } else {
-    await sessionStore.createSession(lang, EntryPointEnum.Startpage, id);
+    if (!sessionStore.session) {
+      await sessionStore.createSession(lang, EntryPointEnum.Startpage, id);
+    }
     if (sessionStore.session) {
       setTimeout(() => {
         sessionStore.containerVisible = document.querySelector("#ad-slot-1").getBoundingClientRect().height > 0

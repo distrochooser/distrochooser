@@ -25,14 +25,13 @@ logger = getLogger("root")
 
 
 def route_outgoing(
-    request: WebHttpRequest, session_id: int, id: int, property: str
+    request: WebHttpRequest, result_id: string, id: int, property: str
 ) -> HttpResponse:
     got = Choosable.objects.filter(pk=id)
-    sessions = Session.objects.filter(pk=session_id)
+    session = Session.get(result_id)
     property = property.upper()
-    if got.exists() and sessions.exists():
+    if session:
         choosable: Choosable = got.first()
-        session: Session = sessions.first()
         if property not in choosable.meta:
             raise Http404()
         else:

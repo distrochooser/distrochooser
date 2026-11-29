@@ -16,12 +16,12 @@ You should have received a copy of the GNU Affero General Public License
 along with this program.  If not, see <http://www.gnu.org/licenses/>.
 */
 
-export const getExternalLink = (baseUrl: string, languageCode: string, choosableName: string, source: string, addPage: boolean) => {
+export const getExternalLink = (baseUrl: string, resultId: string, languageCode: string, choosableName: string, source: string, addPage: boolean) => {
   const needle = choosableName + ";"
   const inputUrl = source.indexOf(needle) !== -1 ? source.replace(needle, "") : source;
   if (addPage) {
     const base = new URL(baseUrl)
-    return new URL("/pages/link/" + languageCode + "/" + encodeSourceForPage(inputUrl), base)
+    return new URL("/pages/link/" + resultId + "/" + languageCode + "/" + encodeSourceForPage(inputUrl), base)
   }
   return new URL(inputUrl)
 }

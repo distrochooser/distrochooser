@@ -304,6 +304,7 @@ export const useSessionStore = defineStore('websiteStore', {
             })
         },
         async createSession(lang: string, entryPoint: EntryPointEnum, resultId?: string) {
+            console.debug("Creating new session")
             this.isLoading = true;
             const userAgent = window.navigator.userAgent
             const referrer = document.referrer

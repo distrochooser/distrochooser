@@ -87,9 +87,7 @@ urlpatterns = (
             SpectacularSwaggerView.as_view(url_name="schema"),
             name="swagger-ui",
         ),
-        path(
-            "out/<session_id>/<id>/<property>/", route_outgoing, name="route_outgoing"
-        ),
+        path("out/<result_id>/<id>/<property>/", route_outgoing, name="route_outgoing"),
         path(f"admin", admin.site.urls),
         path("ping", route_pong, name="route_pong"),
     ]

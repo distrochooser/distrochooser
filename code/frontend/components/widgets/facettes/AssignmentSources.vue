@@ -17,10 +17,11 @@ along with this program.  If not, see <http://www.gnu.org/licenses/>.
 -->
 <template>
     <a class="assignment-source ms-1" v-for="(source, source_key) in sources" :key="source_key"
-        :title="getExternalLink(store.session.baseUrl, store.session.languageCode, choosableIdentifier, source, false).toString()"
+        :title="getExternalLink(store.session.baseUrl, store.session.resultId, store.session.languageCode, choosableIdentifier, source, false).toString()"
         target="_blank"
-        :href="getExternalLink(store.session.baseUrl, store.session.languageCode, choosableIdentifier, source, true).toString()">[{{
-            getExternalLink(store.session.baseUrl, store.session.languageCode, choosableIdentifier, source,
+        :href="getExternalLink(store.session.baseUrl, store.session.resultId, store.session.languageCode, choosableIdentifier, source, true).toString()">[{{
+            getExternalLink(store.session.baseUrl, store.session.resultId, store.session.languageCode, choosableIdentifier,
+                source,
                 false).hostname }}]</a>
 </template>
 <script setup lang="ts">
