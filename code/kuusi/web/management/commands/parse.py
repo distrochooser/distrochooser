@@ -83,7 +83,11 @@ class Command(BaseCommand):
         Page.objects.all().delete()
         Widget.objects.all().delete()
         # Versions are bound to results and sessions -> do "light" recreation only
-        new_versions = create_version(self.get_or_default, parsed_toml["version"])
+        new_versions = (
+            create_version(self.get_or_default, parsed_toml["version"])
+            if "version" in parsed_toml
+            else []
+        )
         new_pages = create_pages(self.get_or_default, parsed_toml["page"])
         new_widgets = create_widgets(self.get_or_default, parsed_toml["widget"])
 

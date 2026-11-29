@@ -68,36 +68,41 @@ def create_widgets(
             raise Exception(f"Key of widget type not found: {key}")
 
     for key, widget_class in key_map.items():
-        elements = haystack[key]
-        for catalogue_id, properties in elements.items():
-            new_widget: Widget = widget_class(
-                catalogue_id=catalogue_id,
-                row=get_or_default("row", properties),
-                col=get_or_default("col", properties),
-                width=get_or_default("width", properties),
-            )
+        if key in haystack:
+            elements = haystack[key]
+            for catalogue_id, properties in elements.items():
+                new_widget: Widget = widget_class(
+                    catalogue_id=catalogue_id,
+                    row=get_or_default("row", properties),
+                    col=get_or_default("col", properties),
+                    width=get_or_default("width", properties),
+                )
 
-            new_widget.save()
-            pages = properties["pages"]
-            page_catalogue_id: str
-            for page_catalogue_id in pages:
-                new_widget.pages.add(Page.objects.get(catalogue_id=page_catalogue_id))
+                new_widget.save()
+                pages = properties["pages"]
+                page_catalogue_id: str
+                for page_catalogue_id in pages:
+                    new_widget.pages.add(
+                        Page.objects.get(catalogue_id=page_catalogue_id)
+                    )
 
-            if key in prop_map:
-                for prop_key, value in prop_map[key].items():
-                    # TODO: Make this assignment more variable (especially for List[Type] szenarios). Currently, it is only possible to premap atomic types
-                    if value in [str, int, float]:
-                        new_widget.__setattr__(prop_key, properties[prop_key])
-                    elif value == MetaFilterWidgetStructure:
-                        structure = MetaFilterWidgetStructure(properties[prop_key], -1)
-                        structure.parse()
-                        new_widget.__setattr__(prop_key, structure.stringify())
-                    else:
-                        raise NotImplementedError()
-            print(
-                f"Created new widget {new_widget.catalogue_id} (Type={new_widget.widget_type}, Row={new_widget.row}, Col={new_widget.col})"
-            )
-            new_widget.save()
-            got.append(new_widget)
+                if key in prop_map:
+                    for prop_key, value in prop_map[key].items():
+                        # TODO: Make this assignment more variable (especially for List[Type] szenarios). Currently, it is only possible to premap atomic types
+                        if value in [str, int, float]:
+                            new_widget.__setattr__(prop_key, properties[prop_key])
+                        elif value == MetaFilterWidgetStructure:
+                            structure = MetaFilterWidgetStructure(
+                                properties[prop_key], -1
+                            )
+                            structure.parse()
+                            new_widget.__setattr__(prop_key, structure.stringify())
+                        else:
+                            raise NotImplementedError()
+                print(
+                    f"Created new widget {new_widget.catalogue_id} (Type={new_widget.widget_type}, Row={new_widget.row}, Col={new_widget.col})"
+                )
+                new_widget.save()
+                got.append(new_widget)
 
     return got
