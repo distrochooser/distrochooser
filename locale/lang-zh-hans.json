@@ -89,6 +89,7 @@
     "fedora-dnf-countme-description": "系统在更新软件包时会传输安装年龄的信息",
     "feedback_description": "给你反馈，帮助这个项目吧！",
     "feedback_is_bug": "我的反馈涉及一个bug。",
+    "filter_hides_choosables": "你决定隐藏没有正向匹配的 Linux 发行版",
     "free-software-unfree-per-default-facette-license-open-source-description": "默认安装闭源程序$",
     "free-software-unfree-per-default-facette-proprietary-okay-when-working-description": "默认安装闭源程序$",
     "free-userselection-facette-license-open-source-description": "是否使用免费软件取决于用户的选择$",
@@ -129,6 +130,7 @@
     "imprint_disclaimer_title": "免责声明$",
     "imprint_title": "版权声明$",
     "in_translation_mode": "帮助翻译此服务！$",
+    "include_hidden_choosables": "将这些 Linux 发行版添加到列表中",
     "init-page-help": "Linux 发行版使用软件组件来启动整个系统。一些用户批评这里使用 'systemd'，因为它还接管了启动过程之外的许多功能。",
     "init-page-text": "应该使用哪些 init 系统？",
     "init-page-title": "初始化进程",
@@ -172,6 +174,7 @@
     "mate-default-description": "标准桌面环境是“MATE”。",
     "maybe-not-for-beginner-facette-no-linux-contact-description": "不适合初学者$",
     "mint-description": "Linux Mint 是一款基于 Ubuntu 的 Linux 发行版，预装了专有组件，例如多媒体编解码器$",
+    "most_clicks_this_month": "本月点击最多",
     "motd-parameters-description": "为了在 'motd' 工具中显示新闻，请求中会提交技术参数",
     "must_have_positive_match": "仅包含至少有一个匹配项的Linux发行版",
     "must_match_language": "发行版必须与语言匹配问卷调查$",
@@ -278,6 +281,7 @@
     "selection-by-user-facette-commandline-setup-description": "预安装程序的范围由用户决定$",
     "share_my_result": "分享您的成果！$",
     "ships-systemd-but-disabled-facette-no-systemd-description": "Systemd 已发布，但默认禁用$",
+    "show_importance_options": "显示每项答案的权重选项",
     "simplified-description": "简化版本$",
     "slow-release-model-facette-prefer-stable-description": "可用的软件版本可能比供应商提供的最新版本旧$",
     "software-admin-answer-console-description": "我希望主要使用终端命令安装软件$",
@@ -354,8 +358,5 @@
     "years_old": "岁",
     "zorin-pro-description": "有一个名为“Zorin Pro”的变体，它提供额外的用户界面布局和技术支持。",
     "zorinos-census-description": "如果未在安装过程中卸载或排除，工具 'zorin-os-census' 将会向制造商服务器发送 ping 以进行统计目的。",
-    "zorinos-description": "Zorin OS 是一款面向初学者的 Linux 发行版，拥有类似 Windows 的用户界面$",
-    "filter_hides_choosables": "你决定隐藏没有正向匹配的 Linux 发行版",
-    "include_hidden_choosables": "将这些 Linux 发行版添加到列表中",
-    "most_clicks_this_month": "本月点击最多"
+    "zorinos-description": "Zorin OS 是一款面向初学者的 Linux 发行版，拥有类似 Windows 的用户界面$"
 }

@@ -89,6 +89,7 @@
     "fedora-dnf-countme-description": "Systemet överför information om installationsålder när paketen uppdateras",
     "feedback_description": "Hjälp projektet genom att ge feedback!",
     "feedback_is_bug": "Min feedback avser en bugg.",
+    "filter_hides_choosables": "Du har bestämt dig för att dölja Linux-distributioner utan positiv match",
     "free-software-unfree-per-default-facette-license-open-source-description": "Program med stängd källkod installeras som standard",
     "free-software-unfree-per-default-facette-proprietary-okay-when-working-description": "Program med stängd källkod installeras som standard",
     "free-userselection-facette-license-open-source-description": "Användning av fri programvara beror på användarens val",
@@ -129,6 +130,7 @@
     "imprint_disclaimer_title": "Ansvarsfriskrivning",
     "imprint_title": "Avtryck",
     "in_translation_mode": "Hjälp till att använda översättningstjänsten!",
+    "include_hidden_choosables": "Lägg till dessa Linux-distributioner i listan",
     "init-page-help": "Linux-distributioner använder en mjukvarukomponent för att starta hela systemet. Vissa användare kritiserar användningen av 'systemd' här, eftersom det också tar över funktioner utanför uppstartsprocessen.",
     "init-page-text": "Vilka init-system ska användas?",
     "init-page-title": "Init-process",
@@ -172,6 +174,7 @@
     "mate-default-description": "Standarddatorgränssnittet är 'MATE'.",
     "maybe-not-for-beginner-facette-no-linux-contact-description": "Inte lämplig för nybörjare",
     "mint-description": "Linux Mint är en Ubuntu-baserad distribution med förinstallerade proprietära komponenter, till exempel multimedia-codec.",
+    "most_clicks_this_month": "Mest klickat i månaden",
     "motd-parameters-description": "För att visa nyheter i verktyget 'motd' skickas tekniska parametrar i begäran",
     "must_have_positive_match": "Inkludera endast Linux-distributioner med minst en positiv match",
     "must_match_language": "Linuxdistributionen måste matcha språket i frågeformuläret",
@@ -278,6 +281,7 @@
     "selection-by-user-facette-commandline-setup-description": "Omfattningen av förinstallerade program bestäms av användaren",
     "share_my_result": "Dela ditt resultat!",
     "ships-systemd-but-disabled-facette-no-systemd-description": "Systemd levereras, men inaktiverat som standard",
+    "show_importance_options": "Visa viktningalternativ per svar",
     "simplified-description": "Förenklad version",
     "slow-release-model-facette-prefer-stable-description": "Tillgängliga programvaruversioner kan vara äldre än den senaste versionen från leverantören",
     "software-admin-answer-console-description": "Jag vill installera programvara mestadels med terminalkommandon",
@@ -354,8 +358,5 @@
     "years_old": "år",
     "zorin-pro-description": "Det finns en variant som heter 'Zorin Pro' med ytterligare användargränssnittslayouts och tekniskt stöd.",
     "zorinos-census-description": "Om 'zorin-os-census' inte avinstalleras eller exkluderas under installationen, kommer verktyget 'zorin-os-census' att pinga till tillverkarens servrar för statistikändamål.",
-    "zorinos-description": "Zorin OS är en nybörjarfokuserad distribution med ett Windows-liknande användargränssnitt",
-    "filter_hides_choosables": "Du har bestämt dig för att dölja Linux-distributioner utan positiv match",
-    "include_hidden_choosables": "Lägg till dessa Linux-distributioner i listan",
-    "most_clicks_this_month": "Mest klickat i månaden"
+    "zorinos-description": "Zorin OS är en nybörjarfokuserad distribution med ett Windows-liknande användargränssnitt"
 }

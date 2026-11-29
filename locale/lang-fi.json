@@ -89,6 +89,7 @@
     "fedora-dnf-countme-description": "Järjestelmä lähettää tietoa asennusajasta pakettien päivityksen yhteydessä",
     "feedback_description": "Auta projektia antamalla palautetta!",
     "feedback_is_bug": "Palautteeni viittaa virheeseen/bugiin.",
+    "filter_hides_choosables": "Olet päättänyt piilottaa Linux-jakelut, joilla ei ole positiivista osumaa",
     "free-software-unfree-per-default-facette-license-open-source-description": "Suljetun lähdekoodin ohjelmat tulevat esiasennettuina",
     "free-software-unfree-per-default-facette-proprietary-okay-when-working-description": "Suljetun lähdekoodin ohjelmat tulevat esiasennettuina",
     "free-userselection-facette-license-open-source-description": "Vapaiden ohjelmistojen käyttö riippuu omista valinnoistasi",
@@ -129,6 +130,7 @@
     "imprint_disclaimer_title": "Vastuuvapauslauseke",
     "imprint_title": "Julkaisutiedot",
     "in_translation_mode": "Tule mukaan kääntämään tätä palvelua!",
+    "include_hidden_choosables": "Lisää nämä Linux-jakelut listalle",
     "init-page-help": "Linux-jakelut käyttävät ohjelmistokomponenttia koko järjestelmän käynnistämiseen. Jotkut käyttäjät kritisoivat 'systemd':n käyttöä tässä, koska se hoitaa myös toimintoja käynnistysprosessin ulkopuolella.",
     "init-page-text": "Mitä init-järjestelmiä tulisi käyttää?",
     "init-page-title": "Käynnistysprosessi",
@@ -172,6 +174,7 @@
     "mate-default-description": "Oletus-työpöytäympäristö on 'MATE'.",
     "maybe-not-for-beginner-facette-no-linux-contact-description": "Ei sovellu aloittelijalle",
     "mint-description": "Linux Mint on Ubuntuun perustuva Linux-jakelu, johon on asennettu valmiiksi suljetun lähdekoodin komponentteja (kuten multimediakoodekit).",
+    "most_clicks_this_month": "Eniten klikattuan tänä kuussa",
     "motd-parameters-description": "Uutisten näyttämiseksi työkalussa 'motd' pyyntöön lähetetään teknisiä parametreja",
     "must_have_positive_match": "Näytä vain Linux-jakelut, joissa on vähintään yksi positiivinen osuma",
     "must_match_language": "Jakelun on tuettava kyselyssä käytettyä kieltä",
@@ -278,6 +281,7 @@
     "selection-by-user-facette-commandline-setup-description": "Esiasennettujen ohjelmistojen laajuus määräytyy käyttäjän toimesta",
     "share_my_result": "Jaa tuloksesi!",
     "ships-systemd-but-disabled-facette-no-systemd-description": "Systemd on mukana, mutta oletuksena pois päältä",
+    "show_importance_options": "Näytä painotust vaihtoehdot vastausta kohden",
     "simplified-description": "Yksinkertaistettu versio",
     "slow-release-model-facette-prefer-stable-description": "Tarjolla olevat ohjelmaversiot voivat olla vanhempia kuin viimeisin tekijän toimittama versio",
     "software-admin-answer-console-description": "Haluan asentaa sovelluksia käyttäen pääasiallisesti päätekäskyjä",
@@ -354,8 +358,5 @@
     "years_old": "vuotta",
     "zorin-pro-description": "On olemassa variantti nimeltä 'Zorin Pro'",
     "zorinos-census-description": "Jos 'zorin-os-census' ei poisteta asennuksesta eikä sitä ole suljettu pois asennuksen aikana, työkalu 'zorin-os-census' lähettää pingi valmistajan palvelimille tilastollisten tarkoituksiin.",
-    "zorinos-description": "Zorin OS on aloittelijoille suunnattu jakelu jossa on Windows tyyppinen käyttöliittymä",
-    "filter_hides_choosables": "Olet päättänyt piilottaa Linux-jakelut, joilla ei ole positiivista osumaa",
-    "include_hidden_choosables": "Lisää nämä Linux-jakelut listalle",
-    "most_clicks_this_month": "Eniten klikattuan tänä kuussa"
+    "zorinos-description": "Zorin OS on aloittelijoille suunnattu jakelu jossa on Windows tyyppinen käyttöliittymä"
 }

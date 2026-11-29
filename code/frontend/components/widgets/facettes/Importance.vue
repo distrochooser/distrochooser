@@ -16,28 +16,30 @@ You should have received a copy of the GNU Affero General Public License
 along with this program.  If not, see <http://www.gnu.org/licenses/>.
 -->
 <template>
-    <span class="ms-1 mb-1 fs-6">
-        <span>
+    <div class="importance-options mt-1">
+        <span class="d-block mb-1" v-on:click="() => {
+            isImportant = !isImportant;
+            registerWeightChange()
+        }">
             <Icon :title="showedTooltip" class="align-middle weight-ribbon" :class="{ 'marked-important': isImportant }"
-                :name="showedIcon" v-on:click="() => {
-                    isImportant = !isImportant;
-                    registerWeightChange()
-                }">
+                :name="showedIcon">
             </Icon>
-        </span>
-        <span>
-            <span class="ms-1" v-on:click="() => {
-                hasNegativeHandlingActive = !hasNegativeHandlingActive;
-                registerWeightChange()
-            }">
-                <Icon :title="showedTooltipNegativeHandling" class="align-middle negative-handling"
-                    :class="{ 'negative-handling-active': hasNegativeHandlingActive }"
-                    :name="showedIconNegativeHandling" />
-                <b class="align-middle ms-1" v-if="hasNegativeHandlingActive">{{ showedTooltipNegativeHandling
-                }}</b>
+            <span class="align-middle ms-1">
+                {{ showedTooltip }}
             </span>
         </span>
-    </span>
+        <span class="d-block" v-on:click="() => {
+            hasNegativeHandlingActive = !hasNegativeHandlingActive;
+            registerWeightChange()
+        }">
+            <Icon :title="showedTooltipNegativeHandling" class="align-middle negative-handling"
+                :class="{ 'negative-handling-active': hasNegativeHandlingActive }" :name="showedIconNegativeHandling" />
+
+            <span class="align-middle ms-1">
+                {{ showedTooltipNegativeHandling }}
+            </span>
+        </span>
+    </div>
 </template>
 
 <script setup lang="ts">
@@ -64,7 +66,7 @@ onMounted(() => {
 })
 
 const showedIcon = computed(() => isImportant.value ? 'ion:ribbon' : 'ion:ribbon-outline');
-const showedTooltip = computed(() => hasNegativeHandlingActive.value ? store.__i("marked_weight") : store.__i("mark_weight"))
+const showedTooltip = computed(() => isImportant.value ? store.__i("marked_weight") : store.__i("mark_weight"))
 
 
 // See ADR-0035
@@ -101,5 +103,10 @@ const registerWeightChange = async () => {
         animation: tilt-shaking 0.2s linear;
         color: $negative-handling-active-color;
     }
+}
+
+.importance-options {
+    font-size: smaller;
+    cursor: pointer;
 }
 </style>

@@ -89,6 +89,7 @@
     "fedora-dnf-countme-description": "Het systeem stuurt informatie over de installatiedatum/leeftijd door bij het updaten van pakketten",
     "feedback_description": "Help het project door feedback te geven!",
     "feedback_is_bug": "Mijn feedback verwijst naar een bug.",
+    "filter_hides_choosables": "Je hebt besloten om Linux-distributies zonder een positieve match te verbergen",
     "free-software-unfree-per-default-facette-license-open-source-description": "Gesloten bronprogramma's worden standaard geïnstalleerd",
     "free-software-unfree-per-default-facette-proprietary-okay-when-working-description": "Gesloten bronprogramma's worden standaard geïnstalleerd",
     "free-userselection-facette-license-open-source-description": "Gebruik van gratis software hangt af van gebruikersselectie",
@@ -129,6 +130,7 @@
     "imprint_disclaimer_title": "Vrijwaring",
     "imprint_title": "Impressum",
     "in_translation_mode": "Help mee met het vertalen van deze service!",
+    "include_hidden_choosables": "Voeg deze Linux-distributies toe aan de lijst",
     "init-page-help": "Linux-distributies gebruiken een softwarecomponent om het hele systeem te starten. Sommige gebruikers bekritiseren het gebruik van 'systemd' hier, omdat het ook functies overneemt buiten het opstartproces.",
     "init-page-text": "Welke init-systemen moeten gebruikt worden?",
     "init-page-title": "Init-proces",
@@ -172,6 +174,7 @@
     "mate-default-description": "De standaard desktopomgeving is 'MATE'.",
     "maybe-not-for-beginner-facette-no-linux-contact-description": "Niet geschikt voor beginners",
     "mint-description": "Linux Mint is een op Ubuntu gebaseerde distributie met voorgeïnstalleerde propriëtaire componenten, zoals multimediacodecs.",
+    "most_clicks_this_month": "Meest geklikt deze maand",
     "motd-parameters-description": "Om nieuws in het hulpmiddel 'motd' weer te geven, worden technische parameters in het verzoek verzonden",
     "must_have_positive_match": "Alleen Linux-distributies opnemen met minstens één positieve match",
     "must_match_language": "De Linux-distributie moet overeenkomen met de taal van de vragenlijst",
@@ -278,6 +281,7 @@
     "selection-by-user-facette-commandline-setup-description": "Omvang van vooraf geïnstalleerde programma's wordt bepaald door de gebruiker",
     "share_my_result": "Deel uw resultaat!",
     "ships-systemd-but-disabled-facette-no-systemd-description": "Systemd is aanwezig, maar standaard uitgeschakeld",
+    "show_importance_options": "Toon wegingopties per antwoord",
     "simplified-description": "Toegankelijkheid",
     "slow-release-model-facette-prefer-stable-description": "Beschikbare softwareversies kunnen ouder zijn dan de laatste versie van de leverancier",
     "software-admin-answer-console-description": "Ik wil software meestal installeren met terminalcommando's",
@@ -354,8 +358,5 @@
     "years_old": "jaar oud",
     "zorin-pro-description": "Er is een variant genaamd 'Zorin Pro' met extra gebruikersinterface-lay-outs en technische ondersteuning.",
     "zorinos-census-description": "Als 'zorin-os-census' niet wordt gedeïnstalleerd of uitgesloten tijdens de installatie, zal de tool 'zorin-os-census' pingen naar de fabrikantenservers voor statistische doeleinden.",
-    "zorinos-description": "Zorin OS is een op beginners gerichte distributie met een Windows-achtige gebruikersinterface",
-    "filter_hides_choosables": "Je hebt besloten om Linux-distributies zonder een positieve match te verbergen",
-    "include_hidden_choosables": "Voeg deze Linux-distributies toe aan de lijst",
-    "most_clicks_this_month": "Meest geklikt deze maand"
+    "zorinos-description": "Zorin OS is een op beginners gerichte distributie met een Windows-achtige gebruikersinterface"
 }

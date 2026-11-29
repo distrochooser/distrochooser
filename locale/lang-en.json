@@ -91,6 +91,7 @@
     "fedora-dnf-countme-description": "The system transmits information about installation age when updating packages",
     "feedback_description": "Help the project by giving feedback!",
     "feedback_is_bug": "My feedback refers to a bug.",
+    "filter_hides_choosables": "You have decided to hide Linux Distributions without a positive match",
     "free-software-unfree-per-default-facette-license-open-source-description": "Closed source programs are installed by default",
     "free-software-unfree-per-default-facette-proprietary-okay-when-working-description": "Closed source programs are installed by default",
     "free-userselection-facette-license-open-source-description": "Usage of free software depends on user selection",
@@ -131,6 +132,7 @@
     "imprint_disclaimer_title": "Disclaimer",
     "imprint_title": "Imprint",
     "in_translation_mode": "Help use translate this service!",
+    "include_hidden_choosables": "Add these Linux distributions to the list",
     "init-page-help": "Linux distributions use a software component to start the entire system. Some users critique the usage of 'systemd' here, which also takes over features outside of the startup process.",
     "init-page-text": "What init systems should be used?",
     "init-page-title": "Init process",
@@ -174,6 +176,7 @@
     "mate-default-description": "The standard desktop environment is 'MATE'.",
     "maybe-not-for-beginner-facette-no-linux-contact-description": "Not suitable for beginners",
     "mint-description": "Linux Mint is a Ubuntu based Linux distribution with pre-installed proprietary components, such as multimedia codecs.",
+    "most_clicks_this_month": "Most clicked in this month",
     "motd-parameters-description": "To display news in the tool 'motd', there are technical parameters submitted within the request",
     "must_have_positive_match": "Only include Linux distributions with at least one positive match",
     "must_match_language": "Distribution must match language of the questionnaire",
@@ -280,6 +283,7 @@
     "selection-by-user-facette-commandline-setup-description": "Scope of pre-installed programs is decided by user",
     "share_my_result": "Share your result!",
     "ships-systemd-but-disabled-facette-no-systemd-description": "Systemd is shipped, but disabled by default",
+    "show_importance_options": "Show weighting options per answer",
     "simplified-description": "Simplified version",
     "slow-release-model-facette-prefer-stable-description": "Available software versions may be older than latest version from vendor",
     "software-admin-answer-console-description": "I want to install software mostly using terminal commands",
@@ -356,8 +360,5 @@
     "years_old": "years old",
     "zorin-pro-description": "There is a variant 'Zorin Pro' with additional user interface layouts and tech support.",
     "zorinos-census-description": "If 'zorin-os-census' isn't uninstalled or excluded during installation, the tool will ping manufacturer servers for stats.",
-    "zorinos-description": "Zorin OS is a beginner focused Linux distribution with a windows-like user interface",
-    "filter_hides_choosables": "You have decided to hide Linux Distributions without a positive match",
-    "include_hidden_choosables": "Add these Linux distributions to the list",
-    "most_clicks_this_month": "Most clicked in this month"
+    "zorinos-description": "Zorin OS is a beginner focused Linux distribution with a windows-like user interface"
 }

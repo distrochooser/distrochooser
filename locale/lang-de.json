@@ -89,6 +89,7 @@
     "fedora-dnf-countme-description": "Das System sendet Informationen über das Installationsalter beim Aktualisieren von Paketen",
     "feedback_description": "Hilf dem Projekt mit deinem Feedback!",
     "feedback_is_bug": "Mein Feedback bezieht sich auf einen Bug.",
+    "filter_hides_choosables": "Du hast entschieden, Linux-Distributionen ohne passende Übereinstimmung auszublenden",
     "free-software-unfree-per-default-facette-license-open-source-description": "Programme mit unfreier Lizenz werden standardmäßig mitinstalliert",
     "free-software-unfree-per-default-facette-proprietary-okay-when-working-description": "Programme mit unfreier Lizenz werden standardmäßig mitinstalliert",
     "free-userselection-facette-license-open-source-description": "Benutzung von freier Software wird aktiv durch den Nutzer beeinflusst",
@@ -129,6 +130,7 @@
     "imprint_disclaimer_title": "Haftungsauschluss",
     "imprint_title": "Impressum",
     "in_translation_mode": "Helfe, die Übersetzung zu verbessern!",
+    "include_hidden_choosables": "Diese Linux-Distributionen zur Liste hinzufügen",
     "init-page-help": "Linux-Distributionen nutzen eine Softwarekomponente, um das gesamte System zu starten. Einige Nutzer kritisieren die Verwendung von 'systemd' hier, weil es auch Funktionen außerhalb des Startvorgangs übernimmt.",
     "init-page-text": "Welche Init-Systeme sollten verwendet werden?",
     "init-page-title": "Init-Prozess",
@@ -172,6 +174,7 @@
     "mate-default-description": "Die Standard-Desktop-Umgebung ist 'MATE'.",
     "maybe-not-for-beginner-facette-no-linux-contact-description": "Nicht für Anfänger geeignet",
     "mint-description": "Linux Mint ist eine auf Ubuntu aufbauende Distribution mit vorinstallierten unfreien Komponenten, wie z. B. Multimediacodecs.",
+    "most_clicks_this_month": "Am meisten geklickt diesen Monat",
     "motd-parameters-description": "Um Nachrichten im Tool 'motd' anzuzeigen, werden technische Parameter in der Anfrage übermittelt",
     "must_have_positive_match": "Nur Linux-Distributionen mit mindestens einem positiven Treffer anzeigen",
     "must_match_language": "Nur Ergebnisse mit deutscher Sprachunterstützung",
@@ -278,6 +281,7 @@
     "selection-by-user-facette-commandline-setup-description": "Auswahl von Programmen ist dem Benutzer überlassen",
     "share_my_result": "Teile dein Ergebnis!",
     "ships-systemd-but-disabled-facette-no-systemd-description": "Systemd wird mitgeliefert, ist aber deaktiviert.",
+    "show_importance_options": "Zeige Gewichtungsoptionen pro Antwort",
     "simplified-description": "Vereinfachte Version",
     "slow-release-model-facette-prefer-stable-description": "Software durch Releasemodell ggf. nur verzögert in neuster Version verfügbar",
     "software-admin-answer-console-description": "Ich kenne mich mit den Konsolenbefehlen aus und möchte Programme über die Paketverwaltung oder deren Quelltext installieren. ",
@@ -354,8 +358,5 @@
     "years_old": "Jahre alt",
     "zorin-pro-description": "Es gibt eine Variante namens 'Zorin Pro' mit zusätzlichen Benutzeroberflächen-Layouts und technischem Support.",
     "zorinos-census-description": "Wenn 'zorin-os-census' nicht deinstalliert oder bei der Installation ausgeschlossen wird, sendet das Tool 'zorin-os-census' zu statistischen Zwecken Anfragen an die Hersteller-Server.",
-    "zorinos-description": "ZorinOS ist eine benutzerfreundliche Distribution mit an Windows erinnernder Oberfläche",
-    "filter_hides_choosables": "Du hast entschieden, Linux-Distributionen ohne passende Übereinstimmung auszublenden",
-    "include_hidden_choosables": "Diese Linux-Distributionen zur Liste hinzufügen",
-    "most_clicks_this_month": "Am meisten geklickt diesen Monat"
+    "zorinos-description": "ZorinOS ist eine benutzerfreundliche Distribution mit an Windows erinnernder Oberfläche"
 }

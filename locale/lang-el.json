@@ -89,6 +89,7 @@
     "fedora-dnf-countme-description": "Το σύστημα μεταδίδει πληροφορίες για την ηλικία της εγκατάστασης κατά την ενημέρωση των πακέτων",
     "feedback_description": "Βοήθησε το project δίνοντας feedback!",
     "feedback_is_bug": "Η ανατροφοδότησή μου αφορά ένα bug.",
+    "filter_hides_choosables": "Αποφάσισες να κρύψεις τις Linux διανομές χωρίς θετική αντιστοίχιση",
     "free-software-unfree-per-default-facette-license-open-source-description": "Τα προγράμματα κλειστού κώδικα εγκαθίστανται από προεπιλογή",
     "free-software-unfree-per-default-facette-proprietary-okay-when-working-description": "Τα προγράμματα κλειστού κώδικα εγκαθίστανται από προεπιλογή",
     "free-userselection-facette-license-open-source-description": "Η χρήση του ελεύθερου λογισμικού εξαρτάται από την επιλογή του χρήστη",
@@ -129,6 +130,7 @@
     "imprint_disclaimer_title": "Αρνηση",
     "imprint_title": "Αποτύπωμα",
     "in_translation_mode": "Βοηθήστε στη χρήση της μετάφρασης αυτής της υπηρεσίας!",
+    "include_hidden_choosables": "Προσθέστε αυτές τις Linux διανομές στη λίστα",
     "init-page-help": "Οι διανομές Linux χρησιμοποιούν ένα εξαρτήματα λογισμικού για να ξεκινήσουν ολόκληρο το σύστημα. Ορισμένοι χρήστες επικρίνουν τη χρήση του 'systemd' εδώ, καθώς αναλαμβάνει επίσης λειτουργίες εκτός της διαδικασίας εκκίνησης.",
     "init-page-text": "Ποιες συστήματα init θα πρέπει να χρησιμοποιηθούν;",
     "init-page-title": "Διαδικασία εκκίνησης",
@@ -172,6 +174,7 @@
     "mate-default-description": "Το προεπιλεγμένο περιβάλλον desktop είναι το 'MATE'.",
     "maybe-not-for-beginner-facette-no-linux-contact-description": "Δεν είναι κατάλληλο για αρχάριους",
     "mint-description": "Το Linux Mint είναι μια διανομή βασισμένη στο Ubuntu με προεγκατεστημένα ιδιόκτητα(proprietary) συστήματα, όπως κωδικοποιητές πολυμέσων.",
+    "most_clicks_this_month": "Οι πιο συχνά κλικαρισμένοι αυτό τον μήνα",
     "motd-parameters-description": "Για να εμφανιστούν ειδήσεις στο εργαλείο 'motd', υποβάλλονται τεχνικά παραμέτρων μέσα στην αίτηση",
     "must_have_positive_match": "Περιορίστε μόνο τις Linux διανομές με τουλάχιστον μία θετική αντιστοίχιση",
     "must_match_language": "Η διανομή Linux πρέπει να ταιριάζει με τη γλώσσα του ερωτηματολογίου",
@@ -278,6 +281,7 @@
     "selection-by-user-facette-commandline-setup-description": "Το εύρος των προεγκατεστημένων προγραμμάτων αποφασίζεται από τον χρήστη",
     "share_my_result": "Μοιραστείτε το αποτέλεσμά σας!",
     "ships-systemd-but-disabled-facette-no-systemd-description": "Το Systemd παραδίδεται, αλλά είναι απενεργοποιημένο από προεπιλογή",
+    "show_importance_options": "Εμφάνιση επιλογών βαρύτητας ανά απάντηση",
     "simplified-description": "Απλοποιημένη έκδοση",
     "slow-release-model-facette-prefer-stable-description": "Οι διαθέσιμες εκδόσεις λογισμικού ενδέχεται να είναι παλαιότερες από την τελευταία έκδοση του προμηθευτή.",
     "software-admin-answer-console-description": "Θέλω να εγκαταστήσω λογισμικό χρησιμοποιώντας κυρίως εντολές τερματικού",
@@ -354,8 +358,5 @@
     "years_old": "χρονών",
     "zorin-pro-description": "Υπάρχει μια διαμόρφωση 'Zorin Pro' με επιπλέον bố cục διεπαφής χρήστη και τεχνική υποστήριξη.",
     "zorinos-census-description": "Εάν δεν αποσυλλαστεί ή αποκλειστεί κατά την εγκατάσταση, το εργαλείο 'zorin-os-census' θα στέλνει ping στους διακομιστές του κατασκευαστή για στατιστικούς σκοπούς.",
-    "zorinos-description": "Το Zorin OS είναι μια διανομή που εστιάζει σε αρχάριους που μοιάζει με τα Windows",
-    "filter_hides_choosables": "Αποφάσισες να κρύψεις τις Linux διανομές χωρίς θετική αντιστοίχιση",
-    "include_hidden_choosables": "Προσθέστε αυτές τις Linux διανομές στη λίστα",
-    "most_clicks_this_month": "Οι πιο συχνά κλικαρισμένοι αυτό τον μήνα"
+    "zorinos-description": "Το Zorin OS είναι μια διανομή που εστιάζει σε αρχάριους που μοιάζει με τα Windows"
 }

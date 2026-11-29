@@ -89,6 +89,7 @@
     "fedora-dnf-countme-description": "システムはパッケージを更新する際に、インストール時の情報（経過時間）を送信します",
     "feedback_description": "フィードバックをくれることでプロジェクトを応援してね！",
     "feedback_is_bug": "私のフィードバックはバグに関するものです。",
+    "filter_hides_choosables": "ポジティブな一致がないLinuxディストリビューションは非表示にすることにしました",
     "free-software-unfree-per-default-facette-license-open-source-description": "クローズドソースプログラムはデフォルトでインストールされます",
     "free-software-unfree-per-default-facette-proprietary-okay-when-working-description": "クローズドソースプログラムはデフォルトでインストールされます",
     "free-userselection-facette-license-open-source-description": "フリーソフトウェアの使用はユーザーの選択次第",
@@ -129,6 +130,7 @@
     "imprint_disclaimer_title": "免責事項",
     "imprint_title": "インプリント",
     "in_translation_mode": "このサービスの翻訳にご協力ください。",
+    "include_hidden_choosables": "これらのLinuxディストリビューションをリストに追加する",
     "init-page-help": "Linuxディストリビューションは、システム全体を起動するためにソフトウェアコンポーネントを使用しています。一部のユーザーは、起動プロセス外の機能も担当する「systemd」の使用を批判しています。",
     "init-page-text": "どのようなinitシステムを使用すべきですか？",
     "init-page-title": "初期化プロセス",
@@ -172,6 +174,7 @@
     "mate-default-description": "標準のデスクトップ環境は「MATE」です。",
     "maybe-not-for-beginner-facette-no-linux-contact-description": "初心者には適していません",
     "mint-description": "Linux Mint は Ubuntu ベースのディストリビューションで、マルチメディア コーデックなどの独自コンポーネントがプリインストールされています。",
+    "most_clicks_this_month": "今月最もクリックされた",
     "motd-parameters-description": "'motd'ツールでニュースを表示するには、リクエスト内に技術的なパラメーターが送信されます",
     "must_have_positive_match": "少なくとも一つの肯定的な一致があるLinuxディストリビューションのみを含めます",
     "must_match_language": "分布はアンケートの言語と一致する必要があります",
@@ -278,6 +281,7 @@
     "selection-by-user-facette-commandline-setup-description": "プリインストールプログラムの範囲はユーザーが決定します",
     "share_my_result": "結果を共有しよう",
     "ships-systemd-but-disabled-facette-no-systemd-description": "Systemdは同梱されているが、デフォルトでは無効になっている",
+    "show_importance_options": "回答ごとの重み付けオプションを表示",
     "simplified-description": "簡易版で始める",
     "slow-release-model-facette-prefer-stable-description": "利用可能なソフトウェアバージョンは、ベンダーの最新バージョンよりも古い可能性があります",
     "software-admin-answer-console-description": "主にターミナルコマンドを使用してソフトウェアをインストールしたい",
@@ -354,8 +358,5 @@
     "years_old": "歳",
     "zorin-pro-description": "「Zorin Pro」というバリアントがあり、追加のユーザーインターフェースレイアウトと技術サポートが付属しています。",
     "zorinos-census-description": "インストール時にアンインストールまたは除外されない限り、ツール「zorin-os-census」は統計目的でメーカーのサーバーにpingを送信します。",
-    "zorinos-description": "Zorin OS は、Windows ライクなユーザーインターフェースを備えた、初心者向けのディストリビューションです。",
-    "filter_hides_choosables": "ポジティブな一致がないLinuxディストリビューションは非表示にすることにしました",
-    "include_hidden_choosables": "これらのLinuxディストリビューションをリストに追加する",
-    "most_clicks_this_month": "今月最もクリックされた"
+    "zorinos-description": "Zorin OS は、Windows ライクなユーザーインターフェースを備えた、初心者向けのディストリビューションです。"
 }

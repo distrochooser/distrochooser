@@ -89,6 +89,7 @@
     "fedora-dnf-countme-description": "המערכת מעבירה מידע על גיל ההתקנה בעת עדכון חבילות",
     "feedback_description": "עזור לפרויקט על ידי מתן משוב.",
     "feedback_is_bug": "המשוב שלי מתייחס לבאג.",
+    "filter_hides_choosables": "החלטת להסתיר התקנות לינוקס שאין להן התאמה חיובית",
     "free-software-unfree-per-default-facette-license-open-source-description": "תוכניות בקוד סגור מותקנות כברירת מחדל",
     "free-software-unfree-per-default-facette-proprietary-okay-when-working-description": "תוכניות בקוד סגור מותקנות כברירת מחדל",
     "free-userselection-facette-license-open-source-description": "השימוש בתוכנה חופשית תלוי בבחירת המשתמש",
@@ -129,6 +130,7 @@
     "imprint_disclaimer_title": "הצהרת אחריות",
     "imprint_title": "חותם משפטי",
     "in_translation_mode": "עזרו להשתמש בתרגום שירות זה!",
+    "include_hidden_choosables": "הוסף את התوزيعים האלה של לינוקס לרשימה",
     "init-page-help": "הפצות לינוקס משתמשות ברכיב תוכנה כדי להפעיל את המערכת כולה. משתמשים מסוימים מבקרים את השימוש ב-'systemd' כאן, מכיוון שהוא גם לוקח אחריות על תכונות מחוץ לתהליך ההפעלה.",
     "init-page-text": "אילו מערכות אתחול יש להשתמש בהן?",
     "init-page-title": "תהליך האתחול",
@@ -172,6 +174,7 @@
     "mate-default-description": "סביבת שולחן העבודה הסטנדרטית היא 'MATE'.",
     "maybe-not-for-beginner-facette-no-linux-contact-description": "לא מתאימה למתחילים",
     "mint-description": "‏Linux Mint היא הפצה המבוססת על Ubuntu ומותקנת יחד עם רכיבים קנייניים, כמו מפענחי מולטימדיה.",
+    "most_clicks_this_month": "הנבחר ביותר החודש",
     "motd-parameters-description": "כדי להציג חדשות בכלי 'motd', נשלחים פרמטרים טכניים בתוך הבקשה",
     "must_have_positive_match": "כלול רק הפצות לינוקס עם התאמה חיובית אחת לפחות",
     "must_match_language": "הפצת לינוקס חייבת להתאים לשפת השאלון",
@@ -278,6 +281,7 @@
     "selection-by-user-facette-commandline-setup-description": "היקף התוכניות המותקנות מראש נבחר על ידי המשתמש",
     "share_my_result": "שתפו את התוצאה שלכם!",
     "ships-systemd-but-disabled-facette-no-systemd-description": "‏Systemd כלול, אך מושבת כברירת מחדל",
+    "show_importance_options": "הצג אפשרויות משקל לכל תשובה",
     "simplified-description": "גרסה פשוטה",
     "slow-release-model-facette-prefer-stable-description": "גרסאות התוכנה הזמינות עשויות להיות ישנות מהגרסה העדכנית של הסַפקים",
     "software-admin-answer-console-description": "ברצוני להתקין תוכנה בעיקר באמצעות פקודות במסוף",
@@ -354,8 +358,5 @@
     "years_old": "שנים",
     "zorin-pro-description": "ישנה גרסה 'Zorin Pro' עם תצוגות ממשק משתמש נוספות ותמיכה טכנית.",
     "zorinos-census-description": "אם לא יוסר או יימחק במהלך ההתקנה, הכלי 'zorin-os-census' ישלח פינג לשרתי היצרן למטרות סטטיסטיות.",
-    "zorinos-description": "‏Zorin OS היא הפצה שמתמקדת במתחילים ומספקת ממשק דמוי Windows",
-    "filter_hides_choosables": "החלטת להסתיר התקנות לינוקס שאין להן התאמה חיובית",
-    "include_hidden_choosables": "הוסף את התوزيعים האלה של לינוקס לרשימה",
-    "most_clicks_this_month": "הנבחר ביותר החודש"
+    "zorinos-description": "‏Zorin OS היא הפצה שמתמקדת במתחילים ומספקת ממשק דמוי Windows"
 }

@@ -89,6 +89,7 @@
     "fedora-dnf-countme-description": "D'Systeme leitet Infos über Installations-Alters bi Paket-Updates",
     "feedback_description": "Help project by giving feedback.",
     "feedback_is_bug": "Mis Feedback bezieht sich uf en Bug.",
+    "filter_hides_choosables": "You have decided to hide Linux Distributions without a positive match",
     "free-software-unfree-per-default-facette-license-open-source-description": "Programm mit unfreier Lizänz wärde standardmässig mitinstalliert",
     "free-software-unfree-per-default-facette-proprietary-okay-when-working-description": "Programm mit unfreier Lizänz wärde standardmässig mitinstalliert",
     "free-userselection-facette-license-open-source-description": "Benützig vo freier Software wird aktiv düre Benützer beiflusst",
@@ -129,6 +130,7 @@
     "imprint_disclaimer_title": "Disclaimer",
     "imprint_title": "Imprint",
     "in_translation_mode": "Hilf üs dä Service z übersetze!",
+    "include_hidden_choosables": "Ongeza usambazaji huu wa Linux kwenye orodha",
     "init-page-help": "Linux-distribusjõd kasutavad kogu süsteemi käivitamiseks tarkvaraosa. Mõned kasutajad kritiseerivad siin 'systemd'-i kasutamist, kuna see võtab üle funktsioonid ka käivitamisprotsessi väljas.",
     "init-page-text": "[Translation not available for this key]",
     "init-page-title": "Proses inisialisasi",
@@ -172,6 +174,7 @@
     "mate-default-description": "Lingkungan desktop standar nya mah 'MATE'.",
     "maybe-not-for-beginner-facette-no-linux-contact-description": "Nid für Afänger geignet",
     "mint-description": "Linux Mint isch e Distribution wo uf Ubuntu ufbout u vorinstallierti unfreii Komponänte het, wie zum Bispiu Multimediacodecs.",
+    "most_clicks_this_month": "Am meischte agchlickt i däm Monet",
     "motd-parameters-description": "Zum Aazeige vo News im 'motd' isch technischi Parameter i de Aafroog dabe",
     "must_have_positive_match": "Nume nume Linux-Distributione mit mindestens eme positive Match",
     "must_match_language": "D Distribution muess d Sprach ungerstütze woni füre Test brucht ha",
@@ -278,6 +281,7 @@
     "selection-by-user-facette-commandline-setup-description": "D Uswahl vo Programm isch am Benutzer überlah",
     "share_my_result": "Dis Resultat teile!",
     "ships-systemd-but-disabled-facette-no-systemd-description": "Systemd wird zwar mitgliferet, isch aber deaktiviert.",
+    "show_importance_options": "Abonisa ukuhlola ukuzibeka ngeqaliso",
     "simplified-description": "vereifachte Frageboge",
     "slow-release-model-facette-prefer-stable-description": "Software isch dürs Releasemodäll eventuell nur verzögeret ir nöischte Version verfüegbar",
     "software-admin-answer-console-description": "I kenne mi mit de Konsolebefäuh us u möcht Programm über d Paketverwautig oder übere Quelltext vo de Programm installiere.",
@@ -354,8 +358,5 @@
     "years_old": "Johr alt",
     "zorin-pro-description": "Eita he'n ebe'n 'Zorin Pro' mit widderegei UI-Louts und Tech-Support.",
     "zorinos-census-description": "Wänn 'zorin-os-census' nöd deinstalliert oder bim Installiere usgschlosse wird, sendet ds Tool 'zorin-os-census' für Statistikzueg zu de Hersteller-Server. ",
-    "zorinos-description": "ZorinOS isch e benutzerfründlechi Distribution mitere Oberflechi wo a Windows erinneret",
-    "filter_hides_choosables": "You have decided to hide Linux Distributions without a positive match",
-    "include_hidden_choosables": "Ongeza usambazaji huu wa Linux kwenye orodha",
-    "most_clicks_this_month": "Am meischte agchlickt i däm Monet"
+    "zorinos-description": "ZorinOS isch e benutzerfründlechi Distribution mitere Oberflechi wo a Windows erinneret"
 }

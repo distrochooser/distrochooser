@@ -16,12 +16,15 @@ You should have received a copy of the GNU Affero General Public License
 along with this program.  If not, see <http://www.gnu.org/licenses/>.
 -->
 <template>
+
     <label class="form-check-label me-2" :class="{ 'fw-bold': isSelected }" :for="props.facette.id.toString()"
         @click="handleClick">
         <LanguageTranslation :translation-key="props.facette.description" />
-        <Importance v-if="isSelected" :facette="props.facette" />
     </label>
-    <BehaviourAlert v-if="behaviours.length > 0" :behaviours="behaviours" />
+    <div>
+        <Importance v-if="store.showImportanceOptions && isSelected" :facette="props.facette" />
+        <BehaviourAlert v-if="behaviours.length > 0" :behaviours="behaviours" />
+    </div>
 
     <AssignmentButton :click-handler="toggleExpand" v-show="!store.isTranslating"
         v-if="store.session.isFeedbackModeEnabled" />

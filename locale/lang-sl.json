@@ -89,6 +89,7 @@
     "fedora-dnf-countme-description": "Sistem pošilja informacije o starosti namestitve med posodobitvijo paketov",
     "feedback_description": "Pomoči projektu, dajendo povratne informacije.",
     "feedback_is_bug": "Moje povratne informacije se nanašajo na napako/bug.",
+    "filter_hides_choosables": "Odločil si, da skrivaš Linux distribucije brez pozitivnega ujemanja",
     "free-software-unfree-per-default-facette-license-open-source-description": "Programi zaprte kode so privzeto nameščeni",
     "free-software-unfree-per-default-facette-proprietary-okay-when-working-description": "Programi zaprte kode so privzeto nameščeni",
     "free-userselection-facette-license-open-source-description": "Uporaba proste programske opreme je odvisna od izbire uporabnika",
@@ -129,6 +130,7 @@
     "imprint_disclaimer_title": "Izjava o omejitvi odgovornosti",
     "imprint_title": "Kolofon",
     "in_translation_mode": "Pomagajte nam pri prevajanju te storitve!",
+    "include_hidden_choosables": "Dodajte te Linux distribucije v seznam",
     "init-page-help": "Linux distribucije uporabljajo programsko komponento za zaženje celotnega sistema. Nekateri uporabniki kritizirajo uporabo 'systemd' tukaj, saj preta pula preta tudi funkcije izven procesa zaženja.",
     "init-page-text": "Katere init sisteme bi morali loviti?",
     "init-page-title": "Init proces",
@@ -172,6 +174,7 @@
     "mate-default-description": "Standardno okolišje desktopa je 'MATE'.",
     "maybe-not-for-beginner-facette-no-linux-contact-description": "Ni primerna za začetnike",
     "mint-description": "Linux Mint je distribucija Linuxa na osnovo Ubuntuja, z vnaprej nameščenimi lastniškimi komponentami, kot so multimedijski kodeki.",
+    "most_clicks_this_month": "Največ kliknjeno tega meseca",
     "motd-parameters-description": "Za prikaz novic v orodju 'motd' se v zahtevi pošiljajo tehnični parametri",
     "must_have_positive_match": "Vključite le distribucije Linux s najmanj eno pozitivno uskladitvijo",
     "must_match_language": "Jezik distribucije se mora ujemati z jezikom vprašalnika",
@@ -278,6 +281,7 @@
     "selection-by-user-facette-commandline-setup-description": "Obseg vnaprej nameščenih programov določi uporabnik",
     "share_my_result": "Delite svoj rezultat!",
     "ships-systemd-but-disabled-facette-no-systemd-description": "Systemd je dobavljen, vendar je privzeto onemogočen",
+    "show_importance_options": "Pokaži možnosti tehtanja na odgovor",
     "simplified-description": "Poenostavljena različica",
     "slow-release-model-facette-prefer-stable-description": "Razpoložljive različice programske opreme so lahko starejše od najnovejše različice od prodajalca",
     "software-admin-answer-console-description": "Programsko opremo želim nameščati večinoma z uporabo terminalskih ukazov",
@@ -354,8 +358,5 @@
     "years_old": "let",
     "zorin-pro-description": "Obstaja variant 'Zorin Pro' z dodatnimi zasloni interfejsa in tehnično podporo.",
     "zorinos-census-description": "Če storitev 'zorin-os-census' ne odstranite ali izključite med namestitvijo, bo orodje 'zorin-os-census' pošiljal ping na serverje proizvajalca za statistične namene.",
-    "zorinos-description": "Zorin OS je distribucija Linuxa, osredotočena na začetnike, z uporabniškim vmesnikom, podobnim sistemu Windows",
-    "filter_hides_choosables": "Odločil si, da skrivaš Linux distribucije brez pozitivnega ujemanja",
-    "include_hidden_choosables": "Dodajte te Linux distribucije v seznam",
-    "most_clicks_this_month": "Največ kliknjeno tega meseca"
+    "zorinos-description": "Zorin OS je distribucija Linuxa, osredotočena na začetnike, z uporabniškim vmesnikom, podobnim sistemu Windows"
 }

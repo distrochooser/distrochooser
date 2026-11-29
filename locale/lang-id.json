@@ -89,6 +89,7 @@
     "fedora-dnf-countme-description": "Sistem mengirimkan informasi tentang usia instalasi saat memperbarui paket",
     "feedback_description": "Bantu proyek ini dengan memberikan masukan.",
     "feedback_is_bug": "Umpan balik saya mengacu pada bug.",
+    "filter_hides_choosables": "Kamu memutuskan untuk menyembunyikan Distribusi Linux tanpa kecocokan positif",
     "free-software-unfree-per-default-facette-license-open-source-description": "Aplikasi sumber tertutup terinstall dari awal",
     "free-software-unfree-per-default-facette-proprietary-okay-when-working-description": "Aplikasi sumber tertutup terinstall dari awal",
     "free-userselection-facette-license-open-source-description": "Penggunaan perangkat lunak bebas bergantung pada pilihan pengguna",
@@ -129,6 +130,7 @@
     "imprint_disclaimer_title": "Penafian",
     "imprint_title": "Jejak",
     "in_translation_mode": "Bantu gunakan layanan terjemahan ini!",
+    "include_hidden_choosables": "Tambahkan distribusi Linux ini ke daftar",
     "init-page-help": "Distribusi Linux menggunakan komponen perangkat lunak untuk memulai seluruh sistem. Beberapa pengguna mengkritik penggunaan 'systemd' di sini, karena ia juga mengambil alih fitur di luar proses startup.",
     "init-page-text": "Sistem init apa yang harus digunakan?",
     "init-page-title": "Proses init",
@@ -172,6 +174,7 @@
     "mate-default-description": "Lingkungan desktop standar adalah 'MATE'.",
     "maybe-not-for-beginner-facette-no-linux-contact-description": "Tidak cocok untuk pemula",
     "mint-description": "Linux Mint adalah distribusi turunan Ubuntu dengan komponen yang memiliki hak milik seperti codec multimedia.",
+    "most_clicks_this_month": "Paling banyak diklik bulan ini",
     "motd-parameters-description": "Untuk menampilkan berita di alat 'motd', ada parameter teknis yang dikirimkan dalam permintaan",
     "must_have_positive_match": "Sertakan hanya distribusi Linux dengan setidaknya satu kecocokan positif",
     "must_match_language": "Distribusi Linux harus sesuai dengan bahasa kuesioner",
@@ -278,6 +281,7 @@
     "selection-by-user-facette-commandline-setup-description": "Cakupan program yang terinstall dari awal ditentukan pengguna",
     "share_my_result": "Bagikan hasil Anda!",
     "ships-systemd-but-disabled-facette-no-systemd-description": "Menyediakan systemd, tetapi perlu diaktifkan untuk digunakan",
+    "show_importance_options": "Tampilkan opsi pembobotan per jawaban",
     "simplified-description": "Versi yang disederhanakan",
     "slow-release-model-facette-prefer-stable-description": "Versi perangkat lunak yang tersedia lebih tertinggal daripada versi terbaru dari vendor",
     "software-admin-answer-console-description": "Saya ingin menginstal aplikasi menggunakan perintah terminal",
@@ -354,8 +358,5 @@
     "years_old": "tahun",
     "zorin-pro-description": "Ada varian 'Zorin Pro' dengan tata letak antarmuka pengguna tambahan dan dukungan teknis.",
     "zorinos-census-description": "Jika tidak dihapus atau dikecualikan selama pemasangan, alat 'zorin-os-census' akan mem-ping server produsen untuk tujuan statistik.",
-    "zorinos-description": "Zorin OS adalah distribusi yang berfokus pada pemula dengan tampilan antarmuka pengguna mirip Windows",
-    "filter_hides_choosables": "Kamu memutuskan untuk menyembunyikan Distribusi Linux tanpa kecocokan positif",
-    "include_hidden_choosables": "Tambahkan distribusi Linux ini ke daftar",
-    "most_clicks_this_month": "Paling banyak diklik bulan ini"
+    "zorinos-description": "Zorin OS adalah distribusi yang berfokus pada pemula dengan tampilan antarmuka pengguna mirip Windows"
 }

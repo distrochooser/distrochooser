@@ -13,6 +13,14 @@
                 <LanguageTranslation translation-key="must_have_positive_match" />
             </label>
         </div>
+        <div class="form-check">
+            <input :key="store.showImportanceOptions ? 'showImportanceOptions' : ''" class="form-check-input"
+                type="checkbox" id="showImportanceOptions" v-model="store.showImportanceOptions"
+                :checked="store.showImportanceOptions">
+            <label class="form-check-label" for="showImportanceOptions">
+                <LanguageTranslation translation-key="show_importance_options" />
+            </label>
+        </div>
     </form>
 </template>
 

@@ -89,6 +89,7 @@
     "fedora-dnf-countme-description": "Le système transmet des informations sur l'ancienneté de l'installation lors de la mise à jour des paquets",
     "feedback_description": "Aide le projet en donnant ton feedback !",
     "feedback_is_bug": "Mon retour concerne un bug.",
+    "filter_hides_choosables": "Tu as décidé de masquer les distributions Linux qui n'ont pas de correspondance positive",
     "free-software-unfree-per-default-facette-license-open-source-description": "Des programmes non libres sont installés par défaut",
     "free-software-unfree-per-default-facette-proprietary-okay-when-working-description": "Des programmes non libres sont installés par défaut",
     "free-userselection-facette-license-open-source-description": "L'utilisation de logiciels libres dépend de la sélection de l'utilisateur",
@@ -129,6 +130,7 @@
     "imprint_disclaimer_title": "Clause de non-responsabilité",
     "imprint_title": "Mentions légales",
     "in_translation_mode": "Aidez-nous à traduire ce service !",
+    "include_hidden_choosables": "Ajouter ces distributions Linux à la liste",
     "init-page-help": "Les distributions Linux utilisent un composant logiciel pour démarrer tout le système. Certains utilisateurs critiquent l'utilisation de 'systemd' ici, car il prend également en charge des fonctions en dehors du processus de démarrage.",
     "init-page-text": "Quels systèmes init devraient être utilisés ?",
     "init-page-title": "Processus d'initialisation",
@@ -172,6 +174,7 @@
     "mate-default-description": "L'environnement de bureau par défaut est 'MATE'.",
     "maybe-not-for-beginner-facette-no-linux-contact-description": "Ne convient pas pour les débutants",
     "mint-description": "Linux Mint est une distribution basée sur Ubuntu avec des composants propriétaires pré-installés, tels que des codecs multimédia.",
+    "most_clicks_this_month": "Le plus cliqué ce mois-ci",
     "motd-parameters-description": "Pour afficher les actualités dans l'outil 'motd', des paramètres techniques sont soumis dans la requête",
     "must_have_positive_match": "N'inclure que les distributions Linux avec au moins une correspondance positive",
     "must_match_language": "La distribution Linux doit correspondre à la langue du questionnaire",
@@ -278,6 +281,7 @@
     "selection-by-user-facette-commandline-setup-description": "L'étendue des programmes installés par défaut est décidée par l'utilisateur",
     "share_my_result": "Partagez vos résultats !",
     "ships-systemd-but-disabled-facette-no-systemd-description": "Systemd est fourni, mais désactivé par défaut",
+    "show_importance_options": "Afficher les options de pondération par réponse",
     "simplified-description": "Version simplifiée",
     "slow-release-model-facette-prefer-stable-description": "Les versions de logiciels disponibles peuvent être plus anciennes que la dernière version du fournisseur",
     "software-admin-answer-console-description": "Je veux installer des logiciels en utilisant principalement des commandes de terminal",
@@ -354,8 +358,5 @@
     "years_old": "ans",
     "zorin-pro-description": "Il existe une variante 'Zorin Pro' avec des mises en page d'interface utilisateur supplémentaires et un support technique.",
     "zorinos-census-description": "Si 'zorin-os-census' n'est pas désinstallé ou exclu pendant l'installation, l'outil 'zorin-os-census' fera des pings aux serveurs du fabricant à des fins statistiques.",
-    "zorinos-description": "Zorin OS est une distribution destinée aux débutants avec une interface utilisateur de type Windows",
-    "filter_hides_choosables": "Tu as décidé de masquer les distributions Linux qui n'ont pas de correspondance positive",
-    "include_hidden_choosables": "Ajouter ces distributions Linux à la liste",
-    "most_clicks_this_month": "Le plus cliqué ce mois-ci"
+    "zorinos-description": "Zorin OS est une distribution destinée aux débutants avec une interface utilisateur de type Windows"
 }

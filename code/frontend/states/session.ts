@@ -44,6 +44,7 @@ interface SessionState {
     isGivenFeedbackBug: boolean;
     isDarkMode: boolean;
     mustHavePositiveMatch: boolean;
+    showImportanceOptions: boolean;
     darkModeControlledByUser: boolean;
     previousVersionResultId: string | null;
     containerVisible: boolean;
@@ -78,6 +79,7 @@ export const useSessionStore = defineStore('websiteStore', {
         mustHavePositiveMatch: true,
         darkModeControlledByUser: false,
         previousVersionResultId: null,
+        showImportanceOptions: true,
         containerVisible: false,
         hardSessionFail: null
     }),

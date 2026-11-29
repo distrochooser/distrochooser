@@ -89,6 +89,7 @@
     "fedora-dnf-countme-description": "Hệ thống truyền thông tin về tuổi cài đặt khi cập nhật các gói",
     "feedback_description": "Giúp dự án bằng cách đưa ra phản hồi.",
     "feedback_is_bug": "Phản hồi của tôi đề cập đến một lỗi/bug.",
+    "filter_hides_choosables": "Bạn đã quyết định ẩn các bản phân phối Linux không có kết quả khớp tích cực",
     "free-software-unfree-per-default-facette-license-open-source-description": "Các chương trình không tự do được cài đặt theo mặc định",
     "free-software-unfree-per-default-facette-proprietary-okay-when-working-description": "Các chương trình không tự do được cài đặt theo mặc định",
     "free-userselection-facette-license-open-source-description": "Việc sử dụng phần mềm tự do phụ thuộc vào lựa chọn của người dùng",
@@ -129,6 +130,7 @@
     "imprint_disclaimer_title": "Tuyên bố miễn trừ trách nhiệm",
     "imprint_title": "Dấu ấn",
     "in_translation_mode": "Giúp sử dụng dịch vụ dịch này!",
+    "include_hidden_choosables": "Thêm các bản phân phối Linux này vào danh sách",
     "init-page-help": "Các bản phân phối Linux sử dụng một thành phần phần mềm để khởi động toàn bộ hệ thống. Một số người dùng chỉ trích việc sử dụng 'systemd' ở đây, vì nó cũng đảm nhận các tính năng bên ngoài quá trình khởi động.",
     "init-page-text": "Nên sử dụng hệ thống init nào?",
     "init-page-title": "Quá trình khởi tạo",
@@ -172,6 +174,7 @@
     "mate-default-description": "Môi trường desktop tiêu chuẩn là 'MATE'.",
     "maybe-not-for-beginner-facette-no-linux-contact-description": "Không thích hợp cho người mới bắt đầu",
     "mint-description": "Linux Mint là bản phân phối dựa trên Ubuntu với các thành phần độc quyền được cài đặt sẵn, chẳng hạn như codec đa phương tiện.",
+    "most_clicks_this_month": "Được nhấp nhiều nhất trong tháng này",
     "motd-parameters-description": "Để hiển thị tin tức trong công cụ 'motd', các tham số kỹ thuật được gửi trong yêu cầu",
     "must_have_positive_match": "Chỉ bao gồm các bản phân phối Linux có ít nhất một kết quả khớp tích cực",
     "must_match_language": "Bản phân phối Linux phải phù hợp với ngôn ngữ của bảng câu hỏi",
@@ -278,6 +281,7 @@
     "selection-by-user-facette-commandline-setup-description": "Lượng các chương trình được cài đặt sẵn do người dùng quyết định",
     "share_my_result": "Chia sẻ kết quả của bạn!",
     "ships-systemd-but-disabled-facette-no-systemd-description": "Systemd được có sẵn, nhưng mặc định bị tắt",
+    "show_importance_options": "Hiển thị các tùy chọn trọng số cho mỗi câu trả lời",
     "simplified-description": "Phiên bản đơn giản hóa",
     "slow-release-model-facette-prefer-stable-description": "Các phiên bản phần mềm có sẵn có thể cũ hơn phiên bản mới nhất từ nhà cung cấp",
     "software-admin-answer-console-description": "Tôi muốn cài đặt phần mềm chủ yếu bằng lệnh trên terminal",
@@ -354,8 +358,5 @@
     "years_old": "tuổi",
     "zorin-pro-description": "Có một phiên bản 'Zorin Pro' với các bố cục giao diện người dùng bổ sung và hỗ trợ kỹ thuật.",
     "zorinos-census-description": "Nếu không gỡ cài đặt hoặc loại trừ trong quá trình cài đặt, công cụ 'zorin-os-census' sẽ ping các máy chủ của nhà sản xuất cho các mục đích thống kê.",
-    "zorinos-description": "Zorin OS là bản phân phối tập trung cho người mới bắt đầu với giao diện người dùng giống Windows",
-    "filter_hides_choosables": "Bạn đã quyết định ẩn các bản phân phối Linux không có kết quả khớp tích cực",
-    "include_hidden_choosables": "Thêm các bản phân phối Linux này vào danh sách",
-    "most_clicks_this_month": "Được nhấp nhiều nhất trong tháng này"
+    "zorinos-description": "Zorin OS là bản phân phối tập trung cho người mới bắt đầu với giao diện người dùng giống Windows"
 }

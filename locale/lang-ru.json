@@ -89,6 +89,7 @@
     "fedora-dnf-countme-description": "Система передает информацию о возрасте установки при обновлении пакетов",
     "feedback_description": "Помогите проекту, оставив отзыв!",
     "feedback_is_bug": "Мой отзыв относится к багу.",
+    "filter_hides_choosables": "Ты решил скрыть дистрибутивы Linux без положительного совпадения",
     "free-software-unfree-per-default-facette-license-open-source-description": "Программы с закрытым исходным кодом устанавливаются по умолчанию",
     "free-software-unfree-per-default-facette-proprietary-okay-when-working-description": "Программы с закрытым исходным кодом устанавливаются по умолчанию",
     "free-userselection-facette-license-open-source-description": "Использование свободного ПО зависит от выбора пользователя",
@@ -129,6 +130,7 @@
     "imprint_disclaimer_title": "Отказ от ответственности",
     "imprint_title": "Оттиск",
     "in_translation_mode": "Помогите перевести этот сервис!",
+    "include_hidden_choosables": "Добавьте эти дистрибутивы Linux в список",
     "init-page-help": "Дистрибутивы Linux используют программный компонент для запуска всей системы. Некоторые пользователи критикуют использование 'systemd' здесь, поскольку он также берет на себя функции за пределами процесса запуска.",
     "init-page-text": "Какие системы инициализации следует использовать?",
     "init-page-title": "Процесс инициализации",
@@ -172,6 +174,7 @@
     "mate-default-description": "Стандартная среда рабочего стола — 'MATE'.",
     "maybe-not-for-beginner-facette-no-linux-contact-description": "Не подходит для начинающих",
     "mint-description": "Linux Mint — дистрибутив основанный на Ubuntu с предустановленными коммерческими компонентами, такими как кодеки мультимедиа.",
+    "most_clicks_this_month": "Самый кликнутый в этом месяце",
     "motd-parameters-description": "Чтобы отобразить новости в инструменте 'motd', в запросе отправляются технические параметры",
     "must_have_positive_match": "Включать только дистрибутивы Linux с хотя бы одним положительным совпадением",
     "must_match_language": "Дистрибутив Linux должен соответствовать языку анкеты.",
@@ -278,6 +281,7 @@
     "selection-by-user-facette-commandline-setup-description": "Категории предустановленных программ выбираются пользователем",
     "share_my_result": "Поделитесь своим результатом!",
     "ships-systemd-but-disabled-facette-no-systemd-description": "Systemd предоставлен, но отключен по умолчанию",
+    "show_importance_options": "Показать опции взвешивания для каждого ответа",
     "simplified-description": "Спасибо за ваш отчет!",
     "slow-release-model-facette-prefer-stable-description": "Доступные версии программ могут быть старее чем последняя версия от издателя",
     "software-admin-answer-console-description": "Я хочу устанавливать ПО в основном через консольные команды",
@@ -354,8 +358,5 @@
     "years_old": "лет",
     "zorin-pro-description": "Есть вариант 'Zorin Pro' с дополнительными макетами пользовательского интерфейса и технической поддержкой.",
     "zorinos-census-description": "Если 'zorin-os-census' не удален и не исключен во время установки, инструмент 'zorin-os-census' будет пинговать серверы производителя в статистических целях.",
-    "zorinos-description": "Zorin OS — дистрибутив с пользовательским интерфейсом как в Windows для начинающих",
-    "filter_hides_choosables": "Ты решил скрыть дистрибутивы Linux без положительного совпадения",
-    "include_hidden_choosables": "Добавьте эти дистрибутивы Linux в список",
-    "most_clicks_this_month": "Самый кликнутый в этом месяце"
+    "zorinos-description": "Zorin OS — дистрибутив с пользовательским интерфейсом как в Windows для начинающих"
 }

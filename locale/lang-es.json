@@ -89,6 +89,7 @@
     "fedora-dnf-countme-description": "El sistema transmite información sobre la antigüedad de la instalación al actualizar paquetes",
     "feedback_description": "¡Ayuda al proyecto dándonos tu opinión!",
     "feedback_is_bug": "Mi comentario se refiere a un error/bug.",
+    "filter_hides_choosables": "Has decidido ocultar las distribuciones de Linux sin una coincidencia positiva",
     "free-software-unfree-per-default-facette-license-open-source-description": "Los programas de código cerrado se instalan de forma predeterminada",
     "free-software-unfree-per-default-facette-proprietary-okay-when-working-description": "Los programas de código cerrado se instalan de forma predeterminada",
     "free-userselection-facette-license-open-source-description": "El uso de software gratuito depende de la selección del usuario",
@@ -129,6 +130,7 @@
     "imprint_disclaimer_title": "Descargo de responsabilidad",
     "imprint_title": "Pie de imprenta",
     "in_translation_mode": "Ayude a traducir este servicio",
+    "include_hidden_choosables": "Añade estas distribuciones de Linux a la lista",
     "init-page-help": "Las distribuciones de Linux usan un componente de software para iniciar todo el sistema. Algunos usuarios critican el uso de 'systemd' aquí, ya que también se encarga de funciones fuera del proceso de arranque.",
     "init-page-text": "¿Qué sistemas init deberían usarse?",
     "init-page-title": "Proceso de inicio",
@@ -172,6 +174,7 @@
     "mate-default-description": "El entorno de escritorio estándar es 'MATE'.",
     "maybe-not-for-beginner-facette-no-linux-contact-description": "No apto para principiantes.",
     "mint-description": "Linux Mint es una distribución basada en Ubuntu con componentes patentados preinstalados, como códecs multimedia.",
+    "most_clicks_this_month": "Más clicado este mes",
     "motd-parameters-description": "Para mostrar noticias en la herramienta 'motd', se envían parámetros técnicos dentro de la solicitud",
     "must_have_positive_match": "Incluye solo las distribuciones Linux con al menos una coincidencia positiva",
     "must_match_language": "La distribución de Linux debe coincidir con el idioma del cuestionario",
@@ -278,6 +281,7 @@
     "selection-by-user-facette-commandline-setup-description": "El alcance de los programas preinstalados lo decide el usuario",
     "share_my_result": "Comparta sus resultados",
     "ships-systemd-but-disabled-facette-no-systemd-description": "Systemd se envía, pero está deshabilitado de forma predeterminada",
+    "show_importance_options": "Muestra opciones de ponderación por respuesta",
     "simplified-description": "Versión simplificada",
     "slow-release-model-facette-prefer-stable-description": "Las versiones de software disponibles pueden ser más antiguas que la última versión del proveedor",
     "software-admin-answer-console-description": "Quiero instalar software principalmente usando comandos de terminal",
@@ -354,8 +358,5 @@
     "years_old": "años",
     "zorin-pro-description": "Hay una variante 'Zorin Pro' con diseños adicionales de interfaz de usuario y soporte técnico.",
     "zorinos-census-description": "Si no se desinstala o excluye durante la instalación, la herramienta 'zorin-os-census' enviará pings a los servidores del fabricante con fines estadísticos.",
-    "zorinos-description": "Zorin OS es una distribución enfocada para principiantes con una interfaz de usuario similar a Windows",
-    "filter_hides_choosables": "Has decidido ocultar las distribuciones de Linux sin una coincidencia positiva",
-    "include_hidden_choosables": "Añade estas distribuciones de Linux a la lista",
-    "most_clicks_this_month": "Más clicado este mes"
+    "zorinos-description": "Zorin OS es una distribución enfocada para principiantes con una interfaz de usuario similar a Windows"
 }
