@@ -36,6 +36,7 @@ along with this program.  If not, see <http://www.gnu.org/licenses/>.
 <script setup lang="ts">
 import { computed } from 'vue';
 import { useRoute } from 'vue-router';
+import { EntryPointEnum } from '../../../../../../sdk';
 
 declare module 'nuxt/app' {
     interface NuxtLayouts {
@@ -45,6 +46,7 @@ declare module 'nuxt/app' {
 // ---cut---
 definePageMeta({
     layout: 'page',
+    entryPoint: EntryPointEnum.Outgoing
 })
 
 
