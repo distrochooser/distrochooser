@@ -14,9 +14,16 @@ The Distrochooser is a service to help Linux beginners to orientate. The service
 
 ## Versions
 
-|Version|Branch|Remarks
+|Instance|Branch|Version|Remarks
 |--|--|--|
-|distrochooser.de|`main`|The current version|
+|distrochooser.de|`main`|6.x|current|
+|old.distrochooser.de|`viisi`|5.x|legacy version, EOL january 2027|
+|offline|`nuxt`|4.x|offline|
+|offline|`ldc3a`|3.x|offline|
+|offline|`ldc3`|3.x|offline|
+|offline|`ldc2`|2.x|offline|
+|offline|`old`|1.x|offline|
+
 
 # Contribution and code platforms
 
@@ -24,8 +31,6 @@ The distrochooser project is present on following code hosting platforms:
 
 - Github: https://github.com/distrochooser/distrochooser
 - Codeberg: https://codeberg.org/distrochooser/distrochooser
-
-If you plan to contribute, feel free to give a ping first, so work can be coordinated (between plattforms) and efforts can be used in the best possible way. Thank you!
 
 You can find additional informations about contributions in `CONTRIBUTING.md`.
 
