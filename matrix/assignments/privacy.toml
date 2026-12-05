@@ -15,7 +15,10 @@
 # along with this program.  If not, see <http://www.gnu.org/licenses/>.
 
 # We consider opt-out as a negative
-# We consider an repeating mechansism as blocking (e. g. daily or hourly ping)
+# Changed here:
+# Previously: We consider an repeating mechansism as blocking (e. g. daily or hourly ping)
+# Now: After review of feedback, we will consider these as negative, as blocking skews the results too much.
+# This affects: Zorin and the Ubuntus
 
 # For Pop!OS, no known telemetry could be found, but a confusing thread on reddit https://www.reddit.com/r/pop_os/comments/1pblbk8/telemetry/
 # For MX Linux, there are claims around telemetry, but I cannot find any proof for that beside the popcon being available to install
@@ -134,14 +137,14 @@ sources = [
 # Basically a similar situation as with Debian popcon, but as 
 # the popcon will ask for install, here it's enabled and the user 
 # can opt out (which is imo completely fine) - but it's no opt-in
-# therefore we will map it here as blocking as this is also a persistent ping
+# therefore we will map it here as negative as this is also a persistent ping
 
 [assignment.zorinos-census]
 facettes = ["no-telemetry"]
 choosables = [
     "zorinos",
 ]
-how = "blocking"
+how = "negative"
 sources = [
     "zorinos;https://zorin.com/legal/privacy/",
 ]
@@ -156,7 +159,7 @@ choosables = [
     "xubuntu",
     "ubuntumate",
 ]
-how = "blocking"
+how = "negative"
 sources = [
     "ubuntu;https://canonical.com/legal/motd",
 ]
