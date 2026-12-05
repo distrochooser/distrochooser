@@ -53,3 +53,4 @@ from .oldversionwidget import OldVersionWidget
 from .publicstatistics import Stats
 from .click import Click
 from .resultlistfilterconfigwidget import ResultListFilterConfigWidget
+from .glossary import Glossary

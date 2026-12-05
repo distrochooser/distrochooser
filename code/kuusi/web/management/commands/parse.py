@@ -34,6 +34,7 @@ from web.models import (
     FacetteBehaviour,
     Page,
     SessionVersion,
+    Glossary,
 )
 from web.management.commands.modules.parse import (
     create_version,
@@ -43,6 +44,7 @@ from web.management.commands.modules.parse import (
     create_facettes,
     create_facette_behaviours,
     create_assignments,
+    create_glossary,
 )
 from web.matrix import get_matrix_content
 from logging import getLogger, ERROR
@@ -109,6 +111,11 @@ class Command(BaseCommand):
             self.get_or_default, parsed_toml["behaviour"]
         )
 
+        new_glossaries = create_glossary(
+            self.get_or_default,
+            parsed_toml["glossary"] if "glossary" in parsed_toml else {},
+        )
+
         cache.clear()
         logger.info("")
         logger.info(f"Summary for file {file_path}")
@@ -133,6 +140,9 @@ class Command(BaseCommand):
         )
         logger.info(
             f"Created/ updated {len(new_behaviours)} behaviours. In DB={FacetteBehaviour.objects.all().count()}"
+        )
+        logger.info(
+            f"Created/ updated {len(new_glossaries)} glosssaries. In DB={Glossary.objects.all().count()}"
         )
 
     def get_or_default(self, prop: str, raw: Dict) -> Any:

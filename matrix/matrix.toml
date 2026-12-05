@@ -43,3 +43,5 @@
 #include ./assignments/pricing.toml
 #include ./assignments/init.toml
 #include ./assignments/privacy.toml
+
+#include ./glossary/glossary.toml

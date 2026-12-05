@@ -32,40 +32,16 @@ along with this program.  If not, see <http://www.gnu.org/licenses/>.
 <script lang="ts" setup>
 import { computed } from 'vue';
 import { useSessionStore } from '../states/session';
-
+import { getTextParts } from '../util/texts';
 
 let sessionStore = useSessionStore();
-interface BannerPart {
-    type: "text" | "link",
-    content: string;
-}
 const parts = computed(() => {
-    let result: BannerPart[] = []
     if (!sessionStore.session || !sessionStore.session.banner) {
-        return result
+        return []
     }
     const pattern = /https\:\/\/[^\s]+/gm
     const actualText = sessionStore.__i(sessionStore.session.banner)
 
-    const links = [...actualText.matchAll(pattern)];
-    let rawText = actualText
-    links.forEach((l) => rawText = rawText.replace(l.toString(), "#"))
-    const rawParts = rawText.split("#")
-    rawParts.forEach((value) => {
-        if (value) {
-            const nextLink = links[result.length]
-            result.push({
-                "type": "text",
-                "content": value
-            })
-            if (nextLink) {
-                result.push({
-                    "type": "link",
-                    "content": nextLink.toString()
-                })
-            }
-        }
-    })
-    return result
+    return getTextParts(actualText, pattern)
 });
 </script>

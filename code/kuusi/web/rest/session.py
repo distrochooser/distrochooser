@@ -20,7 +20,12 @@ from typing import Dict, Any
 
 from django.shortcuts import get_object_or_404
 from drf_spectacular.types import OpenApiTypes
-from drf_spectacular.utils import OpenApiParameter, OpenApiResponse, extend_schema
+from drf_spectacular.utils import (
+    OpenApiParameter,
+    OpenApiResponse,
+    extend_schema,
+    extend_schema_field,
+)
 from kuusi.settings import (
     FRONTEND_URL,
     KUUSI_ICON,
@@ -50,6 +55,7 @@ from web.models import (
     SessionVersion,
     Violation,
     Page,
+    Glossary,
 )
 from web.rest.page import PageSerializer
 from web.util import (
@@ -118,6 +124,12 @@ class MetaTagViewset(ListModelMixin, GenericViewSet):
         return Response(serializer.data)
 
 
+class GlossarySerializer(serializers.ModelSerializer):
+    class Meta:
+        model = Glossary
+        fields = "__all__"
+
+
 class SessionSerializer(serializers.ModelSerializer, MetaTagsSerializer):
     language_codes = serializers.DictField(default=AVAILABLE_LANGUAGES)
     imprint_data = serializers.CharField(default=IMPRINT)
@@ -139,6 +151,7 @@ class SessionSerializer(serializers.ModelSerializer, MetaTagsSerializer):
     visitor_count = serializers.SerializerMethodField()
     initial_pages = serializers.SerializerMethodField()
     banner = serializers.CharField(default=KUUSI_BANNER)
+    glossary = serializers.SerializerMethodField()
 
     class Meta:
         model = Session
@@ -168,6 +181,7 @@ class SessionSerializer(serializers.ModelSerializer, MetaTagsSerializer):
             "is_feedback_mode_enabled",
             "previous_version_url",
             "score_map",
+            "glossary",
         )
 
     def get_session_origin(self, obj: Session) -> str | None:
@@ -204,6 +218,10 @@ class SessionSerializer(serializers.ModelSerializer, MetaTagsSerializer):
         return PageSerializer(
             instance=Page.get_session_version_pages(obj.version), many=True
         ).data
+
+    @extend_schema_field(field=GlossarySerializer(many=True))
+    def get_glossary(self, _: Session) -> list:
+        return GlossarySerializer(instance=Glossary.objects.all(), many=True).data
 
 
 class SessionVersionSerializer(serializers.ModelSerializer):

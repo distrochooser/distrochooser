@@ -22,3 +22,4 @@ from .facettes import *
 from .page import *
 from .version import *
 from .widget import *
+from .glossary import *

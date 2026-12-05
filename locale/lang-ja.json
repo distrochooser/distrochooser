@@ -361,5 +361,6 @@
     "zorinos-description": "Zorin OS は、Windows ライクなユーザーインターフェースを備えた、初心者向けのディストリビューションです。",
     "feedback_remark_bold": "開発者からの要望",
     "feedback_remark": "建設的なフィードバックをお願いします。バグを見つけた場合は、問題が特定できるようにできるだけ詳細に記述してください。ありがとうございます。",
-    "feedback_discussion_options": "当社にも複数のプラットフォームで直接連絡していただけます！"
+    "feedback_discussion_options": "当社にも複数のプラットフォームで直接連絡していただけます！",
+    "glossary-title": "定義"
 }

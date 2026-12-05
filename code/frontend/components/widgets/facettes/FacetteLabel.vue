@@ -19,7 +19,7 @@ along with this program.  If not, see <http://www.gnu.org/licenses/>.
 
     <label class="form-check-label me-2" :class="{ 'fw-bold': isSelected }" :for="props.facette.id.toString()"
         @click="handleClick">
-        <LanguageTranslation :translation-key="props.facette.description" />
+        <LanguageTranslation :translation-key="props.facette.description" :no-clicks="true" />
     </label>
     <div>
         <Importance v-if="store.showImportanceOptions && isSelected" :facette="props.facette" />

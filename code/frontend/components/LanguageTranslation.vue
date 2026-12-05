@@ -18,7 +18,15 @@ along with this program.  If not, see <http://www.gnu.org/licenses/>.
 <template>
   <span v-on:click="toggleEditing($event)"
     :class="{ 'needs-translation': sessionStore.isTranslating && isUntranslated, 'hover-translation': sessionStore.isTranslating }">
-    <span>{{ computedValue }}</span>
+    <span v-for="(value, key) in computedValueWithGlossary" :key="key">
+      <span v-if="value.type == 'text'">{{ value.content }}</span>
+      <span href="#" @click="showGlossaryEntry(value.content)" v-else>
+        <span class="glossary-entry" :title="sessionStore.__i(value.replacement)">{{ value.content
+          }}</span>
+      </span>
+      <GlossaryCard v-if="shownGlossaryEntries.indexOf(value.content) !== -1" :glossary-entry="value"
+        :on-close="(key) => hideGlossaryEntry(key)" />
+    </span>
     <span class="fs-6 top-0 start-100 translate-middle badge rounded-pill bg-warning translation-tooltip"
       v-if="sessionStore.isTranslating && proposals.length > 0">
       <Icon name="ion:chatbubbles-sharp"></Icon> {{ proposals.length }}
@@ -34,14 +42,61 @@ along with this program.  If not, see <http://www.gnu.org/licenses/>.
 import { computed, ref, watch } from 'vue';
 import { useSessionStore } from '../states/session';
 import TranslationEditor from './TranslationEditor.vue';
+import { getTextParts } from '../util/texts.ts';
+import GlossaryCard from './GlossaryCard.vue';
 
 interface TranslationProps {
   translationKey: string;
+  noClicks?: boolean;
 }
 
 const sessionStore = useSessionStore();
 const props = defineProps<TranslationProps>();
 const computedValue = computed(() => sessionStore.__i(props.translationKey))
+
+const shownGlossaryEntries = ref<string[]>([])
+
+const showGlossaryEntry = (key: string) => {
+  if (props.noClicks) {
+    return;
+  }
+  shownGlossaryEntries.value.push(key)
+}
+const hideGlossaryEntry = (key: string) => {
+  shownGlossaryEntries.value = shownGlossaryEntries.value.filter(v => v !== key)
+}
+
+const computedValueWithGlossary = computed(() => {
+  let parts = getTextParts(computedValue.value, null)
+  if (sessionStore.session.glossary.length == 0) {
+    return parts
+  }
+  let finalParts = []
+  parts.forEach(part => {
+    if (part.type == "text") {
+      for (const entry of sessionStore.session.glossary) {
+        if (part.content.toLowerCase().indexOf(entry.key.toLowerCase()) !== -1) {
+          const newParts = getTextParts(part.content, new RegExp(entry.key, "g"))
+          if (newParts.length > 0) {
+            finalParts.push(...newParts.map(v => {
+              if (v.type === "match") {
+                v.replacement = entry.value
+              }
+              return v
+            }))
+          } else {
+            finalParts.push(part)
+          }
+        } else {
+          finalParts.push(part)
+        }
+      }
+    }
+  })
+
+  return finalParts
+})
+
 const isAdded = computed(() => sessionStore.languageFeedback.filter(l => l.session == sessionStore.session.id && l.languageKey == props.translationKey).length != 0)
 const isEditing = ref(false);
 const closeEdit = () => {
@@ -83,23 +138,36 @@ watch(computedValue, value => {
   border-bottom: 1px dotted $missing-language-color;
 }
 
-.translation-window {
-  position: fixed;
-  top: 5%;
-  left: 33%;
-  width: 33%;
-}
-
 .hover-translation {
   cursor: crosshair;
-}
-
-.vote-button {
-  cursor: pointer;
 }
 
 .translation-tooltip {
   font-size: small !important;
   display: inline-table;
+}
+
+.glossary-entry {
+  border-bottom: 1px dotted $primary;
+  text-decoration: none;
+  cursor: help;
+
+  span {
+    text-decoration: none;
+  }
+}
+
+.glossary-card {
+  z-index: 10000000;
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+
+  .card-link {
+    width: 100%;
+    text-align: center;
+    display: block;
+  }
 }
 </style>

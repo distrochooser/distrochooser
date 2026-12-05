@@ -361,5 +361,6 @@
     "zorinos-description": "Zorin OS est une distribution destinée aux débutants avec une interface utilisateur de type Windows",
     "feedback_remark_bold": "Un appel des développeurs",
     "feedback_remark": "Si vous trouvez un bug, veuillez être le plus détaillé possible afin que nous puissions identifier le problème. Merci de votre feedback constructif.",
-    "feedback_discussion_options": "Tu peux aussi nous contacter directement sur plusieurs plateformes !"
+    "feedback_discussion_options": "Tu peux aussi nous contacter directement sur plusieurs plateformes !",
+    "glossary-title": "Définition"
 }

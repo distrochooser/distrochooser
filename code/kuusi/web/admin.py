@@ -53,6 +53,7 @@ from web.models import (
     Stats,
     Click,
     ResultListFilterConfigWidget,
+    Glossary,
 )
 
 from django.utils.timezone import now
@@ -279,9 +280,14 @@ class FacetteAssignmentAdmin(admin.ModelAdmin):
     list_filter = ["assignment_type"]
 
 
+class GlossaryAdmin(admin.ModelAdmin):
+    list_display = ("key", "value", "links")
+
+
 [
     admin.site.register(*models)
     for models in [
+        (Glossary, GlossaryAdmin),
         (Stats, StatsAdmin),
         (Click, ClickAdmin),
         (OldVersionWidget,),

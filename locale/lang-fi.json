@@ -361,5 +361,6 @@
     "zorinos-description": "Zorin OS on aloittelijoille suunnattu jakelu jossa on Windows tyyppinen käyttöliittymä",
     "feedback_remark_bold": "Kehittäjien huomautus",
     "feedback_remark": "Ole rakentava. Jos löydät bugia, ole mahdollisimman yksityiskohtainen, jotta voimme tunnistaa ongelman. Kiitos.",
-    "feedback_discussion_options": "Voit myös ottaa meihin yhteyttä useilla alustoilla!"
+    "feedback_discussion_options": "Voit myös ottaa meihin yhteyttä useilla alustoilla!",
+    "glossary-title": "Määritelmä"
 }
