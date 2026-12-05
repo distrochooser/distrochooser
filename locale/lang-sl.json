@@ -358,5 +358,8 @@
     "years_old": "let",
     "zorin-pro-description": "Obstaja variant 'Zorin Pro' z dodatnimi zasloni interfejsa in tehnično podporo.",
     "zorinos-census-description": "Če storitev 'zorin-os-census' ne odstranite ali izključite med namestitvijo, bo orodje 'zorin-os-census' pošiljal ping na serverje proizvajalca za statistične namene.",
-    "zorinos-description": "Zorin OS je distribucija Linuxa, osredotočena na začetnike, z uporabniškim vmesnikom, podobnim sistemu Windows"
+    "zorinos-description": "Zorin OS je distribucija Linuxa, osredotočena na začetnike, z uporabniškim vmesnikom, podobnim sistemu Windows",
+    "feedback_remark_bold": "Molba programerjev",
+    "feedback_remark": "Prosim, bodite konstruktivni. Če opazite napako, prosim, bodite čim več podrobni, da lahko prepoznamo težavo. Hvala.",
+    "feedback_discussion_options": "Prav tako nas lahko kontaktiraš neposredno na več platformah!"
 }

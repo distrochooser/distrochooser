@@ -358,5 +358,8 @@
     "years_old": "vuotta",
     "zorin-pro-description": "On olemassa variantti nimeltä 'Zorin Pro'",
     "zorinos-census-description": "Jos 'zorin-os-census' ei poisteta asennuksesta eikä sitä ole suljettu pois asennuksen aikana, työkalu 'zorin-os-census' lähettää pingi valmistajan palvelimille tilastollisten tarkoituksiin.",
-    "zorinos-description": "Zorin OS on aloittelijoille suunnattu jakelu jossa on Windows tyyppinen käyttöliittymä"
+    "zorinos-description": "Zorin OS on aloittelijoille suunnattu jakelu jossa on Windows tyyppinen käyttöliittymä",
+    "feedback_remark_bold": "Kehittäjien huomautus",
+    "feedback_remark": "Ole rakentava. Jos löydät bugia, ole mahdollisimman yksityiskohtainen, jotta voimme tunnistaa ongelman. Kiitos.",
+    "feedback_discussion_options": "Voit myös ottaa meihin yhteyttä useilla alustoilla!"
 }

@@ -358,5 +358,8 @@
     "years_old": "jaar oud",
     "zorin-pro-description": "Er is een variant genaamd 'Zorin Pro' met extra gebruikersinterface-lay-outs en technische ondersteuning.",
     "zorinos-census-description": "Als 'zorin-os-census' niet wordt gedeïnstalleerd of uitgesloten tijdens de installatie, zal de tool 'zorin-os-census' pingen naar de fabrikantenservers voor statistische doeleinden.",
-    "zorinos-description": "Zorin OS is een op beginners gerichte distributie met een Windows-achtige gebruikersinterface"
+    "zorinos-description": "Zorin OS is een op beginners gerichte distributie met een Windows-achtige gebruikersinterface",
+    "feedback_remark_bold": "Een oproep van de ontwikkelaars",
+    "feedback_remark": "Wees constructief. Als je een bug vindt, geef dan zo veel mogelijk details, zodat we het probleem kunnen identificeren. Dank je wel.",
+    "feedback_discussion_options": "Je kunt ons ook direct op verschillende platforms benaderen!"
 }

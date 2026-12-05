@@ -358,5 +358,8 @@
     "years_old": "Jahre alt",
     "zorin-pro-description": "Es gibt eine Variante namens 'Zorin Pro' mit zusätzlichen Benutzeroberflächen-Layouts und technischem Support.",
     "zorinos-census-description": "Wenn 'zorin-os-census' nicht deinstalliert oder bei der Installation ausgeschlossen wird, sendet das Tool 'zorin-os-census' zu statistischen Zwecken Anfragen an die Hersteller-Server.",
-    "zorinos-description": "ZorinOS ist eine benutzerfreundliche Distribution mit an Windows erinnernder Oberfläche"
+    "zorinos-description": "ZorinOS ist eine benutzerfreundliche Distribution mit an Windows erinnernder Oberfläche",
+    "feedback_remark_bold": "Ein Hinweis der Entwickler",
+    "feedback_remark": "Bitte sei konstruktiv. Wenn du einen Bug findest, gib bitte so viele Details wie möglich an, damit wir das Problem erkennen können. Danke.",
+    "feedback_discussion_options": "Du kannst uns auch direkt auf verschiedenen Plattformen kontaktieren!"
 }

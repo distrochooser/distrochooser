@@ -358,5 +358,8 @@
     "years_old": "yaş",
     "zorin-pro-description": "Ek kullanıcı arayüzü düzenleri ve teknik destek ile 'Zorin Pro' adında bir varyant var.",
     "zorinos-census-description": "'zorin-os-census' kaldırılmaz veya kurulum sırasında hariç tutulmazsa, araç 'zorin-os-census' istatistiksel amaçlar için üretici sunucularına ping gönderecektir.",
-    "zorinos-description": "Zorin OS, Windows benzeri bir kullanıcı arayüzü ile başlangıç odaklı bir dağıtımdır"
+    "zorinos-description": "Zorin OS, Windows benzeri bir kullanıcı arayüzü ile başlangıç odaklı bir dağıtımdır",
+    "feedback_remark_bold": "Geliştiricilerden bir çağrı",
+    "feedback_remark": "Lütfen yapıcı olun. Eğer bir hata bulduysanız, sorunun tespit etmemiz için mümkün olduğunca detaylı olun. Teşekkürler.",
+    "feedback_discussion_options": "Doğrudan birkaç platform üzerinden de bizimle iletişime geçebilirsin!"
 }

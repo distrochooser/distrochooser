@@ -358,5 +358,8 @@
     "years_old": "歳",
     "zorin-pro-description": "「Zorin Pro」というバリアントがあり、追加のユーザーインターフェースレイアウトと技術サポートが付属しています。",
     "zorinos-census-description": "インストール時にアンインストールまたは除外されない限り、ツール「zorin-os-census」は統計目的でメーカーのサーバーにpingを送信します。",
-    "zorinos-description": "Zorin OS は、Windows ライクなユーザーインターフェースを備えた、初心者向けのディストリビューションです。"
+    "zorinos-description": "Zorin OS は、Windows ライクなユーザーインターフェースを備えた、初心者向けのディストリビューションです。",
+    "feedback_remark_bold": "開発者からの要望",
+    "feedback_remark": "建設的なフィードバックをお願いします。バグを見つけた場合は、問題が特定できるようにできるだけ詳細に記述してください。ありがとうございます。",
+    "feedback_discussion_options": "当社にも複数のプラットフォームで直接連絡していただけます！"
 }

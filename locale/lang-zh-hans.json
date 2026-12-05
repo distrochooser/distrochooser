@@ -358,5 +358,8 @@
     "years_old": "岁",
     "zorin-pro-description": "有一个名为“Zorin Pro”的变体，它提供额外的用户界面布局和技术支持。",
     "zorinos-census-description": "如果未在安装过程中卸载或排除，工具 'zorin-os-census' 将会向制造商服务器发送 ping 以进行统计目的。",
-    "zorinos-description": "Zorin OS 是一款面向初学者的 Linux 发行版，拥有类似 Windows 的用户界面$"
+    "zorinos-description": "Zorin OS 是一款面向初学者的 Linux 发行版，拥有类似 Windows 的用户界面$",
+    "feedback_remark_bold": "开发人员的呼吁",
+    "feedback_remark": "请提出建设性的意见。如果你发现了错误，请尽可能详细地描述，以便我们能够识别问题。谢谢。",
+    "feedback_discussion_options": "你也可以在多个平台上直接联系我们！"
 }

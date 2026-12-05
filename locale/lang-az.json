@@ -358,5 +358,8 @@
     "years_old": "yaşındadır",
     "zorin-pro-description": "“Zorin Pro” adlı bir variant var",
     "zorinos-census-description": "Əgər uninstall olunmasa və ya quraşdırma zamanı istisna edilməsə, 'zorin-os-census' aləti statistik məqsədlər üçün istehsalçı serverlərinə ping göndərəcək.",
-    "zorinos-description": "Zorin OS, Windows-a bənzər istifadəçi interfeysi ilə yeni başlayanlar mərkəzli paylanmadır"
+    "zorinos-description": "Zorin OS, Windows-a bənzər istifadəçi interfeysi ilə yeni başlayanlar mərkəzli paylanmadır",
+    "feedback_remark_bold": "İnkişafçıların məsləhəti",
+    "feedback_remark": "Zəhmət olmasa, konstruktiv olun. Əgər bir bug tapırsınızsa, məsələni müəyyən edə bilmək üçün mümkün qədər detallı olun. Təşəkkür edirik.",
+    "feedback_discussion_options": "Siz bizimlə birbaşa bir neçə platformada da əlaqə saxlaya bilərsiniz!"
 }

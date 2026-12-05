@@ -360,5 +360,8 @@
     "years_old": "years old",
     "zorin-pro-description": "There is a variant 'Zorin Pro' with additional user interface layouts and tech support.",
     "zorinos-census-description": "If 'zorin-os-census' isn't uninstalled or excluded during installation, the tool will ping manufacturer servers for stats.",
-    "zorinos-description": "Zorin OS is a beginner focused Linux distribution with a windows-like user interface"
+    "zorinos-description": "Zorin OS is a beginner focused Linux distribution with a windows-like user interface",
+    "feedback_remark_bold": "A note from the developers",
+    "feedback_remark": "Please be constructive. If you think a bug, please be as detailed as possible so we can identify the issue. Thank you.",
+    "feedback_discussion_options": "You can also contact us directly on several platforms!"
 }

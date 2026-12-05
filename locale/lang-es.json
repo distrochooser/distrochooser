@@ -358,5 +358,8 @@
     "years_old": "años",
     "zorin-pro-description": "Hay una variante 'Zorin Pro' con diseños adicionales de interfaz de usuario y soporte técnico.",
     "zorinos-census-description": "Si no se desinstala o excluye durante la instalación, la herramienta 'zorin-os-census' enviará pings a los servidores del fabricante con fines estadísticos.",
-    "zorinos-description": "Zorin OS es una distribución enfocada para principiantes con una interfaz de usuario similar a Windows"
+    "zorinos-description": "Zorin OS es una distribución enfocada para principiantes con una interfaz de usuario similar a Windows",
+    "feedback_remark_bold": "Consejo de los desarrolladores",
+    "feedback_remark": "Por favor, sé constructivo/a. Si encuentras un error, por favor, sé lo más detallado posible para que podamos identificar el problema. Gracias.",
+    "feedback_discussion_options": "¡También puedes contactarnos directamente en varias plataformas!"
 }
