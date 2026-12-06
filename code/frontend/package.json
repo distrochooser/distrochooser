@@ -23,7 +23,7 @@
     "@popperjs/core": "^2.11.8",
     "all-contributors-cli": "^7.0.0",
     "bootstrap": "^5.3.8",
-    "nuxt": "4.6.4",
+    "nuxt": "^4.7.1",
     "pinia": "^4.1.0",
     "sass": "^1.107.0",
     "sass-loader": "^17.1.0",
