@@ -244,9 +244,11 @@ class ChoosableAdmin(admin.ModelAdmin):
 
 class ViolationAdmin(admin.ModelAdmin):
     list_display = (
-        "reason",
         "user_agent",
+        "created",
         "valid_until",
+        "reason",
+        "more_context",
         "last_hit",
         "hits",
         "invalidated",

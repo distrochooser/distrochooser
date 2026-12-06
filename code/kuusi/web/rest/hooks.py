@@ -55,18 +55,19 @@ def do_hook_request(payload: dict):
         pass
 
 
-def fire_hook(content, session: Session, title: str, color: int):
+def fire_hook(content, session: Session | None, title: str, color: int, link: str):
     if not DISCORD_HOOK:
         return
     if not content or len(content) == 0:
         return
+
     instance_url = parse_url(KUUSI_URL)
-
-    lang_code = standardize_tag(session.language_code, macro=True)
-    flag_str = get_flag_str(lang_code)
-
-    ref = "" if not session.referrer else f" from: {session.referrer}"
-    session_link = KUUSI_URL + f"/{session.language_code}/{session.result_id}"
+    ref = None
+    session_link = None
+    lang_code = None
+    if session:
+        ref = "" if not session.referrer else f" from: {session.referrer}"
+        lang_code = session.language_code
     data = {
         "username": f"{instance_url.host}",
         "avatar_url": KUUSI_ICON,
@@ -80,16 +81,24 @@ def fire_hook(content, session: Session, title: str, color: int):
             "fields": [
                 {
                     "name": "Language",
-                    "value": f"{session.language_code}",
+                    "value": lang_code,
                 },
                 {
                     "name": "Session",
-                    "value": f"{session}@{instance_url.host} ({session.referrer if session.referrer else 'no referrer'})",
+                    "value": (
+                        f"{session}@{instance_url.host} ({ref})" if session else None
+                    ),
                 },
-                {"name": "Browser", "value": session.user_agent},
+                {
+                    "name": "Browser",
+                    "value": session.user_agent if session else None,
+                },
                 {"name": title, "value": content},
-                {"name": "Session link", "value": session_link},
+                {"name": "Link", "value": link},
             ],
         }
     ]
+    data["embeds"][0]["fields"] = list(
+        filter(lambda f: f["value"] is not None, data["embeds"][0]["fields"])
+    )
     do_hook_request(data)

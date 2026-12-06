@@ -38,12 +38,7 @@ from django.core.cache import cache
 class CreateLanguageFeedbackSerializer(serializers.ModelSerializer):
     class Meta:
         model = LanguageFeedback
-        fields = (
-            "id",
-            "language_key",
-            "value",
-            "voter_id"
-        )
+        fields = ("id", "language_key", "value", "voter_id")
 
 
 class LanguageFeedbackSerializer(serializers.ModelSerializer):
@@ -85,7 +80,7 @@ class LanguageFeedbackViewSet(ListModelMixin, GenericViewSet):
                 OpenApiTypes.STR,
                 OpenApiParameter.QUERY,
                 description="A optional voter id to identify user owned proposals",
-                required=False
+                required=False,
             ),
         ],
     )
@@ -143,14 +138,18 @@ class LanguageFeedbackViewSet(ListModelMixin, GenericViewSet):
         )
         result.save()
 
-        fire_hook(f"{language_key} ➡️ {session.language_code} ➡️ {value}", session, "🗣️ Language suggestion", 	2420928)
+        fire_hook(
+            f"{language_key} ➡️ {session.language_code} ➡️ {value}",
+            session,
+            "🗣️ Language suggestion",
+            2420928,
+            None,
+        )
 
         serializer = LanguageFeedbackSerializer(result)
 
         # Clear the cache possibly built by get_translation_haystack
-        cache.delete(
-           f"translation-{session.language_code}-feedback"
-        )
+        cache.delete(f"translation-{session.language_code}-feedback")
 
         serializer.context["session_pk"] = session_pk
         return Response(serializer.data)
@@ -176,7 +175,5 @@ class LanguageFeedbackViewSet(ListModelMixin, GenericViewSet):
             session=session
         ).delete()
         # Clear the cache possibly built by get_translation_haystack
-        cache.delete(
-           f"translation-{session.language_code}-feedback"
-        )
+        cache.delete(f"translation-{session.language_code}-feedback")
         return Response()

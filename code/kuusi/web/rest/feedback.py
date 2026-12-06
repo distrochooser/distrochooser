@@ -24,6 +24,7 @@ from rest_framework.response import Response
 from rest_framework.viewsets import GenericViewSet
 from web.models import GivenFeedback, Session
 from web.rest.hooks import fire_hook
+from kuusi.settings import KUUSI_URL
 
 
 class CreateGivenFeedbackSerializer(serializers.ModelSerializer):
@@ -68,11 +69,14 @@ class GivenFeedbackViewset(GenericViewSet):
         result = GivenFeedback(session=session, text=text, is_bug=is_bug)
         result.save()
 
+        session_link = KUUSI_URL + f"/{session.language_code}/{session.result_id}"
+
         fire_hook(
             text,
             session,
             "Text Feedback" if not is_bug else "Bug Report",
             5814783 if not is_bug else 12261914,
+            session_link,
         )
 
         serializer = GivenFeedbackSerializer(result)

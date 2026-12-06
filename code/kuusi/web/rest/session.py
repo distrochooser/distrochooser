@@ -28,6 +28,7 @@ from drf_spectacular.utils import (
 )
 from kuusi.settings import (
     FRONTEND_URL,
+    KUUSI_URL,
     KUUSI_ICON,
     KUUSI_LOGO,
     KUUSI_NAME,
@@ -41,6 +42,7 @@ from kuusi.settings import (
     PREVIOUS_VERSION_URL,
     SCORE_MAP,
     KUUSI_BANNER,
+    AUTO_VIOLATION_CREATE,
 )
 from rest_framework import serializers, status
 from rest_framework.mixins import ListModelMixin
@@ -58,6 +60,7 @@ from web.models import (
     Glossary,
 )
 from web.rest.page import PageSerializer
+from web.rest.hooks import fire_hook
 from web.util import (
     get_translation_haystack,
     AVAILABLE_LANGUAGES,
@@ -69,7 +72,9 @@ from web.util import (
 )
 from django.core.cache import cache
 from django.http.response import HttpResponse
+from django.http.request import HttpRequest
 from django.utils.timezone import now
+from user_agents import parse
 
 
 class MetaTagsSerializer(serializers.Serializer):
@@ -401,13 +406,43 @@ class SessionViewSet(ViewSet):
             ),
         },
     )
-    def create(self, request):
+    def create(self, request: HttpRequest):
         lang = get_valid_language_code(request.query_params.get("lang"))
         old_result_id = request.query_params.get("result_id")
         referrer = request.query_params.get("referrer")
         user_agent = request.query_params.get("user_agent")
         entry_point = request.query_params.get("entry_point")
 
+        if user_agent and entry_point:
+            # See ADR-0042
+            try:
+                parsed = parse(user_agent)
+                entry_point_str = str(entry_point)
+                if parsed.is_bot and entry_point_str in AUTO_VIOLATION_CREATE:
+                    # Look if there is another invalidated Violation
+                    has_invalidated = Violation.objects.filter(
+                        user_agent=user_agent, invalidated=True
+                    ).exists()
+                    has_active = Violation.objects.filter(
+                        user_agent=user_agent, invalidated=False
+                    ).exists()
+                    if not has_invalidated and not has_active:
+                        got = Violation(
+                            invalidated=True,
+                            user_agent=user_agent,
+                            reason="Please follow the robots.txt instructions.",
+                            more_context=f"Auto violation hit. Hitted entry point was {entry_point}",
+                        )
+                        got.save()
+                        fire_hook(
+                            f"{user_agent}, hit: {entry_point}",
+                            None,
+                            f"Pending Violation on {KUUSI_URL} #{got.pk}",
+                            9127187,
+                            None,
+                        )
+            except:
+                pass
         # As the session endpoint is _the_ central endpoint -> use for blocking
         # See ADR-0036 for details
         violations = Violation.objects.filter(user_agent=user_agent, invalidated=False)

@@ -35,6 +35,7 @@
 |ENABLE_FEEDBACK_MODE|Controls if the user can give feedback to mappings inside the UI|
 |PREVIOUS_VERSION_URL|Can be empty. If set, a remark is displayed for session id's starting with a given `PREVIOUS_VERSION_PREFIX`|
 |PREVIOUS_VERSION_PREFIX|Can be empty. If set, it can be use to show an alert to users, allowing redirecting to `PREVIOUS_VERSION_URL/<language>/<id>`|
+|AUTO_VIOLATION_CREATE|An array of names (!) of `Session.EntryPointChoice` to create a invalidated violation on. See ADR-0042|
 
 ## Install
 

@@ -157,6 +157,7 @@ class AssignmentFeedbackViewSet(ListModelMixin, GenericViewSet):
             session,
             f"{'👍' if is_positive else '👎'} Assignment vote",
             15762475,
+            None,
         )
         # Clear the cache that has might been created previously
         cache_key = f"facetteassignment-{assignment_obj.pk}-votes"
@@ -282,6 +283,7 @@ class FeedbackViewSet(ListModelMixin, GenericViewSet):
             session,
             f"{'👍' if is_positive else '👎'} Choosable feedback vote",
             15864269,
+            None,
         )
 
         serializer = FeedbackSerializer(result)
