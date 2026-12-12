@@ -371,5 +371,7 @@
     "facette-no-guiding-cli-setup-description": "Eu prefiro configurar meu sistema sem um assistente de instalação diretamente no terminal.",
     "installation-guiding-page-text": "Algumas distribuições usam programas de instalação, outras permitem que o usuário configure o sistema livremente. O que você precisa?",
     "installation-guiding-page-title": "Instalação: Ajuda",
-    "no-guiding-cli-setup-description": "A instalação é baseada em console e pode ser feita em uma ordem flexível e definida pelo usuário."
+    "no-guiding-cli-setup-description": "A instalação é baseada em console e pode ser feita em uma ordem flexível e definida pelo usuário.",
+    "init-description": "init",
+    "init-used-positive-description": "Usa 'init' para iniciar o sistema."
 }

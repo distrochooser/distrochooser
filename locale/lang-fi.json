@@ -371,5 +371,7 @@
     "facette-no-guiding-cli-setup-description": "Haluan asentaa järjestelmäni ilman asennusavustajaa suoraan komentoriviltä.",
     "installation-guiding-page-text": "Jotkin jakauma käyttää asennusohjelmia, toiset sallivat käyttäjän konfiguroida järjestelmä vapaasti. Mitä tarvitset?",
     "installation-guiding-page-title": "Asennus: Apua",
-    "no-guiding-cli-setup-description": "Asennus tapahtuu komentorivillä ja sen voi määrittää joustavasti käyttäjän määrittelemällä järjestyksellä."
+    "no-guiding-cli-setup-description": "Asennus tapahtuu komentorivillä ja sen voi määrittää joustavasti käyttäjän määrittelemällä järjestyksellä.",
+    "init-description": "init",
+    "init-used-positive-description": "Käyttää 'init'-ohjelmaa järjestelmän käynnistämiseen."
 }

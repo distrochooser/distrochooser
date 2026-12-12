@@ -371,5 +371,7 @@
     "facette-no-guiding-cli-setup-description": "Ich ziehe es vor, mein System ohne einen Installationsassistenten direkt in der Kommandozeile einzurichten.",
     "installation-guiding-page-text": "Manche Distributionen nutzen Installationsprogramme, andere lassen den Benutzer das System frei konfigurieren. Was brauchst du?",
     "installation-guiding-page-title": "Installation: Hilfe",
-    "no-guiding-cli-setup-description": "Die Installation erfolgt über die Konsole und kann in einer flexiblen, benutzerdefinierten Reihenfolge durchgeführt werden."
+    "no-guiding-cli-setup-description": "Die Installation erfolgt über die Konsole und kann in einer flexiblen, benutzerdefinierten Reihenfolge durchgeführt werden.",
+    "init-description": "Init",
+    "init-used-positive-description": "Nutzt 'init' zum Hochfahren des Systems."
 }

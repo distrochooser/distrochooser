@@ -371,5 +371,7 @@
     "facette-no-guiding-cli-setup-description": "Je préfère configurer mon système sans assistant d'installation directement dans la ligne de commande.",
     "installation-guiding-page-text": "Certaines distributions utilisent des programmes d'installation, d'autres permettent à l'utilisateur de configurer librement le système. Qu'est-ce dont tu as besoin ?",
     "installation-guiding-page-title": "Installation : Aide",
-    "no-guiding-cli-setup-description": "L'installation se fait en ligne de commande et peut être personnalisée dans un ordre flexible."
+    "no-guiding-cli-setup-description": "L'installation se fait en ligne de commande et peut être personnalisée dans un ordre flexible.",
+    "init-description": "init",
+    "init-used-positive-description": "Utilise 'init' pour démarrer le système."
 }

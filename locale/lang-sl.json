@@ -371,5 +371,7 @@
     "facette-no-guiding-cli-setup-description": "Radije namestijo svoj sistem brez pomagala za namestitev neposredno v vrstici ukazov.",
     "installation-guiding-page-text": "Nekatere distribucije uporabljajo namestitvena programa, druge pa uporabniku dovolijo brezplačno konfiguriranje sistema. Kaj potrebuješ?",
     "installation-guiding-page-title": "Namestitev: Pomoč",
-    "no-guiding-cli-setup-description": "Namestitev je konsolna in jo lahko izvedete v fleksibilnem, uporabniško določenem vrstnem redu."
+    "no-guiding-cli-setup-description": "Namestitev je konsolna in jo lahko izvedete v fleksibilnem, uporabniško določenem vrstnem redu.",
+    "init-description": "init",
+    "init-used-positive-description": "Uporablja 'init' za zaženje sistema."
 }

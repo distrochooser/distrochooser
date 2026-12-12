@@ -371,5 +371,7 @@
     "facette-no-guiding-cli-setup-description": "Wolałbym skonfigurować mój system bez asystenta instalacji bezpośrednio w wierszu poleceń.",
     "installation-guiding-page-text": "Niektóre dystrybucje używają programów instalacyjnych, inne pozwalają użytkownikowi swobodnie skonfigurować system. Czego potrzebujesz?",
     "installation-guiding-page-title": "Instalacja: Pomoc",
-    "no-guiding-cli-setup-description": "Instalacja jest oparta na konsoli i może być przeprowadzana w elastycznej, zdefiniowanej przez użytkownika kolejności."
+    "no-guiding-cli-setup-description": "Instalacja jest oparta na konsoli i może być przeprowadzana w elastycznej, zdefiniowanej przez użytkownika kolejności.",
+    "init-description": "inicjalizacja",
+    "init-used-positive-description": "Używa 'init', aby uruchomić system."
 }

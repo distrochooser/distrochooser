@@ -371,5 +371,7 @@
     "facette-no-guiding-cli-setup-description": "אני מעדיף להגדיר את המערכת שלי בלי עוזר התקנה ישירות בשורת הפקודה.",
     "installation-guiding-page-text": "מערכות הפעלה מסוימות משתמשות בתוכנות הגדרה להתקנה, ואחרות מאפשרות למשתמש להגדיר את המערכת בחופשיות. מה אתה צריך?",
     "installation-guiding-page-title": "התקנה: עזרה",
-    "no-guiding-cli-setup-description": "ההתקנה היא מבוססת קונסולה ובסדר גמיש המוגדר על ידי המשתמש."
+    "no-guiding-cli-setup-description": "ההתקנה היא מבוססת קונסולה ובסדר גמיש המוגדר על ידי המשתמש.",
+    "init-description": "init",
+    "init-used-positive-description": "משתמש ב-'init' כדי להפעיל את המערכת."
 }

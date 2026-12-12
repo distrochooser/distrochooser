@@ -371,5 +371,7 @@
     "facette-no-guiding-cli-setup-description": "Tôi thích thiết lập hệ thống của mình mà không có trợ lý cài đặt trực tiếp trong dòng lệnh.",
     "installation-guiding-page-text": "Một số bản phân phối sử dụng chương trình cài đặt cho việc cài đặt, những bản khác cho phép người dùng tự do cấu hình hệ thống. Bạn cần gì?",
     "installation-guiding-page-title": "Cài đặt: Hỗ trợ",
-    "no-guiding-cli-setup-description": "Việc cài đặt được thực hiện trên console theo một trình tự linh hoạt và do người dùng tự định nghĩa."
+    "no-guiding-cli-setup-description": "Việc cài đặt được thực hiện trên console theo một trình tự linh hoạt và do người dùng tự định nghĩa.",
+    "init-description": "init",
+    "init-used-positive-description": "Sử dụng 'init' để khởi động hệ thống."
 }

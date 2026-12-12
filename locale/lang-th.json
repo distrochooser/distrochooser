@@ -373,5 +373,7 @@
     "facette-no-guiding-cli-setup-description": "ฉันต้องการตั้งค่าระบบของฉันโดยไม่มีผู้ช่วยติดตั้งในบรรทัดคำสั่งโดยตรง",
     "installation-guiding-page-text": "บางการแจกจ่ายใช้โปรแกรมตั้งค่าสำหรับการติดตั้ง ในขณะที่บางโปรแกรมอนุญาตให้ผู้ใช้กำหนดค่าระบบได้อย่างอิสระ คุณต้องการอะไร?",
     "installation-guiding-page-title": "การติดตั้ง: ความช่วยเหลือ",
-    "no-guiding-cli-setup-description": "การติดตั้งใช้คอนโซล โดยมีลำดับที่ยืดหยุ่นและกำหนดโดยผู้ใช้"
+    "no-guiding-cli-setup-description": "การติดตั้งใช้คอนโซล โดยมีลำดับที่ยืดหยุ่นและกำหนดโดยผู้ใช้",
+    "init-description": "อินิต",
+    "init-used-positive-description": "ใช้ 'init' เพื่อเริ่มต้นระบบ"
 }

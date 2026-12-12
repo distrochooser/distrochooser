@@ -31,3 +31,6 @@ topic = "init"
 
 [facette.sysvinit]
 topic = "init"
+
+[facette.init]
+topic = "init"

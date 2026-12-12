@@ -371,5 +371,7 @@
     "facette-no-guiding-cli-setup-description": "コマンドラインで直接インストールアシスタントを使わずにシステムをセットアップしたいです。",
     "installation-guiding-page-text": "一部のディストリビューションはインストールにセットアッププログラムを使用し、他のものはユーザーがシステムを自由に設定できます。何が必要ですか？",
     "installation-guiding-page-title": "インストール: ヘルプ",
-    "no-guiding-cli-setup-description": "インストールはコンソールベースで、柔軟にユーザーが定義した順序で行えます。"
+    "no-guiding-cli-setup-description": "インストールはコンソールベースで、柔軟にユーザーが定義した順序で行えます。",
+    "init-description": "初期化",
+    "init-used-positive-description": "システムを起動するために「init」を使用します。"
 }

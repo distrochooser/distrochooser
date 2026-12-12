@@ -371,5 +371,7 @@
     "facette-no-guiding-cli-setup-description": "Jag föredrar att ställa in mitt system utan installationsassistent direkt i kommandoraden.",
     "installation-guiding-page-text": "Vissa distributioner använder installationsprogram för installationen, andra låter användaren konfigurera systemet fritt. Vad behöver du?",
     "installation-guiding-page-title": "Installation: Hjälp",
-    "no-guiding-cli-setup-description": "Installationen sker i konsolen i en flexibel, användardefinierad ordning."
+    "no-guiding-cli-setup-description": "Installationen sker i konsolen i en flexibel, användardefinierad ordning.",
+    "init-description": "init",
+    "init-used-positive-description": "Använder 'init' för att starta upp systemet."
 }

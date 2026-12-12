@@ -371,5 +371,7 @@
     "facette-no-guiding-cli-setup-description": "Sistemimi doğrudan komut satırında bir kurulum asistanı kullanmadan kurmayı tercih ederim.",
     "installation-guiding-page-text": "Bazı dağıtımlar kurulum için kurulum programları kullanır, diğerleri kullanıcının sistemi serbestçe yapılandırmasına izin verir. Ne ihtiyacın var?",
     "installation-guiding-page-title": "Kurulum: Yardım",
-    "no-guiding-cli-setup-description": "Kurulum konsol tabanlıdır ve esnek, kullanıcı tarafından tanımlanmış bir sırayla yapılabilir."
+    "no-guiding-cli-setup-description": "Kurulum konsol tabanlıdır ve esnek, kullanıcı tarafından tanımlanmış bir sırayla yapılabilir.",
+    "init-description": "init",
+    "init-used-positive-description": "Sistemi başlatmak için 'init' kullanır."
 }

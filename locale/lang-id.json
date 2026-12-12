@@ -371,5 +371,7 @@
     "facette-no-guiding-cli-setup-description": "Saya lebih suka menyiapkan sistem saya tanpa asisten instalasi langsung di baris perintah.",
     "installation-guiding-page-text": "Beberapa distribusi menggunakan program pengaturan untuk instalasi, sementara yang lain memungkinkan pengguna untuk mengkonfigurasi sistem secara bebas. Apa yang kamu butuhkan?",
     "installation-guiding-page-title": "Instalasi: Bantuan",
-    "no-guiding-cli-setup-description": "Instalasi berbasis konsol dalam urutan yang fleksibel dan ditentukan oleh pengguna."
+    "no-guiding-cli-setup-description": "Instalasi berbasis konsol dalam urutan yang fleksibel dan ditentukan oleh pengguna.",
+    "init-description": "inisialisasi",
+    "init-used-positive-description": "Menggunakan 'init' untuk memulai sistem."
 }

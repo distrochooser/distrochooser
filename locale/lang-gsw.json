@@ -371,5 +371,7 @@
     "facette-no-guiding-cli-setup-description": "Ich ziehe es vor, mein System ohne einen Installationsassistenten direkt in der Kommandozeile einzurichten.",
     "installation-guiding-page-text": "Einige Distros benützen Installierprogrämm, anderi laaget de User de System freih konfiguriere. Was bruchsch Du?",
     "installation-guiding-page-title": "Installation: Assistance",
-    "no-guiding-cli-setup-description": "D'Installation lauft im Terminal und chasch es flexibel und nach de Bedenk vo de Useri bestimmä."
+    "no-guiding-cli-setup-description": "D'Installation lauft im Terminal und chasch es flexibel und nach de Bedenk vo de Useri bestimmä.",
+    "init-description": "init",
+    "init-used-positive-description": "Brucht 'init' zum Starte vom System."
 }

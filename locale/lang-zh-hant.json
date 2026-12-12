@@ -371,5 +371,7 @@
     "facette-no-guiding-cli-setup-description": "我喜歡在命令列中不使用安裝助手來設定我的系統。",
     "installation-guiding-page-text": "有些發行版使用設定程序進行安裝，而另一些則允許用戶自由配置系統。你需要什麼？",
     "installation-guiding-page-title": "安裝：協助",
-    "no-guiding-cli-setup-description": "安裝是基於控制台的，可以按照使用者自定義的靈活順序進行。"
+    "no-guiding-cli-setup-description": "安裝是基於控制台的，可以按照使用者自定義的靈活順序進行。",
+    "init-description": "init",
+    "init-used-positive-description": "使用 'init' 來啟動系統。"
 }

@@ -371,5 +371,7 @@
     "facette-no-guiding-cli-setup-description": "Sistemimi birbaşa əmr sətrində quraşdırma köməkçisi olmadan qurmağı üstün tuturam.",
     "installation-guiding-page-text": "Bəzi paylanmalar quraşdırma üçün qurma proqramlarından istifadə edir, digərləri istifadəçiyə sistemi azad şəkildə konfiqurasiya etməyə icazə verir. Nə ehtiyacınız var?",
     "installation-guiding-page-title": "Quraşdırma: Yardım",
-    "no-guiding-cli-setup-description": "Quraşdırma konsolda, fleksibl və istifadəçi tərəfindən təyin edilmiş qaydada aparılır."
+    "no-guiding-cli-setup-description": "Quraşdırma konsolda, fleksibl və istifadəçi tərəfindən təyin edilmiş qaydada aparılır.",
+    "init-description": "init",
+    "init-used-positive-description": "Sistemdən başlamaq üçün 'init'-dən istifadə edir."
 }

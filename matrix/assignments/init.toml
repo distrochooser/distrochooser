@@ -107,7 +107,7 @@ choosables = [
     "manjaro",
     "rhel",
     "rocky",
-    "opensuse"
+    "opensuse",
 ]
 how = "blocking"
 sources = [
@@ -128,7 +128,7 @@ sources = [
     "zorinos;https://forum.zorin.com/t/init-systems-systemd-evil-will-zorinos-consider-an-alternative/64928",
     "manjaro;https://wiki.manjaro.org/index.php?title=System_Maintenance",
     "rhel;https://docs.redhat.com/en/documentation/red_hat_enterprise_linux/7/html/system_administrators_guide/chap-managing_services_with_systemd",
-    "opensuse;https://en.wikipedia.org/wiki/Systemd"
+    "opensuse;https://en.wikipedia.org/wiki/Systemd",
 ]
 
 # TODO: negative mapping for distros without systemd when systemd is wanted?
@@ -147,7 +147,8 @@ choosables = [
     "gentoo",
     "mxlinux",
     "knoppix",
-    "cruxlinux"
+    "cruxlinux",
+    "slackware"
 ]
 how = "positive"
 sources = [
@@ -157,7 +158,8 @@ sources = [
     "pclinuxos;https://www.pclosusers.com/wiki/index.php?title=Frequently_Asked_Questions#Does_PCLinuxOS_use_systemd?",
     "gentoo;https://wiki.gentoo.org/wiki/Comparison_of_init_systems",
     "knoppix;https://www.devuan.org/os/init-freedom",
-    "cruxlinux;https://en.wikipedia.org/wiki/CRUX"
+    "cruxlinux;https://en.wikipedia.org/wiki/CRUX",
+    "slackare;http://www.slackware.com/config/init.php"
 ]
 
 # Individual init system mapping where $system is default
@@ -197,6 +199,16 @@ choosables = [
 how = "positive"
 sources = [
     "gentoo;https://wiki.gentoo.org/wiki/Comparison_of_init_systems",
+]
+
+[assignment.init-used-positive]
+facettes = ["init"]
+choosables = [
+    "slackware"
+]
+how = "positive"
+sources = [
+    "slackware;http://www.slackware.com/config/init.php",
 ]
 
 # Mappings where $system is a option, but not default
