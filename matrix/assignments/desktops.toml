@@ -121,7 +121,8 @@ choosables = [
     "manjaro",
     "pclinuxos",
     "mxlinux",
-    "solus"
+    "solus",
+    "slackware"
 ]
 how = "positive"
 sources = [
@@ -131,7 +132,8 @@ sources = [
     "manjaro;https://manjaro.org/products/download/x86",
     "pclinuxos;https://mirror.math.princeton.edu/pub/pclinuxos/iso/",
     "mxlinux;https://mxlinux.org/download-links/",
-    "solus;https://getsol.us/download/"
+    "solus;https://getsol.us/download/",
+    "slackware;https://docs.slackware.com/slackware:desktop_environment"
 ]
 
 [assignment.cinnamon-default]
@@ -229,7 +231,8 @@ choosables = [
     "pclinuxos",
     "mxlinux",
     "rocky",
-    "solus"
+    "solus",
+    "slackware"
 ]
 how = "positive"
 sources = [
@@ -241,7 +244,8 @@ sources = [
     "pclinuxos;https://mirror.math.princeton.edu/pub/pclinuxos/iso/",
     "mxlinux;https://mxlinux.org/download-links/",
     "rocky;https://rockylinux.org/download",
-    "solus;https://getsol.us/download/"
+    "solus;https://getsol.us/download/",
+    "slackware;https://docs.slackware.com/slackware:desktop_environment"
 ]
 
 [assignment.mate-default]
