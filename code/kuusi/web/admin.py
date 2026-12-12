@@ -103,7 +103,7 @@ class FacetteSelectionAdmin(admin.ModelAdmin):
 
 
 class FacetteAdmin(admin.ModelAdmin):
-    list_display = ("catalogue_id", "description", "topic", "image_path")
+    list_display = ("catalogue_id", "description", "topic", "order", "image_path")
 
 
 def create_violation(user_agent: str, end_date):

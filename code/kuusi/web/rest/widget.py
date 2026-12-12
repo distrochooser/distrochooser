@@ -125,7 +125,7 @@ class WithFacetteWidgetSerializer(WidgetSerializer):
     def get_facettes(
         self, obj: FacetteSelectionWidget
     ) -> ReturnList | ReturnDict | Any:
-        facettes = Facette.objects.filter(topic=obj.topic)
+        facettes = Facette.objects.filter(topic=obj.topic).order_by("order")
 
         serializer = FacetteSerializer(facettes, many=True)
         serializer.context["session"] = self.context["session"]

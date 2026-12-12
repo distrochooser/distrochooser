@@ -44,7 +44,7 @@ class Facette(models.Model):
     child_facettes = models.ManyToManyField(to="Facette", blank=True)
     image_path = models.CharField(null=True, blank=True, max_length=255, default=None)
     image_credit = models.CharField(null=True, blank=True, max_length=255, default=None)
-
+    order = models.IntegerField(default=1)
     # Similar as with Page.not_in_versions, allow session versions to control display of facettes
     # See ADR 0029 for details
     not_in_versions = models.ManyToManyField(to="SessionVersion", blank=True)

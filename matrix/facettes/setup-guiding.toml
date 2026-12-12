@@ -17,9 +17,12 @@
 # FIXME: Ordering of facettes
 [facette.facette-guided-gui-setup]
 topic = "guiding"
+order = 1
 
 [facette.facette-guided-cli-setup]
 topic = "guiding"
+order = 2
 
 [facette.facette-no-guiding-cli-setup]
 topic = "guiding"
+order = 3

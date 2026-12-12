@@ -20,7 +20,6 @@ from typing import Dict, List, Callable, Any
 from web.models import Facette, FacetteBehaviour, SessionVersion
 from logging import getLogger
 
-
 logger = getLogger("command")
 
 
@@ -35,8 +34,9 @@ def create_facettes(
             catalogue_id=element,
             description=f"{element}-description",
             topic=data["topic"],
+            order=data["order"] if "order" in data else 1,
             image_path=data["image_path"] if "image_path" in data else None,
-            image_credit=data["image_credit"] if "image_credit" in data else None
+            image_credit=data["image_credit"] if "image_credit" in data else None,
         )
 
         if existing_facette.count() != 0:
