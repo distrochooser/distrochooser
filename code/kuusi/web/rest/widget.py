@@ -66,6 +66,7 @@ from web.rest.choosable import CHOOSABLE_SERIALIZER_BASE_FIELDS, ChoosableSerial
 from web.rest.facette import FacetteAssignmentSerializer, FacetteSerializer
 from web.rest.session import SessionVersionSerializer
 from web.util import get_translation, get_interval_string
+from copy import deepcopy
 import importlib
 
 WIDGET_SERIALIZER_BASE_FIELDS = (
@@ -364,24 +365,41 @@ class ResultListWidgetSerializer(WidgetSerializer):
                 )
                 selection_weight_key = selection.weight
                 selection_weight_value = WEIGHT_MAP[selection_weight_key]
-                from copy import deepcopy
 
-                # See ADR-0035
-                if (
-                    selection.negative_handling_active
-                    and assignment.assignment_type
-                    == FacetteAssignment.AssignmentType.NEGATIVE
-                ):
-                    copied_assignment = deepcopy(assignment)
-                    copied_assignment.assignment_type = (
-                        FacetteAssignment.AssignmentType.BLOCKING
+                # Make sure that there is not a assignments twice in the list per choosable
+                is_already_seen = (
+                    len(
+                        list(
+                            filter(
+                                lambda a: a.assignment_type
+                                == assignment.assignment_type
+                                and a.description == assignment.description,
+                                assignments_results[choosable.pk],
+                            )
+                        )
                     )
-                    assignments_results[choosable.pk].append(copied_assignment)
-                    negative_handling_active[choosable.pk].append(copied_assignment.pk)
-                else:
-                    assignments_results[choosable.pk].append(assignment)
+                    != 0
+                )
+                if not is_already_seen:
 
-                assignments_weight_map[assignment.pk] = selection_weight_value
+                    # See ADR-0035
+                    if (
+                        selection.negative_handling_active
+                        and assignment.assignment_type
+                        == FacetteAssignment.AssignmentType.NEGATIVE
+                    ):
+                        copied_assignment = deepcopy(assignment)
+                        copied_assignment.assignment_type = (
+                            FacetteAssignment.AssignmentType.BLOCKING
+                        )
+                        assignments_results[choosable.pk].append(copied_assignment)
+                        negative_handling_active[choosable.pk].append(
+                            copied_assignment.pk
+                        )
+                    else:
+                        assignments_results[choosable.pk].append(assignment)
+
+                    assignments_weight_map[assignment.pk] = selection_weight_value
 
             # Step 2: Get Assignments from given Meta filters
             if has_meta_values:
