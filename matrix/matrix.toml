@@ -45,6 +45,7 @@
 #include ./assignments/help.toml
 #include ./assignments/deprecated-ux.toml
 #include ./assignments/guiding.toml
+#include ./assignments/free-software.toml
 #include ./assignments/scope.toml
 #include ./assignments/ai.toml
 #include ./assignments/desktops.toml
