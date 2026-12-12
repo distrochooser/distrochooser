@@ -136,10 +136,10 @@
     "init-page-title": "Init-proces",
     "installation-assistant-present-facette-many-preselections-description": "De installatie gebruikt een installatiewizard met standaardinstellingen",
     "installation-facettes-shell-facette-many-preselections-description": "De hoeveelheid geïnstalleerde software is gebaseerd op een selectie die is gemaakt tijdens de terminalinstallatie",
-    "installation-page-help": "Er zijn verschillende manieren om Linux-distributies te installeren. Sommige vereisen mogelijk meer Linux-expertise, terwijl andere een eenvoudigere manier opleveren die geschikter is voor nieuwe gebruikers.",
-    "installation-page-text": "Hoeveel instellingen wilt je zelf aanpassen tijdens de installatie? Hoeveel configuratievariabelen zouden al ingevuld moeten zijn met standaardwaarden?",
-    "installation-page-title": "Installatie: standaard instellingen",
-    "installation-presets-gui-facette-many-choices-gui-description": "Veel instellingen kunnen via een grafische interface worden gedaan",
+    "installation-presets-page-help": "Er zijn verschillende manieren om Linux-distributies te installeren. Sommige vereisen mogelijk meer Linux-expertise, terwijl andere een eenvoudigere manier opleveren die geschikter is voor nieuwe gebruikers.",
+    "installation-presets-page-text": "Hoeveel instellingen wilt je zelf aanpassen tijdens de installatie? Hoeveel configuratievariabelen zouden al ingevuld moeten zijn met standaardwaarden?",
+    "installation-presets-page-title": "Installatie: standaard instellingen",
+    "installation-presets-page-gui-facette-many-choices-gui-description": "Veel instellingen kunnen via een grafische interface worden gedaan",
     "installs-range-of-programs-facette-commandline-setup-description": "Installeert standaard een reeks programma's",
     "kde-choice-description": "De installer heeft een optie voor het Desktopomgeving 'KDE' of er is een variant van de Linux-distributie beschikbaar.",
     "kde-default-description": "De standaard desktopomgeving is 'KDE'.",
@@ -365,5 +365,11 @@
     "glossary-title": "Definitie",
     "slackware-description": "Slackware is een van de oudste Linux-distributies en legt de nadruk op een eenvoudige ontwerpaanpak.",
     "guided-setup-cli-description": "Er is een stapsgewijze opzet via de commando-interface beschikbaar voor de eerste installatie.",
-    "guided-setup-gui-description": "Voor de eerste installatie is een grafische stapsgewijze installatiehulp beschikbaar."
+    "guided-setup-gui-description": "Voor de eerste installatie is een grafische stapsgewijze installatiehulp beschikbaar.",
+    "facette-guided-cli-setup-description": "Ik wil een stap-voor-stap installatie in de terminal",
+    "facette-guided-gui-setup-description": "Ik wil een stapsgewijze grafische installatie",
+    "facette-no-guiding-cli-setup-description": "Ik wil mijn systeem liever opzetten zonder een installatieassistent direct in de commandoregel.",
+    "installation-guiding-page-text": "Sommige distributies gebruiken installatieprogramma's, andere laten de gebruiker het systeem vrij configureren. Wat heb je nodig?",
+    "installation-guiding-page-title": "Installatie: Hulp",
+    "no-guiding-cli-setup-description": "De installatie is console-gebaseerd en kan in een flexibele, door de gebruiker gedefinieerde volgorde worden uitgevoerd."
 }

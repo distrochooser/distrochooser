@@ -138,10 +138,10 @@
     "init-page-title": "Init process",
     "installation-assistant-present-facette-many-preselections-description": "The installation uses a installation 'wizard' with default settings",
     "installation-facettes-shell-facette-many-preselections-description": "The amount of installed software is based on a selection made from the terminal based installation",
-    "installation-page-help": "There are multiple approaches on how to install Linux Linux distributions. Some might require more expertise in Linux while others result in a more simple way more suitable for new users.",
-    "installation-page-text": "How many settings do you wish to tweak by yourself during installation? How many configuration variables should be filled with default values?",
-    "installation-page-title": "Installation: Presets",
-    "installation-presets-gui-facette-many-choices-gui-description": "Many settings can be done via a graphical interface",
+    "installation-presets-page-help": "There are multiple approaches on how to install Linux Linux distributions. Some might require more expertise in Linux while others result in a more simple way more suitable for new users.",
+    "installation-presets-page-text": "How many settings do you wish to tweak by yourself during installation? How many configuration variables should be filled with default values?",
+    "installation-presets-page-title": "Installation: Presets",
+    "installation-presets-page-gui-facette-many-choices-gui-description": "Many settings can be done via a graphical interface",
     "installs-range-of-programs-facette-commandline-setup-description": "Installs a range of programs by default",
     "kde-choice-description": "Installer features an option for Desktop Environment 'KDE' or a variant of the Linux Distribution is available.",
     "kde-default-description": "The standard desktop environment is 'KDE'.",
@@ -367,5 +367,11 @@
     "glossary-title": "Definition",
     "slackware-description": "Slackware is one of the oldest Linux distributions and emphasizes a simple design approach.",
     "guided-setup-cli-description": "A step-by-step command line setup is available for initial installation.",
-    "guided-setup-gui-description": "A step-by-step graphical installation assistant is available for the initial setup."
+    "guided-setup-gui-description": "A step-by-step graphical installation assistant is available for the initial setup.",
+    "facette-guided-cli-setup-description": "I want a step-for-step installation in the terminal",
+    "facette-guided-gui-setup-description": "I want a step-by-step graphical installation",
+    "facette-no-guiding-cli-setup-description": "I prefer to set up my system without an installation assistant directly in the command line.",
+    "installation-guiding-page-text": "Some distribution use setup programs for the installation, others allow the user to freely configure the system. What do you need?",
+    "installation-guiding-page-title": "Installation: Assistance",
+    "no-guiding-cli-setup-description": "Installation is console based in a flexible, user-defined order."
 }

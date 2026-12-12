@@ -136,10 +136,10 @@
     "init-page-title": "Başlatma süreci",
     "installation-assistant-present-facette-many-preselections-description": "Quraşdırma standart parametrləri olan quraşdırma \"sehrbazından\" istifadə edir",
     "installation-facettes-shell-facette-many-preselections-description": "Quraşdırılmış proqram təminatının miqdarı terminal əsaslı quraşdırmadan edilən seçimə əsaslanır",
-    "installation-page-help": "Linux paylamalarını quraşdırmaq üçün bir çox yanaşma var. Bəziləri Linux-da daha çox təcrübə tələb edə bilər, digərləri isə yeni istifadəçilər üçün daha uyğun olan daha sadə üsulla nəticələnir.",
-    "installation-page-text": "Quraşdırma zamanı neçə parametrdə özünüz düzəliş etmək istərdiniz? Neçə konfiqurasiya dəyişəni standart dəyərlərlə doldurulmalıdır?",
-    "installation-page-title": "Quraşdırma: Hazır Parametrlər",
-    "installation-presets-gui-facette-many-choices-gui-description": "Bir çox parametrlər qrafik interfeys vasitəsilə dəyişdirilə bilər",
+    "installation-presets-page-help": "Linux paylamalarını quraşdırmaq üçün bir çox yanaşma var. Bəziləri Linux-da daha çox təcrübə tələb edə bilər, digərləri isə yeni istifadəçilər üçün daha uyğun olan daha sadə üsulla nəticələnir.",
+    "installation-presets-page-text": "Quraşdırma zamanı neçə parametrdə özünüz düzəliş etmək istərdiniz? Neçə konfiqurasiya dəyişəni standart dəyərlərlə doldurulmalıdır?",
+    "installation-presets-page-title": "Quraşdırma: Hazır Parametrlər",
+    "installation-presets-page-gui-facette-many-choices-gui-description": "Bir çox parametrlər qrafik interfeys vasitəsilə dəyişdirilə bilər",
     "installs-range-of-programs-facette-commandline-setup-description": "Defolt olaraq bir sıra proqramları quraşdırır",
     "kde-choice-description": "Quraşdırıcı 'KDE' Desktop Mühitinə bir seçim təqdim edir və ya Linux Distrobuşiyasının bir variantı mövcuddur.",
     "kde-default-description": "Standart masaüstü mühiti 'KDE'-dir.",
@@ -365,5 +365,11 @@
     "glossary-title": "Terminoloqiya izahı",
     "slackware-description": "Slackware ən qədim Linux paylanma sistemlərindən biridir və sadə dizayn yanaşmasına vurğu edir.",
     "guided-setup-cli-description": "Başlanğıc quraşdırma üçün addım-addım əmr xəttində qurulma mövcuddur.",
-    "guided-setup-gui-description": "Əvvəlki quraşdırma üçün addım-addım qrafik quraşdırma köməkçisi mövcuddur."
+    "guided-setup-gui-description": "Əvvəlki quraşdırma üçün addım-addım qrafik quraşdırma köməkçisi mövcuddur.",
+    "facette-guided-cli-setup-description": "Terminalda addım-addım quraşdırma istəyirəm",
+    "facette-guided-gui-setup-description": "Mən addım-addım qrafik quraşdırma istəyirəm",
+    "facette-no-guiding-cli-setup-description": "Sistemimi birbaşa əmr sətrində quraşdırma köməkçisi olmadan qurmağı üstün tuturam.",
+    "installation-guiding-page-text": "Bəzi paylanmalar quraşdırma üçün qurma proqramlarından istifadə edir, digərləri istifadəçiyə sistemi azad şəkildə konfiqurasiya etməyə icazə verir. Nə ehtiyacınız var?",
+    "installation-guiding-page-title": "Quraşdırma: Yardım",
+    "no-guiding-cli-setup-description": "Quraşdırma konsolda, fleksibl və istifadəçi tərəfindən təyin edilmiş qaydada aparılır."
 }

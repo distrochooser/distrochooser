@@ -136,10 +136,10 @@
     "init-page-title": "初始化进程",
     "installation-assistant-present-facette-many-preselections-description": "安装使用默认设置的安装“向导”$",
     "installation-facettes-shell-facette-many-preselections-description": "安装的软件数量取决于终端安装时的选择$",
-    "installation-page-help": "安装 Linux 发行版的方法有很多种。有些方法可能需要更多 Linux 专业知识，而有些方法则更简单，更适合新用户$",
-    "installation-page-text": "您希望在安装过程中自行调整多少设置？多少个配置变量应该使用默认值？$",
-    "installation-page-title": "安装：预设$",
-    "installation-presets-gui-facette-many-choices-gui-description": "许多设置可以通过图形界面完成$",
+    "installation-presets-page-help": "安装 Linux 发行版的方法有很多种。有些方法可能需要更多 Linux 专业知识，而有些方法则更简单，更适合新用户$",
+    "installation-presets-page-text": "您希望在安装过程中自行调整多少设置？多少个配置变量应该使用默认值？$",
+    "installation-presets-page-title": "安装：预设$",
+    "installation-presets-page-gui-facette-many-choices-gui-description": "许多设置可以通过图形界面完成$",
     "installs-range-of-programs-facette-commandline-setup-description": "默认安装一系列程序$",
     "kde-choice-description": "安装程序提供了桌面环境“KDE”的选项，或者可以使用Linux发行版的变体。",
     "kde-default-description": "标准桌面环境是“KDE”。",
@@ -365,5 +365,11 @@
     "glossary-title": "定义",
     "slackware-description": "Slackware是历史最悠久的Linux发行版之一，强调采用简洁的设计理念。",
     "guided-setup-cli-description": "首次安装时提供循序渐进的命令行设置。",
-    "guided-setup-gui-description": "初次安装时，可以使用图形化、分步的安装向导。"
+    "guided-setup-gui-description": "初次安装时，可以使用图形化、分步的安装向导。",
+    "facette-guided-cli-setup-description": "我想要一个终端的逐步安装",
+    "facette-guided-gui-setup-description": "我想要分步图形安装",
+    "facette-no-guiding-cli-setup-description": "我喜欢在命令行中不使用安装助手来设置我的系统。",
+    "installation-guiding-page-text": "有些发行版使用设置程序进行安装，而另一些则允许用户自由配置系统。你需要什么？",
+    "installation-guiding-page-title": "安装：帮助",
+    "no-guiding-cli-setup-description": "安装基于控制台，可以按用户自定义的灵活顺序进行。"
 }

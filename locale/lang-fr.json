@@ -136,10 +136,10 @@
     "init-page-title": "Processus d'initialisation",
     "installation-assistant-present-facette-many-preselections-description": "L'installation utilise un « assistant » d'installation avec des paramètres par défaut",
     "installation-facettes-shell-facette-many-preselections-description": "La quantité de logiciels installés est basée sur une sélection faite à partir de l'installation basée sur le terminal.",
-    "installation-page-help": "Il existe de nombreuses approches pour l'installation des distributions Linux. Certaines peuvent nécessiter une plus grande expertise de Linux, tandis que d'autres aboutissent à une méthode plus simple et plus adaptée aux nouveaux utilisateurs.",
-    "installation-page-text": "Combien de paramètres souhaitez-vous modifier par vous-même lors de l'installation ? Combien doivent-ils être prédéfinis ?",
-    "installation-page-title": "Installation : Valeurs prédéfinies",
-    "installation-presets-gui-facette-many-choices-gui-description": "De nombreux réglages peuvent être effectués via une interface graphique",
+    "installation-presets-page-help": "Il existe de nombreuses approches pour l'installation des distributions Linux. Certaines peuvent nécessiter une plus grande expertise de Linux, tandis que d'autres aboutissent à une méthode plus simple et plus adaptée aux nouveaux utilisateurs.",
+    "installation-presets-page-text": "Combien de paramètres souhaitez-vous modifier par vous-même lors de l'installation ? Combien doivent-ils être prédéfinis ?",
+    "installation-presets-page-title": "Installation : Valeurs prédéfinies",
+    "installation-presets-page-gui-facette-many-choices-gui-description": "De nombreux réglages peuvent être effectués via une interface graphique",
     "installs-range-of-programs-facette-commandline-setup-description": "Installe un certain nombre de programmes par défaut",
     "kde-choice-description": "L'installateur propose une option pour l'environnement de bureau 'KDE' ou une variante de la distribution Linux est disponible.",
     "kde-default-description": "L'environnement de bureau standard est 'KDE'.",
@@ -365,5 +365,11 @@
     "glossary-title": "Définition",
     "slackware-description": "Slackware est l'une des distributions Linux les plus anciennes et met l'accent sur une approche de conception simple.",
     "guided-setup-cli-description": "Une installation pas à pas en ligne de commande est disponible pour l'installation initiale.",
-    "guided-setup-gui-description": "Un assistant d'installation graphique, étape par étape, est disponible pour la première installation."
+    "guided-setup-gui-description": "Un assistant d'installation graphique, étape par étape, est disponible pour la première installation.",
+    "facette-guided-cli-setup-description": "Je veux une installation étape par étape dans le terminal",
+    "facette-guided-gui-setup-description": "Je veux une installation graphique étape par étape",
+    "facette-no-guiding-cli-setup-description": "Je préfère configurer mon système sans assistant d'installation directement dans la ligne de commande.",
+    "installation-guiding-page-text": "Certaines distributions utilisent des programmes d'installation, d'autres permettent à l'utilisateur de configurer librement le système. Qu'est-ce dont tu as besoin ?",
+    "installation-guiding-page-title": "Installation : Aide",
+    "no-guiding-cli-setup-description": "L'installation se fait en ligne de commande et peut être personnalisée dans un ordre flexible."
 }

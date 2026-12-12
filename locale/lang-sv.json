@@ -136,10 +136,10 @@
     "init-page-title": "Init-process",
     "installation-assistant-present-facette-many-preselections-description": "Installationen använder en \"installationsguide\" med standardinställningar",
     "installation-facettes-shell-facette-many-preselections-description": "Mängden installerad programvara baseras på ett val som görs från den terminalbaserade installationen.",
-    "installation-page-help": "Det finns flera sätt att installera Linux-distributioner. Vissa kan kräva mer expertis inom Linux medan andra är enklare och mer lämpliga för nya användare.",
-    "installation-page-text": "Hur många inställningar vill du anpassa själv under installationen? Hur många konfigurationsvariabler ska fyllas med standardvärden?",
-    "installation-page-title": "Installation: Förinställningar",
-    "installation-presets-gui-facette-many-choices-gui-description": "Många inställningar kan göras via ett grafiskt gränssnitt",
+    "installation-presets-page-help": "Det finns flera sätt att installera Linux-distributioner. Vissa kan kräva mer expertis inom Linux medan andra är enklare och mer lämpliga för nya användare.",
+    "installation-presets-page-text": "Hur många inställningar vill du anpassa själv under installationen? Hur många konfigurationsvariabler ska fyllas med standardvärden?",
+    "installation-presets-page-title": "Installation: Förinställningar",
+    "installation-presets-page-gui-facette-many-choices-gui-description": "Många inställningar kan göras via ett grafiskt gränssnitt",
     "installs-range-of-programs-facette-commandline-setup-description": "Installerar en rad program som standard",
     "kde-choice-description": "Installatorn har ett alternativ för skrivbordsmiljön 'KDE' eller så finns en variant av Linux-distributionen tillgänglig.",
     "kde-default-description": "Standarddatorgränssnittet är 'KDE'.",
@@ -365,5 +365,11 @@
     "glossary-title": "Definition",
     "slackware-description": "Slackware är en av de äldsta Linux-distributionerna och betonar en enkel designapproach.",
     "guided-setup-cli-description": "En steg-för-steg-inställning via kommandoraden är tillgänglig för första installationen.",
-    "guided-setup-gui-description": "En grafisk steg-för-steg installationsassistent finns tillgänglig för den första installationen."
+    "guided-setup-gui-description": "En grafisk steg-för-steg installationsassistent finns tillgänglig för den första installationen.",
+    "facette-guided-cli-setup-description": "Jag vill ha en steg-för-steg-installation i terminalen",
+    "facette-guided-gui-setup-description": "Jag vill ha en steg-för-steg grafisk installation",
+    "facette-no-guiding-cli-setup-description": "Jag föredrar att ställa in mitt system utan installationsassistent direkt i kommandoraden.",
+    "installation-guiding-page-text": "Vissa distributioner använder installationsprogram för installationen, andra låter användaren konfigurera systemet fritt. Vad behöver du?",
+    "installation-guiding-page-title": "Installation: Hjälp",
+    "no-guiding-cli-setup-description": "Installationen sker i konsolen i en flexibel, användardefinierad ordning."
 }

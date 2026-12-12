@@ -136,10 +136,10 @@
     "init-page-title": "Init süreci",
     "installation-assistant-present-facette-many-preselections-description": "Kurulum varsayılan ayarlarla bir kurulum 'sihirbazı' kullanır",
     "installation-facettes-shell-facette-many-preselections-description": "Yüklenen yazılım miktarı, terminal tabanlı kurulumdan yapılan bir seçime dayanmaktadır",
-    "installation-page-help": "Linux dağıtımlarını nasıl kuracağınıza dair birden fazla yaklaşım vardır. Bazıları Linux konusunda daha fazla uzmanlık gerektirebilirken diğerleri yeni kullanıcılar için daha uygun, daha basit bir yolla sonuçlanabilir.",
-    "installation-page-text": "Kurulum sırasında kendi başınıza kaç ayar yapmak istersiniz? Varsayılan değerlerle kaç yapılandırma değişkeni doldurulmalıdır?",
-    "installation-page-title": "Yükleme: Hazır ayarlar",
-    "installation-presets-gui-facette-many-choices-gui-description": "Grafik arayüzü üzerinden birçok ayar yapılabilir",
+    "installation-presets-page-help": "Linux dağıtımlarını nasıl kuracağınıza dair birden fazla yaklaşım vardır. Bazıları Linux konusunda daha fazla uzmanlık gerektirebilirken diğerleri yeni kullanıcılar için daha uygun, daha basit bir yolla sonuçlanabilir.",
+    "installation-presets-page-text": "Kurulum sırasında kendi başınıza kaç ayar yapmak istersiniz? Varsayılan değerlerle kaç yapılandırma değişkeni doldurulmalıdır?",
+    "installation-presets-page-title": "Yükleme: Hazır ayarlar",
+    "installation-presets-page-gui-facette-many-choices-gui-description": "Grafik arayüzü üzerinden birçok ayar yapılabilir",
     "installs-range-of-programs-facette-commandline-setup-description": "Varsayılan olarak bir dizi program yükler",
     "kde-choice-description": "Kurulum programı, 'KDE' masaüstü ortamı için bir seçenek sunar veya Linux Dağıtımının bir varyantı mevcuttur.",
     "kde-default-description": "Standart masaüstü ortamı 'KDE'dir.",
@@ -365,5 +365,11 @@
     "glossary-title": "Tanım",
     "slackware-description": "Slackware, en eski Linux dağıtımlarından biridir ve basit bir tasarım yaklaşımını vurgular.",
     "guided-setup-cli-description": "İlk kurulum için adım adım komut satırı kurulumu mevcuttur.",
-    "guided-setup-gui-description": "İlk kurulum için adım adım grafiksel bir kurulum asistanı mevcuttur."
+    "guided-setup-gui-description": "İlk kurulum için adım adım grafiksel bir kurulum asistanı mevcuttur.",
+    "facette-guided-cli-setup-description": "Terminalde adım adım kurulum istiyorum",
+    "facette-guided-gui-setup-description": "Adım adım grafiksel kurulum istiyorum",
+    "facette-no-guiding-cli-setup-description": "Sistemimi doğrudan komut satırında bir kurulum asistanı kullanmadan kurmayı tercih ederim.",
+    "installation-guiding-page-text": "Bazı dağıtımlar kurulum için kurulum programları kullanır, diğerleri kullanıcının sistemi serbestçe yapılandırmasına izin verir. Ne ihtiyacın var?",
+    "installation-guiding-page-title": "Kurulum: Yardım",
+    "no-guiding-cli-setup-description": "Kurulum konsol tabanlıdır ve esnek, kullanıcı tarafından tanımlanmış bir sırayla yapılabilir."
 }

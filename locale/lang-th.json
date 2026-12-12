@@ -138,10 +138,10 @@
     "init-page-title": "กระบวนการเริ่มต้น",
     "installation-assistant-present-facette-many-preselections-description": "การติดตั้งใช้ 'Wizard' พร้อมการตั้งค่าเริ่มต้น",
     "installation-facettes-shell-facette-many-preselections-description": "จำนวนซอฟต์แวร์ที่ติดตั้งขึ้นอยู่กับการเลือกผ่านการติดตั้งแบบเทอร์มินัล",
-    "installation-page-help": "มีหลายแนวทางในการติดตั้ง Linux distribution บางตัวอาจต้องใช้ความเชี่ยวชาญใน Linux มากกว่า ในขณะที่บางตัวมีวิธีที่ง่ายกว่าและเหมาะสำหรับผู้ใช้ใหม่",
-    "installation-page-text": "คุณต้องการปรับแต่งการตั้งค่าด้วยตัวเองมากแค่ไหนระหว่างการติดตั้ง? และค่าการตั้งค่าควรถูกเติมด้วยค่าเริ่มต้นมากน้อยเพียงใด?",
-    "installation-page-title": "การติดตั้ง: การตั้งค่าล่วงหน้า",
-    "installation-presets-gui-facette-many-choices-gui-description": "การตั้งค่าจำนวนมากสามารถทำได้ผ่านส่วนติดต่อแบบกราฟิก",
+    "installation-presets-page-help": "มีหลายแนวทางในการติดตั้ง Linux distribution บางตัวอาจต้องใช้ความเชี่ยวชาญใน Linux มากกว่า ในขณะที่บางตัวมีวิธีที่ง่ายกว่าและเหมาะสำหรับผู้ใช้ใหม่",
+    "installation-presets-page-text": "คุณต้องการปรับแต่งการตั้งค่าด้วยตัวเองมากแค่ไหนระหว่างการติดตั้ง? และค่าการตั้งค่าควรถูกเติมด้วยค่าเริ่มต้นมากน้อยเพียงใด?",
+    "installation-presets-page-title": "การติดตั้ง: การตั้งค่าล่วงหน้า",
+    "installation-presets-page-gui-facette-many-choices-gui-description": "การตั้งค่าจำนวนมากสามารถทำได้ผ่านส่วนติดต่อแบบกราฟิก",
     "installs-range-of-programs-facette-commandline-setup-description": "ติดตั้งโปรแกรมหลากหลายมาให้โดยค่าเริ่มต้น",
     "kde-choice-description": "ตัวติดตั้งมีตัวเลือกสำหรับสภาพแวดล้อมเดสก์ท็อป 'KDE' หรือมีตัวแปรของ Linux Distribution ให้ใช้งาน",
     "kde-default-description": "สภาพแวดล้อมเดสก์ท็อปมาตรฐานคือ 'KDE'",
@@ -367,5 +367,11 @@
     "glossary-title": "คำจำกัดความ",
     "slackware-description": "Slackware เป็นหนึ่งในการแจกจ่าย Linux ที่เก่าแก่ที่สุด และเน้นแนวทางการออกแบบที่เรียบง่าย",
     "guided-setup-cli-description": "มีวิธีการตั้งค่าแบบขั้นตอนต่อขั้นตอนผ่านบรรทัดคำสั่งสำหรับการติดตั้งครั้งแรก",
-    "guided-setup-gui-description": "มีผู้ช่วยการติดตั้งแบบกราฟิกทีละขั้นตอนสำหรับติดตั้งครั้งแรก"
+    "guided-setup-gui-description": "มีผู้ช่วยการติดตั้งแบบกราฟิกทีละขั้นตอนสำหรับติดตั้งครั้งแรก",
+    "facette-guided-cli-setup-description": "ฉันต้องการการติดตั้งทีละขั้นตอนในเทอร์มินัล",
+    "facette-guided-gui-setup-description": "ฉันต้องการการติดตั้งแบบกราฟิกทีละขั้นตอน",
+    "facette-no-guiding-cli-setup-description": "ฉันต้องการตั้งค่าระบบของฉันโดยไม่มีผู้ช่วยติดตั้งในบรรทัดคำสั่งโดยตรง",
+    "installation-guiding-page-text": "บางการแจกจ่ายใช้โปรแกรมตั้งค่าสำหรับการติดตั้ง ในขณะที่บางโปรแกรมอนุญาตให้ผู้ใช้กำหนดค่าระบบได้อย่างอิสระ คุณต้องการอะไร?",
+    "installation-guiding-page-title": "การติดตั้ง: ความช่วยเหลือ",
+    "no-guiding-cli-setup-description": "การติดตั้งใช้คอนโซล โดยมีลำดับที่ยืดหยุ่นและกำหนดโดยผู้ใช้"
 }

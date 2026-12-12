@@ -136,10 +136,10 @@
     "init-page-title": "Init proces",
     "installation-assistant-present-facette-many-preselections-description": "Namestitev uporablja namestitvenega 'čarovnika' s privzetimi nastavitvami",
     "installation-facettes-shell-facette-many-preselections-description": "Količina nameščene programske opreme temelji na izbiri, opravljeni med namestitvijo v terminalu",
-    "installation-page-help": "Obstaja več pristopov k namestitvi distribucij Linuxa. Nekateri morda zahtevajo več strokovnega znanja o Linuxu, medtem ko drugi ponujajo preprostejši način, ki je bolj primeren za nove uporabnike.",
-    "installation-page-text": "Koliko nastavitev želite sami prilagoditi med namestitvijo? Koliko spremenljivk konfiguracije je treba napolniti s privzetimi vrednostmi?",
-    "installation-page-title": "Namestitev: Prednastavitve",
-    "installation-presets-gui-facette-many-choices-gui-description": "Številne nastavitve je mogoče izvesti prek grafičnega vmesnika",
+    "installation-presets-page-help": "Obstaja več pristopov k namestitvi distribucij Linuxa. Nekateri morda zahtevajo več strokovnega znanja o Linuxu, medtem ko drugi ponujajo preprostejši način, ki je bolj primeren za nove uporabnike.",
+    "installation-presets-page-text": "Koliko nastavitev želite sami prilagoditi med namestitvijo? Koliko spremenljivk konfiguracije je treba napolniti s privzetimi vrednostmi?",
+    "installation-presets-page-title": "Namestitev: Prednastavitve",
+    "installation-presets-page-gui-facette-many-choices-gui-description": "Številne nastavitve je mogoče izvesti prek grafičnega vmesnika",
     "installs-range-of-programs-facette-commandline-setup-description": "Privzeto namesti vrsto programov",
     "kde-choice-description": "Namestilnik ponuja možnost za orodje za namizje 'KDE' ali je na voljo varianta Linux distribucije.",
     "kde-default-description": "Standardno okolje desktopa je 'KDE'.",
@@ -365,5 +365,11 @@
     "glossary-title": "Definicija",
     "slackware-description": "Slackware je ena najstarejših Linux distribucij in poudarja enostaven pristop k oblikovanju.",
     "guided-setup-cli-description": "Začetna namestitev je na voljo z uporabo ukazne vrstice, korak za korak.",
-    "guided-setup-gui-description": "Za začetno namestitev je na voljo grafičen, korak za korak vodnik za namestitev."
+    "guided-setup-gui-description": "Za začetno namestitev je na voljo grafičen, korak za korak vodnik za namestitev.",
+    "facette-guided-cli-setup-description": "Želim namestitev korak za korak v terminalu",
+    "facette-guided-gui-setup-description": "Želim grafično namestitev korak po korak",
+    "facette-no-guiding-cli-setup-description": "Radije namestijo svoj sistem brez pomagala za namestitev neposredno v vrstici ukazov.",
+    "installation-guiding-page-text": "Nekatere distribucije uporabljajo namestitvena programa, druge pa uporabniku dovolijo brezplačno konfiguriranje sistema. Kaj potrebuješ?",
+    "installation-guiding-page-title": "Namestitev: Pomoč",
+    "no-guiding-cli-setup-description": "Namestitev je konsolna in jo lahko izvedete v fleksibilnem, uporabniško določenem vrstnem redu."
 }

@@ -136,10 +136,10 @@
     "init-page-title": "Init-Prozess",
     "installation-assistant-present-facette-many-preselections-description": "Installation erfolgt über einen Installationsassistenten.",
     "installation-facettes-shell-facette-many-preselections-description": "Der Umfang an installierter Software hängt von den Entscheidungen in der konsolenbasierten Installation ab.",
-    "installation-page-help": "Es gibt verschiedene Ansätze, wie man Linux-Distributionen installiert. Einige erfordern mehr Linux-Kenntnisse, während andere einen einfacheren Weg bieten, der für neue Benutzer besser geeignet ist.",
-    "installation-page-text": "Wie viele der Einstellungsmöglichkeiten bei der Installation sollten vorbelegt sein?",
-    "installation-page-title": "Installation: Vorauswahl",
-    "installation-presets-gui-facette-many-choices-gui-description": "Viele Einstellungen können in einer Systemsteuerung festgelegt werden.",
+    "installation-presets-page-help": "Es gibt verschiedene Ansätze, wie man Linux-Distributionen installiert. Einige erfordern mehr Linux-Kenntnisse, während andere einen einfacheren Weg bieten, der für neue Benutzer besser geeignet ist.",
+    "installation-presets-page-text": "Wie viele der Einstellungsmöglichkeiten bei der Installation sollten vorbelegt sein?",
+    "installation-presets-page-title": "Installation: Vorauswahl",
+    "installation-presets-page-gui-facette-many-choices-gui-description": "Viele Einstellungen können in einer Systemsteuerung festgelegt werden.",
     "installs-range-of-programs-facette-commandline-setup-description": "Es wird eine große Menge an Programmen standardmäßig mitinstalliert.",
     "kde-choice-description": "Der Installer bietet eine Option für die Desktop-Umgebung 'KDE' oder es ist eine Variante der Linux-Distribution verfügbar.",
     "kde-default-description": "Die Standard-Desktop-Umgebung ist 'KDE'.",
@@ -365,5 +365,11 @@
     "glossary-title": "Erläuterungen",
     "slackware-description": "Slackware ist eine der ältesten Linux-Distributionen und setzt auf einen einfachen Designansatz.",
     "guided-setup-cli-description": "Eine Schritt-für-Schritt-Einrichtung über die Kommandozeile ist für die erste Installation verfügbar.",
-    "guided-setup-gui-description": "Für die Erstinstallation steht ein grafischer Schritt-für-Schritt-Assistent zur Verfügung."
+    "guided-setup-gui-description": "Für die Erstinstallation steht ein grafischer Schritt-für-Schritt-Assistent zur Verfügung.",
+    "facette-guided-cli-setup-description": "Ich möchte eine Schritt-für-Schritt-Installation im Terminal",
+    "facette-guided-gui-setup-description": "Ich möchte eine schrittweise grafische Installation",
+    "facette-no-guiding-cli-setup-description": "Ich ziehe es vor, mein System ohne einen Installationsassistenten direkt in der Kommandozeile einzurichten.",
+    "installation-guiding-page-text": "Manche Distributionen nutzen Installationsprogramme, andere lassen den Benutzer das System frei konfigurieren. Was brauchst du?",
+    "installation-guiding-page-title": "Installation: Hilfe",
+    "no-guiding-cli-setup-description": "Die Installation erfolgt über die Konsole und kann in einer flexiblen, benutzerdefinierten Reihenfolge durchgeführt werden."
 }

@@ -94,19 +94,24 @@ topic = "linux-knowledge"
 pages = ["linux-knowledge-page"]
 
 
-# Installation page
-
-
-
-[page.installation-page]
+[page.installation-guiding-page]
 index=6
+next_page = "installation-presets-page"
+hide_help = true
+icon = "ion:download"
+[widget.selection.guiding-page-widget-name]
+topic = "guiding"
+pages = ["installation-guiding-page"]
+
+[page.installation-presets-page]
+index=7
 next_page = "personal-requirements-page"
 hide_help = true
 icon = "ion:ios-list"
 
 [widget.selection.installation-page-widget-name]
-topic = "installation"
-pages = ["installation-page"]
+topic = "presets"
+pages = ["installation-presets-page"]
 
 
 # Personal requirement page
@@ -116,7 +121,7 @@ pages = ["installation-page"]
 
 
 [page.personal-requirements-page]
-index=7
+index=8
 next_page = "help-page"
 not_in_versions = ["simplified", "full"]
 icon = "ion:extension-puzzle"
@@ -139,7 +144,7 @@ pages = ["personal-requirements-page"]
 
 
 [page.help-page]
-index=8
+index=9
 next_page = "ux-page"
 hide_help = true
 icon = "ion:md-help-circle"
@@ -153,7 +158,7 @@ pages = ["help-page"]
 
 
 [page.ux-page]
-index=9
+index=10
 next_page = "pricing-page"
 hide_help = true
 icon = "ion:logo-windows"
@@ -180,7 +185,7 @@ pages = ["ux-page"]
 
 
 [page.pricing-page]
-index=10
+index=11
 next_page = "scope-page"
 not_in_versions = ["simplified"]
 hide_help = true
@@ -195,7 +200,7 @@ pages = ["pricing-page"]
 
 
 [page.scope-page]
-index=11
+index=12
 hide_help = true
 next_page = "ideology-page"
 icon = "ion:checkbox-sharp"
@@ -211,7 +216,7 @@ pages = ["scope-page"]
 
 
 [page.ideology-page]
-index=12
+index=13
 next_page = "privacy-page"
 not_in_versions = ["simplified"]
 icon = "ion:md-globe"
@@ -226,7 +231,7 @@ pages = ["ideology-page"]
 
 
 [page.privacy-page]
-index=13
+index=14
 hide_help = true
 next_page = "administration-page"
 icon = "ion:shield-checkmark-sharp"
@@ -240,7 +245,7 @@ pages = ["privacy-page"]
 
 
 [page.administration-page]
-index=14
+index=15
 next_page = "advanced-administration-page"
 hide_help = true
 icon = "ion:settings-outline"
@@ -251,7 +256,7 @@ pages = ["administration-page"]
 not_in_versions = ["simplified"]
 
 [page.advanced-administration-page]
-index=15
+index=16
 icon="ion:ios-settings-strong"
 next_page = "init-page"
 hide_help = true
@@ -270,7 +275,7 @@ structure = [
 pages = ["advanced-administration-page"]
 
 [page.init-page]
-index=16
+index=17
 icon="ion:rocket-outline"
 next_page = "updates-page"
 not_in_versions = ["simplified"]
@@ -286,7 +291,7 @@ not_in_versions = ["simplified"]
 
 
 [page.updates-page]
-index=17
+index=18
 next_page = "result-page"
 hide_help = true
 not_in_versions = ["simplified"]
@@ -309,7 +314,7 @@ pages = ["updates-page"]
 
 
 [page.result-page]
-index=18
+index=19
 hide_help = true
 hide_text = true
 can_be_marked = false
@@ -345,7 +350,8 @@ pages = [
    "scenario-page",
    "pc-knowledge-page",
    "linux-knowledge-page",
-   "installation-page",
+   "installation-guiding-page",
+   "installation-presets-page",
    "personal-requirements-page",
    "help-page",
    "ux-page",

@@ -136,10 +136,10 @@
     "init-page-title": "Käynnistysprosessi",
     "installation-assistant-present-facette-many-preselections-description": "Asennus käyttää ohjattua asennustoimintoa oletusasetuksilla",
     "installation-facettes-shell-facette-many-preselections-description": "Asennettava ohjelmistovalikoima määräytyy päätteessä tehtävien valintojen mukaan",
-    "installation-page-help": "Linux-jakelun voi asentaa monin eri tavoin. Jotkin jakelut vaativat aiempaa osaamista, kun taas toiset asentuvat helposti ja sopivat paremmin uusille käyttäjille.",
-    "installation-page-text": "Kuinka monia asetuksia toivot säätäväsi itse asennuksen aikana? Kuinka monia asetuksia tulisi olla täytettynä valmiiksi vakioasetuksin?",
-    "installation-page-title": "Asennus: Esiasetukset",
-    "installation-presets-gui-facette-many-choices-gui-description": "Monet asetukset voidaan tehdä graafisen käyttöliittymän kautta",
+    "installation-presets-page-help": "Linux-jakelun voi asentaa monin eri tavoin. Jotkin jakelut vaativat aiempaa osaamista, kun taas toiset asentuvat helposti ja sopivat paremmin uusille käyttäjille.",
+    "installation-presets-page-text": "Kuinka monia asetuksia toivot säätäväsi itse asennuksen aikana? Kuinka monia asetuksia tulisi olla täytettynä valmiiksi vakioasetuksin?",
+    "installation-presets-page-title": "Asennus: Esiasetukset",
+    "installation-presets-page-gui-facette-many-choices-gui-description": "Monet asetukset voidaan tehdä graafisen käyttöliittymän kautta",
     "installs-range-of-programs-facette-commandline-setup-description": "Asentaa monet ohjelmistot oletuksena",
     "kde-choice-description": "Asennusohjelmassa on vaihtoehto työpöytäympäristölle 'KDE' tai Linux-jakelun variantti on saatavilla.",
     "kde-default-description": "Oletus-työpöytäympäristö on 'KDE'.",
@@ -365,5 +365,11 @@
     "glossary-title": "Määritelmä",
     "slackware-description": "Slackware on yksi vanhimmista Linux-jakeluista ja se korostaa yksinkertaista suunnittelutyyliä.",
     "guided-setup-cli-description": "Askel-askeleinen komentorivien asennus on saatavilla ensimmäistä asennusta varten.",
-    "guided-setup-gui-description": "Alkuasennukseen on saatavilla graafinen, askel askeleelta etenevä asennusavustaja."
+    "guided-setup-gui-description": "Alkuasennukseen on saatavilla graafinen, askel askeleelta etenevä asennusavustaja.",
+    "facette-guided-cli-setup-description": "Haluan asennuksen vaihe vaiheelta terminaalissa",
+    "facette-guided-gui-setup-description": "Haluan vaiheittaisen graafisen asennuksen",
+    "facette-no-guiding-cli-setup-description": "Haluan asentaa järjestelmäni ilman asennusavustajaa suoraan komentoriviltä.",
+    "installation-guiding-page-text": "Jotkin jakauma käyttää asennusohjelmia, toiset sallivat käyttäjän konfiguroida järjestelmä vapaasti. Mitä tarvitset?",
+    "installation-guiding-page-title": "Asennus: Apua",
+    "no-guiding-cli-setup-description": "Asennus tapahtuu komentorivillä ja sen voi määrittää joustavasti käyttäjän määrittelemällä järjestyksellä."
 }

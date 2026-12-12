@@ -1,0 +1,97 @@
+# distrochooser
+# Copyright (C) 2014-2026 Christoph Müller <distrochooser@chmr.eu>
+# 
+# This program is free software: you can redistribute it and/or modify
+# it under the terms of the GNU Affero General Public License as published by
+# the Free Software Foundation, either version 3 of the License, or
+# (at your option) any later version.
+# 
+# This program is distributed in the hope that it will be useful,
+# but WITHOUT ANY WARRANTY; without even the implied warranty of
+# MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+# GNU Affero General Public License for more details.
+# 
+# You should have received a copy of the GNU Affero General Public License
+# along with this program.  If not, see <http://www.gnu.org/licenses/>.
+
+# knoppix and tails are not mapped here on purpose.
+
+[assignment.guided-setup-gui]
+facettes = ["facette-guided-gui-setup"]
+choosables = [
+    "devuan",
+    "debian",
+    "ubuntu",
+    "lubuntu",
+    "xubuntu",
+    "kubuntu",
+    "ubuntumate",
+    "mint",
+    "fedora",
+    "parrot",
+    "bazzite",
+    "cachyos",
+    "elementaryos",
+    "nobara",
+    "manjaro",
+    "zorinos",
+    "deepin",
+    "popos",
+    "opensuse",
+    "solus",
+    "pclinuxos",
+    "mxlinux",
+    "rocky",
+    "solus",
+    "rhel"
+]
+how = "positive"
+sources = [
+    "devuan;https://www.devuan.org/os/documentation/install-guides/daedalus/live-gui",
+    "debian;https://www.debian.org/releases/stable/amd64/ch05s01.en.html#graphical",
+    "fedora;https://docs.fedoraproject.org/en-US/beginners-guide/install_fedora/",
+    "manjaro;https://wiki.manjaro.org/index.php?title=UEFI_-_Install_Guide#Common",
+    "mxlinux;https://raw.githubusercontent.com/MX-Linux/mx-docs/master/mxum_en.pdf",
+    "rocky;https://docs.rockylinux.org/10/guides/installation/",
+    "rhel;https://docs.redhat.com/en/documentation/red_hat_enterprise_linux/7/html/installation_guide/chap-simple-install"
+]
+
+[assignment.guided-setup-cli]
+facettes = ["facette-guided-cli-setup"]
+choosables = [
+    "devuan",
+    "debian",
+    "manjaro",
+    "slackware",
+    "asahi",
+    "void",
+    "qubesos"
+]
+how = "positive"
+sources = [
+    "devuan;https://www.devuan.org/os/documentation/install-guides/excalibur/install-devuan",
+    "debian;https://www.debian.org/releases/stable/amd64/ch05s01.en.html#graphical",
+    "manjaro;https://wiki.manjaro.org/index.php?title=UEFI_-_Install_Guide#Common",
+    "slackware;http://www.slackware.com/install/setup.php",
+    "asahi;https://asahilinux.org/docs/",
+    "void;https://docs.voidlinux.org/installation/live-images/guide.html",
+    "qubesos;https://doc.qubes-os.org/en/latest/user/downloading-installing-upgrading/installation-guide.html"
+]
+
+[assignment.no-guiding-cli-setup]
+facettes = ["facette-no-guiding-cli-setup"]
+choosables = [
+    "artix",
+    "arch",
+    "nixos",
+    "cruxlinux",
+    "gentoo"
+]
+how = "positive"
+sources = [
+    "artix;https://wiki.artixlinux.org/Main/Installation",
+    "arch;https://wiki.archlinux.org/title/Installation_guide",
+    "nixos;https://nixos.org/manual/nixos/stable/",
+    "cruxlinux;https://crux.nu/Main/Handbook3-7-Install",
+    "gentoo;https://wiki.gentoo.org/wiki/Handbook:AMD64/Full/Installation"
+]

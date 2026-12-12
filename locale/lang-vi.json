@@ -136,10 +136,10 @@
     "init-page-title": "Quá trình khởi tạo",
     "installation-assistant-present-facette-many-preselections-description": "Việc cài đặt sử dụng một 'thuật sĩ' cài đặt với các thiết lập mặc định",
     "installation-facettes-shell-facette-many-preselections-description": "Lượng phần mềm được cài đặt dựa trên lựa chọn được thực hiện từ cài đặt dựa trên thiết bị đầu cuối",
-    "installation-page-help": "Có nhiều cách tiếp cận về cách cài đặt các bản phân phối Linux. Một số có thể yêu cầu nhiều chuyên môn hơn về Linux trong khi những cách khác đơn giản hơn, phù hợp hơn với người dùng mới.",
-    "installation-page-text": "Bạn muốn tự mình điều chỉnh bao nhiêu thiết lập trong khi cài đặt? Có bao nhiêu thông số cấu hình nên được đặt giá trị mặc định?",
-    "installation-page-title": "Cài đặt: Có sẵn",
-    "installation-presets-gui-facette-many-choices-gui-description": "Nhiều cài đặt có thể được thực hiện thông qua giao diện đồ họa",
+    "installation-presets-page-help": "Có nhiều cách tiếp cận về cách cài đặt các bản phân phối Linux. Một số có thể yêu cầu nhiều chuyên môn hơn về Linux trong khi những cách khác đơn giản hơn, phù hợp hơn với người dùng mới.",
+    "installation-presets-page-text": "Bạn muốn tự mình điều chỉnh bao nhiêu thiết lập trong khi cài đặt? Có bao nhiêu thông số cấu hình nên được đặt giá trị mặc định?",
+    "installation-presets-page-title": "Cài đặt: Có sẵn",
+    "installation-presets-page-gui-facette-many-choices-gui-description": "Nhiều cài đặt có thể được thực hiện thông qua giao diện đồ họa",
     "installs-range-of-programs-facette-commandline-setup-description": "Cài đặt một loạt chương trình theo mặc định",
     "kde-choice-description": "Trình cài đặt có tùy chọn cho môi trường Desktop 'KDE' hoặc một biến thể của bản phân phối Linux có sẵn.",
     "kde-default-description": "Môi trường desktop tiêu chuẩn là 'KDE'.",
@@ -365,5 +365,11 @@
     "glossary-title": "Định nghĩa",
     "slackware-description": "Slackware là một trong những bản phân phối Linux lâu đời nhất và nhấn mạnh cách tiếp cận thiết kế đơn giản.",
     "guided-setup-cli-description": "Có sẵn cài đặt từng bước bằng dòng lệnh cho lần cài đặt ban đầu.",
-    "guided-setup-gui-description": "Có sẵn trợ lý cài đặt đồ họa từng bước cho việc cài đặt ban đầu."
+    "guided-setup-gui-description": "Có sẵn trợ lý cài đặt đồ họa từng bước cho việc cài đặt ban đầu.",
+    "facette-guided-cli-setup-description": "Tôi muốn cài đặt từng bước trong terminal",
+    "facette-guided-gui-setup-description": "Tôi muốn cài đặt đồ họa từng bước",
+    "facette-no-guiding-cli-setup-description": "Tôi thích thiết lập hệ thống của mình mà không có trợ lý cài đặt trực tiếp trong dòng lệnh.",
+    "installation-guiding-page-text": "Một số bản phân phối sử dụng chương trình cài đặt cho việc cài đặt, những bản khác cho phép người dùng tự do cấu hình hệ thống. Bạn cần gì?",
+    "installation-guiding-page-title": "Cài đặt: Hỗ trợ",
+    "no-guiding-cli-setup-description": "Việc cài đặt được thực hiện trên console theo một trình tự linh hoạt và do người dùng tự định nghĩa."
 }

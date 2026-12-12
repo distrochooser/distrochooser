@@ -136,10 +136,10 @@
     "init-page-title": "Proceso de inicio",
     "installation-assistant-present-facette-many-preselections-description": "La instalación utiliza un 'asistente' de instalación con la configuración predeterminada",
     "installation-facettes-shell-facette-many-preselections-description": "La cantidad de software instalado se basa en una selección realizada desde la instalación basada en terminal",
-    "installation-page-help": "Existen múltiples enfoques sobre cómo instalar distribuciones Linux. Algunos pueden requerir más experiencia en Linux, mientras que otros resultan más sencillos y adecuados para los nuevos usuarios.",
-    "installation-page-text": "¿Cuántas configuraciones desea modificar usted mismo durante la instalación? ¿Cuántas variables de configuración deben llenarse con valores predeterminados?",
-    "installation-page-title": "Instalación: Preajustes",
-    "installation-presets-gui-facette-many-choices-gui-description": "Muchos ajustes se pueden hacer a través de una interfaz gráfica",
+    "installation-presets-page-help": "Existen múltiples enfoques sobre cómo instalar distribuciones Linux. Algunos pueden requerir más experiencia en Linux, mientras que otros resultan más sencillos y adecuados para los nuevos usuarios.",
+    "installation-presets-page-text": "¿Cuántas configuraciones desea modificar usted mismo durante la instalación? ¿Cuántas variables de configuración deben llenarse con valores predeterminados?",
+    "installation-presets-page-title": "Instalación: Preajustes",
+    "installation-presets-page-gui-facette-many-choices-gui-description": "Muchos ajustes se pueden hacer a través de una interfaz gráfica",
     "installs-range-of-programs-facette-commandline-setup-description": "Instala una variedad de programas por defecto",
     "kde-choice-description": "El instalador presenta una opción para el Entorno de Escritorio 'KDE' o hay una variante de la Distribución Linux disponible.",
     "kde-default-description": "El entorno de escritorio estándar es 'KDE'.",
@@ -365,5 +365,11 @@
     "glossary-title": "Definición",
     "slackware-description": "Slackware es una de las distribuciones de Linux más antiguas y enfatiza un enfoque de diseño sencillo.",
     "guided-setup-cli-description": "Hay una configuración paso a paso por línea de comandos disponible para la instalación inicial.",
-    "guided-setup-gui-description": "Hay un asistente de instalación gráfico paso a paso disponible para la instalación inicial."
+    "guided-setup-gui-description": "Hay un asistente de instalación gráfico paso a paso disponible para la instalación inicial.",
+    "facette-guided-cli-setup-description": "Quiero una instalación paso a paso en la terminal",
+    "facette-guided-gui-setup-description": "Quiero una instalación gráfica paso a paso",
+    "facette-no-guiding-cli-setup-description": "Prefiero configurar mi sistema sin un asistente de instalación directamente en la línea de comandos.",
+    "installation-guiding-page-text": "Algunas distribuciones usan programas de instalación, otras permiten al usuario configurar el sistema libremente. ¿Qué necesitas?",
+    "installation-guiding-page-title": "Instalación: Ayuda",
+    "no-guiding-cli-setup-description": "La instalación se realiza en consola y puedes definir el orden de forma flexible."
 }

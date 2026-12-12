@@ -136,10 +136,10 @@
     "init-page-title": "Proses inisialisasi",
     "installation-assistant-present-facette-many-preselections-description": "D Installation wird überne Installationsassistänt gmacht.",
     "installation-facettes-shell-facette-many-preselections-description": "D Azahl vor installierte Software basiert ufene Uswahl wo du bir Installation übers Terminal machsch",
-    "installation-page-help": "Es git verschideni Arte, wie me e Linuxdistirbution cha installiere. Es paar bruuche chli meh Expertewüsse in Sache Linux, angeri si eifacher u besser für nöii Benutzer geignet.",
-    "installation-page-text": "Wie viu vo de Istelligsmüglechkeite söue bir Installation scho vorbeleit sii?",
-    "installation-page-title": "Installation: Voruswahl",
-    "installation-presets-gui-facette-many-choices-gui-description": "Viu Istellige chöi ir Systemstüürig festgleit wärde.",
+    "installation-presets-page-help": "Es git verschideni Arte, wie me e Linuxdistirbution cha installiere. Es paar bruuche chli meh Expertewüsse in Sache Linux, angeri si eifacher u besser für nöii Benutzer geignet.",
+    "installation-presets-page-text": "Wie viu vo de Istelligsmüglechkeite söue bir Installation scho vorbeleit sii?",
+    "installation-presets-page-title": "Installation: Voruswahl",
+    "installation-presets-page-gui-facette-many-choices-gui-description": "Viu Istellige chöi ir Systemstüürig festgleit wärde.",
     "installs-range-of-programs-facette-commandline-setup-description": "Es wird e grossi Mängi vo Programm standardmässig mitinstalliert.",
     "kde-choice-description": "Iprosesi ineceza kuku lutfo 'KDE' Desktop Environment noma yini linyux distrobuşisi yihlatwa.",
     "kde-default-description": "D'Standard-Desktop-Umgebig isch 'KDE'.",
@@ -365,5 +365,11 @@
     "glossary-title": "Definition",
     "slackware-description": "Slackware isch eis vo de älteste Linux-Verteilige und legt Wert uf en eifachi Design-Ansatz.",
     "guided-setup-cli-description": "Kutenda a bophela-bophela nge-command line yokuso kulanda nge-installalobwo. (Simplified context translation)",
-    "guided-setup-gui-description": "Es het 'neue' GUI-Installationshilfsmittel für de allererscht Installation."
+    "guided-setup-gui-description": "Es het 'neue' GUI-Installationshilfsmittel für de allererscht Installation.",
+    "facette-guided-cli-setup-description": "I will a step-by-step installation in the terminal",
+    "facette-guided-gui-setup-description": "I will a step-for-step graphical installation",
+    "facette-no-guiding-cli-setup-description": "Ich ziehe es vor, mein System ohne einen Installationsassistenten direkt in der Kommandozeile einzurichten.",
+    "installation-guiding-page-text": "Einige Distros benützen Installierprogrämm, anderi laaget de User de System freih konfiguriere. Was bruchsch Du?",
+    "installation-guiding-page-title": "Installation: Assistance",
+    "no-guiding-cli-setup-description": "D'Installation lauft im Terminal und chasch es flexibel und nach de Bedenk vo de Useri bestimmä."
 }

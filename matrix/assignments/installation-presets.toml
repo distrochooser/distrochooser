@@ -16,25 +16,7 @@
 
 # Distributions using a "guided" setup while being in the CLI
 
-[assignment.guided-setup-cli]
-facettes = ["many-preselections"]
-choosables = [
-    "devuan"
-]
-how = "positive"
-sources = [
-    "devuan;https://www.devuan.org/os/documentation/install-guides/excalibur/install-devuan"
-]
 
-[assignment.guided-setup-gui]
-facettes = ["many-preselections"]
-choosables = [
-    "devuan"
-]
-how = "positive"
-sources = [
-    "devuan;https://www.devuan.org/os/documentation/install-guides/daedalus/live-gui"
-]
 
 [assignment.installation-assistant-present-facette-many-preselections]
 facettes = ["many-preselections"]

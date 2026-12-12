@@ -49,34 +49,3 @@ choosables = [
 ]
 how = "positive"
 
-[assignment.fullinstall-facette-scope-out-of-the-box]
-facettes = ["scope-out-of-the-box"]
-choosables = [
-    "ubuntu",
-    "devuan",
-    "mint",
-    "opensuse",
-    "solus",
-    "manjaro",
-    "pclinuxos",
-    "rocky",
-    "rhel",
-    "MXLinux",
-    "Fedora",
-    "Knoppix",
-    "ZorinOS",
-    "elementaryos",
-    "Xubuntu",
-    "Lubuntu",
-    "UbuntuMATE",
-    "kubuntu",
-    "popos",
-    "deepin",
-    "bazzite",
-    "nobara",
-    "cachyos",
-    "emmabuntus",
-    "parrot"
-]
-how = "positive"
-

@@ -136,10 +136,10 @@
     "init-page-title": "Proses init",
     "installation-assistant-present-facette-many-preselections-description": "Instalasi menggunakan 'wizard' dengan setelan awal",
     "installation-facettes-shell-facette-many-preselections-description": "Jumlah perangkat lunak yang terinstal didasarkan pada pilihan yang dibuat dari instalasi berbasis terminal",
-    "installation-page-help": "Ada beberapa pendekatan tentang cara menginstal distribusi Linux. Beberapa mungkin memerlukan keahlian lebih dalam Linux sementara yang lain menghasilkan cara yang lebih sederhana dan lebih cocok untuk pengguna baru.",
-    "installation-page-text": "Berapa banyak pengaturan yang ingin anda lakukan sendiri selama instalasi? Berapa banyak pengaturan variabel yang harus diisi dengan nilai awal?",
-    "installation-page-title": "Instalasi: Pengaturan awal",
-    "installation-presets-gui-facette-many-choices-gui-description": "Banyak pengaturan yang dapat dilakukan dengan tampilan antarmuka grafis",
+    "installation-presets-page-help": "Ada beberapa pendekatan tentang cara menginstal distribusi Linux. Beberapa mungkin memerlukan keahlian lebih dalam Linux sementara yang lain menghasilkan cara yang lebih sederhana dan lebih cocok untuk pengguna baru.",
+    "installation-presets-page-text": "Berapa banyak pengaturan yang ingin anda lakukan sendiri selama instalasi? Berapa banyak pengaturan variabel yang harus diisi dengan nilai awal?",
+    "installation-presets-page-title": "Instalasi: Pengaturan awal",
+    "installation-presets-page-gui-facette-many-choices-gui-description": "Banyak pengaturan yang dapat dilakukan dengan tampilan antarmuka grafis",
     "installs-range-of-programs-facette-commandline-setup-description": "Menginstal banyak program dari awal",
     "kde-choice-description": "Installer memiliki pilihan untuk Lingkungan Desktop 'KDE' atau tersedia varian dari Distribusi Linux.",
     "kde-default-description": "Lingkungan desktop standar adalah 'KDE'.",
@@ -365,5 +365,11 @@
     "glossary-title": "Definisi",
     "slackware-description": "Slackware adalah salah satu distribusi Linux tertua dan menekankan pendekatan desain yang sederhana.",
     "guided-setup-cli-description": "Tersedia penyiapan baris perintah langkah demi langkah untuk instalasi awal.",
-    "guided-setup-gui-description": "Tersedia asisten instalasi grafis langkah demi langkah untuk instalasi awal."
+    "guided-setup-gui-description": "Tersedia asisten instalasi grafis langkah demi langkah untuk instalasi awal.",
+    "facette-guided-cli-setup-description": "Saya ingin instalasi langkah demi langkah di terminal",
+    "facette-guided-gui-setup-description": "Saya ingin instalasi grafis langkah demi langkah",
+    "facette-no-guiding-cli-setup-description": "Saya lebih suka menyiapkan sistem saya tanpa asisten instalasi langsung di baris perintah.",
+    "installation-guiding-page-text": "Beberapa distribusi menggunakan program pengaturan untuk instalasi, sementara yang lain memungkinkan pengguna untuk mengkonfigurasi sistem secara bebas. Apa yang kamu butuhkan?",
+    "installation-guiding-page-title": "Instalasi: Bantuan",
+    "no-guiding-cli-setup-description": "Instalasi berbasis konsol dalam urutan yang fleksibel dan ditentukan oleh pengguna."
 }

@@ -24,7 +24,8 @@
 #include ./facettes/init.toml
 #include ./facettes/help.toml
 #include ./facettes/ideology.toml
-#include ./facettes/installation.toml
+#include ./facettes/presets.toml
+#include ./facettes/setup-guiding.toml
 #include ./facettes/linux-knowledge.toml
 #include ./facettes/pc-knowledge.toml
 #include ./facettes/pricing.toml
@@ -43,6 +44,7 @@
 #include ./assignments/installation-presets.toml
 #include ./assignments/help.toml
 #include ./assignments/deprecated-ux.toml
+#include ./assignments/guiding.toml
 #include ./assignments/scope.toml
 #include ./assignments/ai.toml
 #include ./assignments/desktops.toml

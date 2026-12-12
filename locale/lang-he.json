@@ -136,10 +136,10 @@
     "init-page-title": "תהליך האתחול",
     "installation-assistant-present-facette-many-preselections-description": "ההתקנה נעשית בעזרת \"אשף\" התקנה עם הגדרות ברירת מחדל",
     "installation-facettes-shell-facette-many-preselections-description": "כמות התוכנה המותקנת מבוססת על בחירה שנעשתה מההתקנה המבוססת על הטרמינל",
-    "installation-page-help": "ישנן מספר גישות להתקנת הפצות לינוקס. חלקן עשויות לדרוש מומחיות רבה יותר בלינוקס, בעוד שאחרות הן דרך פשוטה יותר המתאימה יותר למשתמשים חדשים.",
-    "installation-page-text": "כמה הגדרות ברצונך לשנות במהלך ההתקנה? כמה דברים אמורים להיות מוגדרים כברירת מחדל?",
-    "installation-page-title": "התקנה: מערכי הגדרות",
-    "installation-presets-gui-facette-many-choices-gui-description": "ניתן להגדיר דברים רבים באמצעות ממשק גרפי",
+    "installation-presets-page-help": "ישנן מספר גישות להתקנת הפצות לינוקס. חלקן עשויות לדרוש מומחיות רבה יותר בלינוקס, בעוד שאחרות הן דרך פשוטה יותר המתאימה יותר למשתמשים חדשים.",
+    "installation-presets-page-text": "כמה הגדרות ברצונך לשנות במהלך ההתקנה? כמה דברים אמורים להיות מוגדרים כברירת מחדל?",
+    "installation-presets-page-title": "התקנה: מערכי הגדרות",
+    "installation-presets-page-gui-facette-many-choices-gui-description": "ניתן להגדיר דברים רבים באמצעות ממשק גרפי",
     "installs-range-of-programs-facette-commandline-setup-description": "מותקנת יחד עם מגוון תוכניות כברירת מחדל",
     "kde-choice-description": "המתקין כולל אפשרות עבור סביבת שולחן העבודה 'KDE' או שקיימת גרסה של הפצת לינוקס.",
     "kde-default-description": "סביבת שולחן העבודה הסטנדרטית היא 'KDE'.",
@@ -365,5 +365,11 @@
     "glossary-title": "הגדרה",
     "slackware-description": "Slackware היא אחת מההפצות הישנות ביותר של לינוקס ומדגישה גישה עיצוב פשוטה.",
     "guided-setup-cli-description": "זמין הקמה שלב-אחרי-שלב דרך שורת הפקודה להתקנה ראשונית.",
-    "guided-setup-gui-description": "זמין עוזר התקנה גרפי צעד אחר צעד להתקנה ראשונית."
+    "guided-setup-gui-description": "זמין עוזר התקנה גרפי צעד אחר צעד להתקנה ראשונית.",
+    "facette-guided-cli-setup-description": "אני רוצה התקנה שלב אחר שלב בטרמינל",
+    "facette-guided-gui-setup-description": "אני רוצה התקנה גרפית צעד אחר צעד",
+    "facette-no-guiding-cli-setup-description": "אני מעדיף להגדיר את המערכת שלי בלי עוזר התקנה ישירות בשורת הפקודה.",
+    "installation-guiding-page-text": "מערכות הפעלה מסוימות משתמשות בתוכנות הגדרה להתקנה, ואחרות מאפשרות למשתמש להגדיר את המערכת בחופשיות. מה אתה צריך?",
+    "installation-guiding-page-title": "התקנה: עזרה",
+    "no-guiding-cli-setup-description": "ההתקנה היא מבוססת קונסולה ובסדר גמיש המוגדר על ידי המשתמש."
 }

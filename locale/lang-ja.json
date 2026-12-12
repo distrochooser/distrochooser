@@ -136,10 +136,10 @@
     "init-page-title": "初期化プロセス",
     "installation-assistant-present-facette-many-preselections-description": "インストールでは、デフォルト設定のインストール「ウィザード」を使用します。",
     "installation-facettes-shell-facette-many-preselections-description": "インストールされるソフトウェアの量は、ターミナルベースのインストールからの選択に基づいています。",
-    "installation-page-help": "Linux ディストリビューションのインストール方法には複数のアプローチがあります。Linux に関するより高度な専門知識が必要なものもあれば、よりシンプルで初心者に適した方法もあります。",
-    "installation-page-text": "インストール中に自分で調整したい設定はどのくらいありますか？ どの程度の項目をデフォルト値で使用したいですか？",
-    "installation-page-title": "インストール：プリセット",
-    "installation-presets-gui-facette-many-choices-gui-description": "多くの設定はグラフィカルインターフェースを介して行うことができます",
+    "installation-presets-page-help": "Linux ディストリビューションのインストール方法には複数のアプローチがあります。Linux に関するより高度な専門知識が必要なものもあれば、よりシンプルで初心者に適した方法もあります。",
+    "installation-presets-page-text": "インストール中に自分で調整したい設定はどのくらいありますか？ どの程度の項目をデフォルト値で使用したいですか？",
+    "installation-presets-page-title": "インストール：プリセット",
+    "installation-presets-page-gui-facette-many-choices-gui-description": "多くの設定はグラフィカルインターフェースを介して行うことができます",
     "installs-range-of-programs-facette-commandline-setup-description": "デフォルトでさまざまなプログラムをインストールします",
     "kde-choice-description": "インストーラーにはデスクトップ環境「KDE」のオプション、またはLinuxディストリビューションのバリアントが利用可能です。",
     "kde-default-description": "標準のデスクトップ環境は「KDE」です。",
@@ -365,5 +365,11 @@
     "glossary-title": "定義",
     "slackware-description": "Slackwareは最も古いLinuxディストリビューションの1つであり、シンプルな設計アプローチを重視しています。",
     "guided-setup-cli-description": "初期インストール用にステップバイステップのコマンドライン設定が利用可能です。",
-    "guided-setup-gui-description": "初期インストール用のステップバイステップのグラフィカルインストーラーが利用できます。"
+    "guided-setup-gui-description": "初期インストール用のステップバイステップのグラフィカルインストーラーが利用できます。",
+    "facette-guided-cli-setup-description": "ターミナルで手順を追ったインストールが欲しいです",
+    "facette-guided-gui-setup-description": "ステップバイステップのグラフィカルなインストールが欲しい",
+    "facette-no-guiding-cli-setup-description": "コマンドラインで直接インストールアシスタントを使わずにシステムをセットアップしたいです。",
+    "installation-guiding-page-text": "一部のディストリビューションはインストールにセットアッププログラムを使用し、他のものはユーザーがシステムを自由に設定できます。何が必要ですか？",
+    "installation-guiding-page-title": "インストール: ヘルプ",
+    "no-guiding-cli-setup-description": "インストールはコンソールベースで、柔軟にユーザーが定義した順序で行えます。"
 }

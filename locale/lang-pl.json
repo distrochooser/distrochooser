@@ -136,10 +136,10 @@
     "init-page-title": "Proces inicjalizacji",
     "installation-assistant-present-facette-many-preselections-description": "Instalacja odbywa się za pomocą \"kreatora\" instalacji z ustawieniami domyślnymi",
     "installation-facettes-shell-facette-many-preselections-description": "Ilość zainstalowanego oprogramowania jest oparta na wyborze dokonanym podczas instalacji na terminalu",
-    "installation-page-help": "Istnieje wiele podejść do instalacji dystrybucji Linuksa. Niektóre z nich mogą wymagać większej wiedzy na temat Linuksa, podczas gdy inne skutkują prostszym sposobem, bardziej odpowiednim dla nowych użytkowników.",
-    "installation-page-text": "Ile ustawień chcesz zmienić samodzielnie podczas instalacji? A ile ustawień powinno być skonfigurowanych domyślnie?",
-    "installation-page-title": "Instalacja: Zestawy ustawień",
-    "installation-presets-gui-facette-many-choices-gui-description": "Wiele ustawień można wykonać za pomocą interfejsu graficznego",
+    "installation-presets-page-help": "Istnieje wiele podejść do instalacji dystrybucji Linuksa. Niektóre z nich mogą wymagać większej wiedzy na temat Linuksa, podczas gdy inne skutkują prostszym sposobem, bardziej odpowiednim dla nowych użytkowników.",
+    "installation-presets-page-text": "Ile ustawień chcesz zmienić samodzielnie podczas instalacji? A ile ustawień powinno być skonfigurowanych domyślnie?",
+    "installation-presets-page-title": "Instalacja: Zestawy ustawień",
+    "installation-presets-page-gui-facette-many-choices-gui-description": "Wiele ustawień można wykonać za pomocą interfejsu graficznego",
     "installs-range-of-programs-facette-commandline-setup-description": "Domyślnie instaluje szereg programów",
     "kde-choice-description": "Instalator oferuje opcję środowiska biurka 'KDE' lub dostępna jest wariant dystrybucji Linux.",
     "kde-default-description": "Standardowe środowisko pulpitu to 'KDE'.",
@@ -365,5 +365,11 @@
     "glossary-title": "Definicja",
     "slackware-description": "Slackware jest jedną z najstarszych dystrybucji Linuksa i kładzie nacisk na prosty sposób projektowania.",
     "guided-setup-cli-description": "Dostępne jest konfiguracja krok po kroku za pomocą wiersza poleceń do początkowej instalacji.",
-    "guided-setup-gui-description": "Dostępny jest graficzny asystent instalacji krok po kroku do pierwszego uruchomienia."
+    "guided-setup-gui-description": "Dostępny jest graficzny asystent instalacji krok po kroku do pierwszego uruchomienia.",
+    "facette-guided-cli-setup-description": "Chcę instalacji krok po kroku w terminalu",
+    "facette-guided-gui-setup-description": "Chcę graficzną instalację krok po kroku",
+    "facette-no-guiding-cli-setup-description": "Wolałbym skonfigurować mój system bez asystenta instalacji bezpośrednio w wierszu poleceń.",
+    "installation-guiding-page-text": "Niektóre dystrybucje używają programów instalacyjnych, inne pozwalają użytkownikowi swobodnie skonfigurować system. Czego potrzebujesz?",
+    "installation-guiding-page-title": "Instalacja: Pomoc",
+    "no-guiding-cli-setup-description": "Instalacja jest oparta na konsoli i może być przeprowadzana w elastycznej, zdefiniowanej przez użytkownika kolejności."
 }
