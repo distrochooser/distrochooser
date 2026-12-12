@@ -1,4 +1,4 @@
-Django==6.1.2
+Django==6.1.4
 django-cors-headers==4.9.0
 django-cprofile-middleware==1.0.5
 django-debug-toolbar==8.0.0
