@@ -25,10 +25,15 @@ along with this program.  If not, see <http://www.gnu.org/licenses/>.
           <div class="card-text">
             <div class="row">
               <div class="col-8">
-                <span class="choosable-position badge align-middle badge-right-flat" :style="invertedStyling">{{
-                  props.choosable.position }}.</span>
-                <ChoosableRank :choosable="choosable" :all="all" :styling="invertedStyling" />
-                <span class="me-1 align-middle">
+                <span class="choosable-position badge align-middle" :style="invertedStyling">
+                  {{
+                    isTieWithPrevious ? "=" : "" }}{{
+                    props.choosable.position }}.
+                </span>
+                <span class="choosable-position badge align-middle ms-1" :style="invertedStyling">
+                  <ChoosableRank :choosable="choosable" :all="all" :styling="invertedStyling" />
+                </span>
+                <span class="me-1 align-middle d-block mt-1">
                   <b>{{ props.choosable.name }}</b>
                 </span>
                 <div class="mb-1 mt-1">
@@ -106,11 +111,14 @@ const invertedStyling = computed(() => 'background-color: ' +
   'color: ' +
   props.choosable.bgColor)
 
-const store = useSessionStore()
-const getPoints = (assignments: FacetteAssignment[]) => Math.round(assignments.map(a => store.session.scoreMap[a.assignmentType]).reduce((sum, num) => sum + num, 0) * 100) / 100
-const allChoosables = computed(() => props.others.concat(props.choosable))
-const maxPoints = computed(() => Math.max(...allChoosables.value.map((c) => getPoints(c.assignments))))
-
+const isTieWithPrevious = computed(() => {
+  const index = props.all.indexOf(props.choosable)
+  if (index === 0) {
+    return false
+  }
+  const previous = props.all[index - 1]
+  return previous.rank === props.choosable.rank
+})
 
 const onComparisonClose = () => {
   choosableToCompare.value = null

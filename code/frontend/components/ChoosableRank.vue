@@ -16,13 +16,9 @@ You should have received a copy of the GNU Affero General Public License
 along with this program.  If not, see <http://www.gnu.org/licenses/>.
 -->
 <template>
-    <span class="badge align-middle me-1 badge-left-flat" :style="props.styling">
-        <span class="align-middle">
-            {{ getPoints(props.choosable.assignments) }}P
-        </span>
-        <span class="align-middle">
-            <LanguageTranslation translation-key="points_out_of" /> {{ maxPoints }}P
-        </span>
+    <span>
+        {{ getPoints(props.choosable.assignments) }}P
+        <LanguageTranslation translation-key="points_out_of" /> {{ maxPoints }}P
     </span>
 </template>
 
@@ -36,7 +32,6 @@ import { useSessionStore } from '../states/session';
 interface ChoosableRankProps {
     choosable: RankedChoosable;
     all: RankedChoosable[];
-    styling: string;
 }
 
 const props = defineProps<ChoosableRankProps>();
