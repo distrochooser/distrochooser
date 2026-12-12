@@ -362,5 +362,8 @@
     "feedback_remark_bold": "Ein Hinweis der Entwickler",
     "feedback_remark": "Bitte sei konstruktiv. Wenn du einen Bug findest, gib bitte so viele Details wie möglich an, damit wir das Problem erkennen können. Danke.",
     "feedback_discussion_options": "Du kannst uns auch direkt auf verschiedenen Plattformen kontaktieren!",
-    "glossary-title": "Erläuterungen"
+    "glossary-title": "Erläuterungen",
+    "slackware-description": "Slackware ist eine der ältesten Linux-Distributionen und setzt auf einen einfachen Designansatz.",
+    "guided-setup-cli-description": "Eine Schritt-für-Schritt-Einrichtung über die Kommandozeile ist für die erste Installation verfügbar.",
+    "guided-setup-gui-description": "Für die Erstinstallation steht ein grafischer Schritt-für-Schritt-Assistent zur Verfügung."
 }

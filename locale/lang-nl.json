@@ -362,5 +362,8 @@
     "feedback_remark_bold": "Een oproep van de ontwikkelaars",
     "feedback_remark": "Wees constructief. Als je een bug vindt, geef dan zo veel mogelijk details, zodat we het probleem kunnen identificeren. Dank je wel.",
     "feedback_discussion_options": "Je kunt ons ook direct op verschillende platforms benaderen!",
-    "glossary-title": "Definitie"
+    "glossary-title": "Definitie",
+    "slackware-description": "Slackware is een van de oudste Linux-distributies en legt de nadruk op een eenvoudige ontwerpaanpak.",
+    "guided-setup-cli-description": "Er is een stapsgewijze opzet via de commando-interface beschikbaar voor de eerste installatie.",
+    "guided-setup-gui-description": "Voor de eerste installatie is een grafische stapsgewijze installatiehulp beschikbaar."
 }

@@ -362,5 +362,8 @@
     "feedback_remark_bold": "Geliştiricilerden bir çağrı",
     "feedback_remark": "Lütfen yapıcı olun. Eğer bir hata bulduysanız, sorunun tespit etmemiz için mümkün olduğunca detaylı olun. Teşekkürler.",
     "feedback_discussion_options": "Doğrudan birkaç platform üzerinden de bizimle iletişime geçebilirsin!",
-    "glossary-title": "Tanım"
+    "glossary-title": "Tanım",
+    "slackware-description": "Slackware, en eski Linux dağıtımlarından biridir ve basit bir tasarım yaklaşımını vurgular.",
+    "guided-setup-cli-description": "İlk kurulum için adım adım komut satırı kurulumu mevcuttur.",
+    "guided-setup-gui-description": "İlk kurulum için adım adım grafiksel bir kurulum asistanı mevcuttur."
 }

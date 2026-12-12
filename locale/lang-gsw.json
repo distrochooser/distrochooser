@@ -362,5 +362,8 @@
     "feedback_remark_bold": "Es Appell vo de Entwickler",
     "feedback_remark": "Bongane ke uce ngomoya. Uma ubona isiboniso, ngicela ukuba ngihlale kude kakhulu ukuze singakwazi ukubona inkinga. Ngiyabonga.",
     "feedback_discussion_options": "Du chasch eus au direkt uf verschidene Plattforme kontaktiere!",
-    "glossary-title": "Definition"
+    "glossary-title": "Definition",
+    "slackware-description": "Slackware isch eis vo de älteste Linux-Verteilige und legt Wert uf en eifachi Design-Ansatz.",
+    "guided-setup-cli-description": "Kutenda a bophela-bophela nge-command line yokuso kulanda nge-installalobwo. (Simplified context translation)",
+    "guided-setup-gui-description": "Es het 'neue' GUI-Installationshilfsmittel für de allererscht Installation."
 }

@@ -362,5 +362,8 @@
     "feedback_remark_bold": "İnkişafçıların məsləhəti",
     "feedback_remark": "Zəhmət olmasa, konstruktiv olun. Əgər bir bug tapırsınızsa, məsələni müəyyən edə bilmək üçün mümkün qədər detallı olun. Təşəkkür edirik.",
     "feedback_discussion_options": "Siz bizimlə birbaşa bir neçə platformada da əlaqə saxlaya bilərsiniz!",
-    "glossary-title": "Terminoloqiya izahı"
+    "glossary-title": "Terminoloqiya izahı",
+    "slackware-description": "Slackware ən qədim Linux paylanma sistemlərindən biridir və sadə dizayn yanaşmasına vurğu edir.",
+    "guided-setup-cli-description": "Başlanğıc quraşdırma üçün addım-addım əmr xəttində qurulma mövcuddur.",
+    "guided-setup-gui-description": "Əvvəlki quraşdırma üçün addım-addım qrafik quraşdırma köməkçisi mövcuddur."
 }

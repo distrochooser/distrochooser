@@ -362,5 +362,8 @@
     "feedback_remark_bold": "Kehittäjien huomautus",
     "feedback_remark": "Ole rakentava. Jos löydät bugia, ole mahdollisimman yksityiskohtainen, jotta voimme tunnistaa ongelman. Kiitos.",
     "feedback_discussion_options": "Voit myös ottaa meihin yhteyttä useilla alustoilla!",
-    "glossary-title": "Määritelmä"
+    "glossary-title": "Määritelmä",
+    "slackware-description": "Slackware on yksi vanhimmista Linux-jakeluista ja se korostaa yksinkertaista suunnittelutyyliä.",
+    "guided-setup-cli-description": "Askel-askeleinen komentorivien asennus on saatavilla ensimmäistä asennusta varten.",
+    "guided-setup-gui-description": "Alkuasennukseen on saatavilla graafinen, askel askeleelta etenevä asennusavustaja."
 }

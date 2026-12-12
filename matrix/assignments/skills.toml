@@ -1,0 +1,175 @@
+# distrochooser
+# Copyright (C) 2014-2026 Christoph Müller <distrochooser@chmr.eu>
+# 
+# This program is free software: you can redistribute it and/or modify
+# it under the terms of the GNU Affero General Public License as published by
+# the Free Software Foundation, either version 3 of the License, or
+# (at your option) any later version.
+# 
+# This program is distributed in the hope that it will be useful,
+# but WITHOUT ANY WARRANTY; without even the implied warranty of
+# MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+# GNU Affero General Public License for more details.
+# 
+# You should have received a copy of the GNU Affero General Public License
+# along with this program.  If not, see <http://www.gnu.org/licenses/>.
+
+# For Slackware, it is considered here similar to Gentoo in terms of beginner friendlyness
+# the simple approach might work for some beginners, but most of them might be 
+# overwhelmed by it.
+
+[assignment.beginner-knowledge-facette-beginner-usage]
+facettes = ["beginner-usage"]
+choosables = [
+    "ubuntu",
+    "mint",
+    "opensuse",
+    "solus",
+    "pclinuxos",
+    "ZorinOS",
+    "elementaryos",
+    "Xubuntu",
+    "Lubuntu",
+    "UbuntuMATE",
+    "kubuntu",
+    "popos",
+    "deepin",
+    "bazzite",
+    "nobara",
+    "cachyos",
+    "emmabuntus",
+    "parrot"
+]
+how = "positive"
+
+[assignment.requires-some-computer-knowledge-facette-beginner-usage]
+facettes = ["beginner-usage"]
+choosables = [
+    "debian",
+    "tails",
+    "devuan",
+    "arch",
+    "manjaro",
+    "rocky",
+    "rhel",
+    "MXLinux",
+    "Fedora",
+    "Gentoo",
+    "Knoppix",
+    "CruxLinux",
+    "qubesos",
+    "nixOS",
+    "void",
+    "artix",
+    "slackware"
+]
+how = "negative"
+
+[assignment.requires-advanced-knowledge-facette-advanced-usage]
+facettes = ["advanced-usage"]
+choosables = [
+    "debian",
+    "devuan",
+    "arch",
+    "manjaro",
+    "rocky",
+    "rhel",
+    "MXLinux",
+    "Fedora",
+    "Gentoo",
+    "Knoppix",
+    "CruxLinux",
+    "qubesos",
+    "void",
+    "artix",
+    "slackware"
+]
+how = "positive"
+
+[assignment.requires-advanced-knowledge-facette-professional-usage]
+facettes = ["professional-usage"]
+choosables = [
+    "debian",
+    "devuan",
+    "arch",
+    "opensuse",
+    "rocky",
+    "rhel",
+    "Gentoo",
+    "qubesos",
+    "nixOS",
+    "void",
+    "artix",
+    "slackware"
+]
+how = "positive"
+
+[assignment.beginner-knowledge-facette-no-linux-contact]
+facettes = ["no-linux-contact"]
+choosables = [
+    "ubuntu",
+    "mint",
+    "opensuse",
+    "solus",
+    "pclinuxos",
+    "ZorinOS",
+    "elementaryos",
+    "Xubuntu",
+    "Lubuntu",
+    "UbuntuMATE",
+    "kubuntu",
+    "popos",
+    "deepin",
+    "bazzite",
+    "nobara",
+    "cachyos",
+    "emmabuntus"
+]
+how = "positive"
+
+[assignment.not-for-beginner-facette-no-linux-contact]
+facettes = ["no-linux-contact"]
+choosables = [
+    "debian",
+    "devuan",
+    "arch",
+    "manjaro",
+    "rocky",
+    "rhel",
+    "MXLinux",
+    "Gentoo",
+    "Knoppix",
+    "qubesos",
+    "nixOS",
+    "void",
+    "artix",
+    "slackware"
+]
+how = "blocking"
+
+[assignment.maybe-not-for-beginner-facette-no-linux-contact]
+facettes = ["no-linux-contact"]
+choosables = ["MXLinux", "Fedora", "Knoppix", "CruxLinux", "qubesos", "nixOS", "parrot"]
+how = "negative"
+
+[assignment.requires-manual-facette-already-used]
+facettes = ["already-used"]
+choosables = [
+    "debian",
+    "devuan",
+    "arch",
+    "opensuse",
+    "manjaro",
+    "rocky",
+    "rhel",
+    "MXLinux",
+    "Gentoo",
+    "Knoppix",
+    "CruxLinux",
+    "qubesos",
+    "nixOS",
+    "void",
+    "artix",
+    "slackware"
+]
+how = "positive"

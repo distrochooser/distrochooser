@@ -362,5 +362,8 @@
     "feedback_remark_bold": "Un appel des développeurs",
     "feedback_remark": "Si vous trouvez un bug, veuillez être le plus détaillé possible afin que nous puissions identifier le problème. Merci de votre feedback constructif.",
     "feedback_discussion_options": "Tu peux aussi nous contacter directement sur plusieurs plateformes !",
-    "glossary-title": "Définition"
+    "glossary-title": "Définition",
+    "slackware-description": "Slackware est l'une des distributions Linux les plus anciennes et met l'accent sur une approche de conception simple.",
+    "guided-setup-cli-description": "Une installation pas à pas en ligne de commande est disponible pour l'installation initiale.",
+    "guided-setup-gui-description": "Un assistant d'installation graphique, étape par étape, est disponible pour la première installation."
 }

@@ -362,5 +362,8 @@
     "feedback_remark_bold": "בקשה מהמפתחים",
     "feedback_remark": "אנא היה/היי בונה. אם אתה חושב שיש באג, אנא היה/היי כמה שיותר מפורט כדי שנוכל לזהות את הבעיה. תודה.",
     "feedback_discussion_options": "אתה יכול גם ליצור איתנו קשר ישירות במספר פלטפורמות!",
-    "glossary-title": "הגדרה"
+    "glossary-title": "הגדרה",
+    "slackware-description": "Slackware היא אחת מההפצות הישנות ביותר של לינוקס ומדגישה גישה עיצוב פשוטה.",
+    "guided-setup-cli-description": "זמין הקמה שלב-אחרי-שלב דרך שורת הפקודה להתקנה ראשונית.",
+    "guided-setup-gui-description": "זמין עוזר התקנה גרפי צעד אחר צעד להתקנה ראשונית."
 }

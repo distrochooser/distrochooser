@@ -362,5 +362,8 @@
     "feedback_remark_bold": "開発者からの要望",
     "feedback_remark": "建設的なフィードバックをお願いします。バグを見つけた場合は、問題が特定できるようにできるだけ詳細に記述してください。ありがとうございます。",
     "feedback_discussion_options": "当社にも複数のプラットフォームで直接連絡していただけます！",
-    "glossary-title": "定義"
+    "glossary-title": "定義",
+    "slackware-description": "Slackwareは最も古いLinuxディストリビューションの1つであり、シンプルな設計アプローチを重視しています。",
+    "guided-setup-cli-description": "初期インストール用にステップバイステップのコマンドライン設定が利用可能です。",
+    "guided-setup-gui-description": "初期インストール用のステップバイステップのグラフィカルインストーラーが利用できます。"
 }

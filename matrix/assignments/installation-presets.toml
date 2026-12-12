@@ -1,0 +1,203 @@
+# distrochooser
+# Copyright (C) 2014-2026 Christoph Müller <distrochooser@chmr.eu>
+# 
+# This program is free software: you can redistribute it and/or modify
+# it under the terms of the GNU Affero General Public License as published by
+# the Free Software Foundation, either version 3 of the License, or
+# (at your option) any later version.
+# 
+# This program is distributed in the hope that it will be useful,
+# but WITHOUT ANY WARRANTY; without even the implied warranty of
+# MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+# GNU Affero General Public License for more details.
+# 
+# You should have received a copy of the GNU Affero General Public License
+# along with this program.  If not, see <http://www.gnu.org/licenses/>.
+
+# Distributions using a "guided" setup while being in the CLI
+
+[assignment.guided-setup-cli]
+facettes = ["many-preselections"]
+choosables = [
+    "devuan"
+]
+how = "positive"
+sources = [
+    "devuan;https://www.devuan.org/os/documentation/install-guides/excalibur/install-devuan"
+]
+
+[assignment.guided-setup-gui]
+facettes = ["many-preselections"]
+choosables = [
+    "devuan"
+]
+how = "positive"
+sources = [
+    "devuan;https://www.devuan.org/os/documentation/install-guides/daedalus/live-gui"
+]
+
+[assignment.installation-assistant-present-facette-many-preselections]
+facettes = ["many-preselections"]
+choosables = [
+    "ubuntu",
+    "debian",
+    "devuan",
+    "mint",
+    "opensuse",
+    "solus",
+    "manjaro",
+    "pclinuxos",
+    "rocky",
+    "rhel",
+    "MXLinux",
+    "Fedora",
+    "Knoppix",
+    "ZorinOS",
+    "elementaryos",
+    "Xubuntu",
+    "Lubuntu",
+    "UbuntuMATE",
+    "kubuntu",
+    "popos",
+    "deepin",
+    "bazzite",
+    "nobara",
+    "emmabuntus",
+    "slackware"
+]
+how = "positive"
+sources = [
+    "slackware;https://docs.slackware.com/slackware:install"
+]
+
+[assignment.has-default-settings-facette-many-preselections]
+facettes = ["many-preselections"]
+choosables = [
+    "ubuntu",
+    "mint",
+    "opensuse",
+    "solus",
+    "Fedora",
+    "Knoppix",
+    "ZorinOS",
+    "elementaryos",
+    "Xubuntu",
+    "Lubuntu",
+    "UbuntuMATE",
+    "kubuntu",
+    "popos",
+    "deepin",
+    "bazzite",
+    "nobara",
+    "cachyos",
+    "emmabuntus",
+    "parrot"
+]
+how = "positive"
+
+[assignment.installation-facettes-shell-facette-many-preselections]
+facettes = ["many-preselections"]
+choosables = ["arch", "Gentoo", "void", "artix"]
+how = "blocking"
+
+[assignment.installs-range-of-programs-facette-commandline-setup]
+facettes = ["commandline-setup"]
+choosables = [
+    "ubuntu",
+    "mint",
+    "opensuse",
+    "solus",
+    "manjaro",
+    "pclinuxos",
+    "MXLinux",
+    "Fedora",
+    "Knoppix",
+    "ZorinOS",
+    "elementaryos",
+    "Xubuntu",
+    "Lubuntu",
+    "UbuntuMATE",
+    "kubuntu",
+    "popos",
+    "deepin",
+    "bazzite",
+    "nobara",
+    "emmabuntus",
+    "parrot"
+]
+how = "negative"
+
+[assignment.selection-by-user-facette-commandline-setup]
+facettes = ["commandline-setup"]
+choosables = [
+    "debian",
+    "devuan",
+    "arch",
+    "opensuse",
+    "rocky",
+    "rhel",
+    "Gentoo",
+    "CruxLinux",
+    "void",
+    "artix",
+    "slackware"
+]
+how = "positive"
+
+[assignment.installation-presets-gui-facette-many-choices-gui]
+facettes = ["many-choices-gui"]
+choosables = [
+    "ubuntu",
+    "mint",
+    "opensuse",
+    "solus",
+    "manjaro",
+    "pclinuxos",
+    "Fedora",
+    "Knoppix",
+    "ZorinOS",
+    "elementaryos",
+    "nixOS",
+    "Xubuntu",
+    "Lubuntu",
+    "UbuntuMATE",
+    "kubuntu",
+    "deepin",
+    "bazzite",
+    "cachyos",
+    "nobara",
+    "emmabuntus",
+    "parrot"
+]
+how = "positive"
+
+[assignment.has-control-panel-facette-many-choices-gui]
+facettes = ["many-choices-gui"]
+choosables = [
+    "ubuntu",
+    "mint",
+    "opensuse",
+    "solus",
+    "pclinuxos",
+    "Fedora",
+    "Knoppix",
+    "ZorinOS",
+    "elementaryos",
+    "Xubuntu",
+    "Lubuntu",
+    "UbuntuMATE",
+    "kubuntu",
+    "popos",
+    "deepin",
+    "bazzite",
+    "cachyos",
+    "nobara",
+    "emmabuntus",
+    "parrot"
+]
+how = "positive"
+
+[assignment.configuration-facettes-shell-facette-many-choices-gui]
+facettes = ["many-choices-gui"]
+choosables = ["arch", "Gentoo", "Slackware"]
+how = "blocking"

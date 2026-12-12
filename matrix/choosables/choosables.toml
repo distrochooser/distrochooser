@@ -1056,3 +1056,30 @@ meta_value = "it"
 choosable="parrot"
 meta_name = "languages"
 meta_value = "en"
+
+[choosable.slackware]
+name = "Slackware"
+bg_color = "white"
+fg_color = "black"
+
+# http://www.slackware.com/info/
+[[meta]]
+choosable="slackware"
+meta_name = "age"
+meta_value = "1993-04-01"
+
+[[meta]]
+choosable="slackware"
+meta_name = "website"
+meta_value = "http://www.slackware.com"
+
+[[meta]]
+choosable="slackware"
+meta_name = "archs"
+meta_value = "arm,i586,s390,x86_64"
+
+# http://www.slackware.com/trademark/trademark.php
+[[meta]]
+choosable="slackware"
+meta_name = "operational_center"
+meta_value = "us"

@@ -362,5 +362,8 @@
     "feedback_remark_bold": "Lời kêu gọi từ các nhà phát triển",
     "feedback_remark": "Hãy đóng góp ý kiến mang tính xây dựng. Nếu bạn tìm thấy lỗi, vui lòng cung cấp càng nhiều chi tiết càng tốt để chúng tôi có thể xác định vấn đề. Cảm ơn.",
     "feedback_discussion_options": "Bạn cũng có thể liên hệ trực tiếp với chúng tôi trên nhiều nền tảng!",
-    "glossary-title": "Định nghĩa"
+    "glossary-title": "Định nghĩa",
+    "slackware-description": "Slackware là một trong những bản phân phối Linux lâu đời nhất và nhấn mạnh cách tiếp cận thiết kế đơn giản.",
+    "guided-setup-cli-description": "Có sẵn cài đặt từng bước bằng dòng lệnh cho lần cài đặt ban đầu.",
+    "guided-setup-gui-description": "Có sẵn trợ lý cài đặt đồ họa từng bước cho việc cài đặt ban đầu."
 }

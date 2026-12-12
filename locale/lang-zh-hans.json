@@ -362,5 +362,8 @@
     "feedback_remark_bold": "开发人员的呼吁",
     "feedback_remark": "请提出建设性的意见。如果你发现了错误，请尽可能详细地描述，以便我们能够识别问题。谢谢。",
     "feedback_discussion_options": "你也可以在多个平台上直接联系我们！",
-    "glossary-title": "定义"
+    "glossary-title": "定义",
+    "slackware-description": "Slackware是历史最悠久的Linux发行版之一，强调采用简洁的设计理念。",
+    "guided-setup-cli-description": "首次安装时提供循序渐进的命令行设置。",
+    "guided-setup-gui-description": "初次安装时，可以使用图形化、分步的安装向导。"
 }

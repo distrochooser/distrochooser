@@ -362,5 +362,8 @@
     "feedback_remark_bold": "Permintaan dari para pengembang",
     "feedback_remark": "Harap bersikap konstruktif. Jika Anda menemukan bug, harap berikan detail sebanyak mungkin agar kami dapat mengidentifikasi masalahnya. Terima kasih.",
     "feedback_discussion_options": "Kamu juga bisa menghubungi kami secara langsung di beberapa platform!",
-    "glossary-title": "Definisi"
+    "glossary-title": "Definisi",
+    "slackware-description": "Slackware adalah salah satu distribusi Linux tertua dan menekankan pendekatan desain yang sederhana.",
+    "guided-setup-cli-description": "Tersedia penyiapan baris perintah langkah demi langkah untuk instalasi awal.",
+    "guided-setup-gui-description": "Tersedia asisten instalasi grafis langkah demi langkah untuk instalasi awal."
 }

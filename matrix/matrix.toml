@@ -38,6 +38,12 @@
 #include ./choosables/update_intervals.toml
 
 #include ./assignments/assignments.toml
+#include ./assignments/use-case.toml
+#include ./assignments/skills.toml
+#include ./assignments/installation-presets.toml
+#include ./assignments/help.toml
+#include ./assignments/deprecated-ux.toml
+#include ./assignments/scope.toml
 #include ./assignments/ai.toml
 #include ./assignments/desktops.toml
 #include ./assignments/pricing.toml
