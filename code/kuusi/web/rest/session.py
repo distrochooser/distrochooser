@@ -219,6 +219,7 @@ class SessionSerializer(serializers.ModelSerializer, MetaTagsSerializer):
             return get_translation_haystack(TRANSLATIONS, DEFAULT_LANGUAGE_CODE)
         return {}
 
+    @extend_schema_field(field=PageSerializer(many=True))
     def get_initial_pages(self, obj: Session) -> list:
         return PageSerializer(
             instance=Page.get_session_version_pages(obj.version), many=True
