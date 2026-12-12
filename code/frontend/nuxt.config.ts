@@ -36,7 +36,8 @@ export default defineNuxtConfig({
         "ion:md-cloud-download",
         "ion:ios-settings-strong",
         "ion:rocket-outline",
-        "ion:ios-arrow-dropright-circle"]
+        "ion:ios-arrow-dropright-circle",
+        "ion:download"]
     },
   },
   sitemap: {
