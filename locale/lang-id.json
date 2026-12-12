@@ -373,5 +373,6 @@
     "installation-guiding-page-title": "Instalasi: Bantuan",
     "no-guiding-cli-setup-description": "Instalasi berbasis konsol dalam urutan yang fleksibel dan ditentukan oleh pengguna.",
     "init-description": "inisialisasi",
-    "init-used-positive-description": "Menggunakan 'init' untuk memulai sistem."
+    "init-used-positive-description": "Menggunakan 'init' untuk memulai sistem.",
+    "no-fixed-schedule-description": "Tidak ada jadwal rilis yang tetap."
 }

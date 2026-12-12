@@ -296,12 +296,6 @@ how = "positive"
 
 
 
-[assignment.slow-release-model-facette-prefer-stable]
-facettes = ["prefer-stable"]
-choosables = ["debian", "rocky", "emmabuntus"]
-how = "neutral"
-
-
 
 
 

@@ -373,5 +373,6 @@
     "installation-guiding-page-title": "Cài đặt: Hỗ trợ",
     "no-guiding-cli-setup-description": "Việc cài đặt được thực hiện trên console theo một trình tự linh hoạt và do người dùng tự định nghĩa.",
     "init-description": "init",
-    "init-used-positive-description": "Sử dụng 'init' để khởi động hệ thống."
+    "init-used-positive-description": "Sử dụng 'init' để khởi động hệ thống.",
+    "no-fixed-schedule-description": "Không có lịch phát hành cố định."
 }

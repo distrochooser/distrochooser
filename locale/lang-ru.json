@@ -373,5 +373,6 @@
     "installation-guiding-page-title": "Установка: Помощь",
     "no-guiding-cli-setup-description": "Установка выполняется в консоли и может быть выполнена в гибком, заданном пользователем порядке.",
     "init-description": "инициализация",
-    "init-used-positive-description": "Использует 'init' для запуска системы."
+    "init-used-positive-description": "Использует 'init' для запуска системы.",
+    "no-fixed-schedule-description": "Нет фиксированного расписания выпуска."
 }

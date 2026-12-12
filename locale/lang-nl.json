@@ -373,5 +373,6 @@
     "installation-guiding-page-title": "Installatie: Hulp",
     "no-guiding-cli-setup-description": "De installatie is console-gebaseerd en kan in een flexibele, door de gebruiker gedefinieerde volgorde worden uitgevoerd.",
     "init-description": "init",
-    "init-used-positive-description": "Gebruikt 'init' om het systeem op te starten."
+    "init-used-positive-description": "Gebruikt 'init' om het systeem op te starten.",
+    "no-fixed-schedule-description": "Er is geen vast releasedchema."
 }

@@ -373,5 +373,6 @@
     "installation-guiding-page-title": "Instalacja: Pomoc",
     "no-guiding-cli-setup-description": "Instalacja jest oparta na konsoli i może być przeprowadzana w elastycznej, zdefiniowanej przez użytkownika kolejności.",
     "init-description": "inicjalizacja",
-    "init-used-positive-description": "Używa 'init', aby uruchomić system."
+    "init-used-positive-description": "Używa 'init', aby uruchomić system.",
+    "no-fixed-schedule-description": "Nie ma stałego harmonogramu wydawniczego."
 }

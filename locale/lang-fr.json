@@ -373,5 +373,6 @@
     "installation-guiding-page-title": "Installation : Aide",
     "no-guiding-cli-setup-description": "L'installation se fait en ligne de commande et peut être personnalisée dans un ordre flexible.",
     "init-description": "init",
-    "init-used-positive-description": "Utilise 'init' pour démarrer le système."
+    "init-used-positive-description": "Utilise 'init' pour démarrer le système.",
+    "no-fixed-schedule-description": "Il n'y a pas de calendrier de sortie fixe."
 }

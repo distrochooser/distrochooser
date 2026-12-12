@@ -373,5 +373,6 @@
     "installation-guiding-page-title": "Quraşdırma: Yardım",
     "no-guiding-cli-setup-description": "Quraşdırma konsolda, fleksibl və istifadəçi tərəfindən təyin edilmiş qaydada aparılır.",
     "init-description": "init",
-    "init-used-positive-description": "Sistemdən başlamaq üçün 'init'-dən istifadə edir."
+    "init-used-positive-description": "Sistemdən başlamaq üçün 'init'-dən istifadə edir.",
+    "no-fixed-schedule-description": "Xüsusi bir buraxılış cədvəli yoxdur."
 }

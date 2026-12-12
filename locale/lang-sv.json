@@ -373,5 +373,6 @@
     "installation-guiding-page-title": "Installation: Hjälp",
     "no-guiding-cli-setup-description": "Installationen sker i konsolen i en flexibel, användardefinierad ordning.",
     "init-description": "init",
-    "init-used-positive-description": "Använder 'init' för att starta upp systemet."
+    "init-used-positive-description": "Använder 'init' för att starta upp systemet.",
+    "no-fixed-schedule-description": "Det finns inget fast utgivningsschema."
 }

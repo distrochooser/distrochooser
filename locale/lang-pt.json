@@ -373,5 +373,6 @@
     "installation-guiding-page-title": "Instalação: Ajuda",
     "no-guiding-cli-setup-description": "A instalação é baseada em console e pode ser feita em uma ordem flexível e definida pelo usuário.",
     "init-description": "init",
-    "init-used-positive-description": "Usa 'init' para iniciar o sistema."
+    "init-used-positive-description": "Usa 'init' para iniciar o sistema.",
+    "no-fixed-schedule-description": "Não há um cronograma de lançamento fixo."
 }

@@ -373,5 +373,6 @@
     "installation-guiding-page-title": "Namestitev: Pomoč",
     "no-guiding-cli-setup-description": "Namestitev je konsolna in jo lahko izvedete v fleksibilnem, uporabniško določenem vrstnem redu.",
     "init-description": "init",
-    "init-used-positive-description": "Uporablja 'init' za zaženje sistema."
+    "init-used-positive-description": "Uporablja 'init' za zaženje sistema.",
+    "no-fixed-schedule-description": "Ničja ni fiksna rasporeditev izdajanja."
 }

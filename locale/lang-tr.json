@@ -373,5 +373,6 @@
     "installation-guiding-page-title": "Kurulum: Yardım",
     "no-guiding-cli-setup-description": "Kurulum konsol tabanlıdır ve esnek, kullanıcı tarafından tanımlanmış bir sırayla yapılabilir.",
     "init-description": "init",
-    "init-used-positive-description": "Sistemi başlatmak için 'init' kullanır."
+    "init-used-positive-description": "Sistemi başlatmak için 'init' kullanır.",
+    "no-fixed-schedule-description": "Sabit bir sürüm takvimi yok."
 }

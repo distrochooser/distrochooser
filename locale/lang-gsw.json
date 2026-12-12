@@ -373,5 +373,6 @@
     "installation-guiding-page-title": "Installation: Assistance",
     "no-guiding-cli-setup-description": "D'Installation lauft im Terminal und chasch es flexibel und nach de Bedenk vo de Useri bestimmä.",
     "init-description": "init",
-    "init-used-positive-description": "Brucht 'init' zum Starte vom System."
+    "init-used-positive-description": "Brucht 'init' zum Starte vom System.",
+    "no-fixed-schedule-description": "Nei hät kei fixe Usgabeschema."
 }

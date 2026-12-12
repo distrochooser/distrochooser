@@ -373,5 +373,6 @@
     "installation-guiding-page-title": "安装：帮助",
     "no-guiding-cli-setup-description": "安装基于控制台，可以按用户自定义的灵活顺序进行。",
     "init-description": "init",
-    "init-used-positive-description": "使用 'init' 来启动系统。"
+    "init-used-positive-description": "使用 'init' 来启动系统。",
+    "no-fixed-schedule-description": "没有固定的发布时间表。"
 }

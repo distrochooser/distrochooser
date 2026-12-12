@@ -375,5 +375,6 @@
     "installation-guiding-page-title": "Installation: Assistance",
     "no-guiding-cli-setup-description": "Installation is console based in a flexible, user-defined order.",
     "init-description": "init",
-    "init-used-positive-description": "Uses 'init' to start up the system"
+    "init-used-positive-description": "Uses 'init' to start up the system",
+    "no-fixed-schedule-description": "There is no fixed release schedule."
 }

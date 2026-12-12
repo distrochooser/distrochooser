@@ -375,5 +375,6 @@
     "installation-guiding-page-title": "การติดตั้ง: ความช่วยเหลือ",
     "no-guiding-cli-setup-description": "การติดตั้งใช้คอนโซล โดยมีลำดับที่ยืดหยุ่นและกำหนดโดยผู้ใช้",
     "init-description": "อินิต",
-    "init-used-positive-description": "ใช้ 'init' เพื่อเริ่มต้นระบบ"
+    "init-used-positive-description": "ใช้ 'init' เพื่อเริ่มต้นระบบ",
+    "no-fixed-schedule-description": "ไม่มีกำหนดการปล่อยตัวที่ตายตัว"
 }

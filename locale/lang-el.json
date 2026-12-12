@@ -373,5 +373,6 @@
     "installation-guiding-page-title": "Εγκατάσταση: Βοήθεια",
     "no-guiding-cli-setup-description": "Η εγκατάσταση γίνεται μέσω κονσόλας με ευέλικτη, καθορισμένη από τον χρήστη σειρά.",
     "init-description": "init",
-    "init-used-positive-description": "Χρησιμοποιεί 'init' για την εκκίνηση του συστήματος."
+    "init-used-positive-description": "Χρησιμοποιεί 'init' για την εκκίνηση του συστήματος.",
+    "no-fixed-schedule-description": "Δεν υπάρχει σταθερό πρόγραμμα κυκλοφορίας."
 }

@@ -373,5 +373,6 @@
     "installation-guiding-page-title": "Asennus: Apua",
     "no-guiding-cli-setup-description": "Asennus tapahtuu komentorivillä ja sen voi määrittää joustavasti käyttäjän määrittelemällä järjestyksellä.",
     "init-description": "init",
-    "init-used-positive-description": "Käyttää 'init'-ohjelmaa järjestelmän käynnistämiseen."
+    "init-used-positive-description": "Käyttää 'init'-ohjelmaa järjestelmän käynnistämiseen.",
+    "no-fixed-schedule-description": "Vakiintunutta julkaisuaikataulua ei ole."
 }

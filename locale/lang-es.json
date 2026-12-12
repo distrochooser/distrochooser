@@ -373,5 +373,6 @@
     "installation-guiding-page-title": "Instalación: Ayuda",
     "no-guiding-cli-setup-description": "La instalación se realiza en consola y puedes definir el orden de forma flexible.",
     "init-description": "init",
-    "init-used-positive-description": "Usa 'init' para arrancar el sistema."
+    "init-used-positive-description": "Usa 'init' para arrancar el sistema.",
+    "no-fixed-schedule-description": "No hay un calendario de lanzamiento fijo."
 }

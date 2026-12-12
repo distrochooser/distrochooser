@@ -373,5 +373,6 @@
     "installation-guiding-page-title": "התקנה: עזרה",
     "no-guiding-cli-setup-description": "ההתקנה היא מבוססת קונסולה ובסדר גמיש המוגדר על ידי המשתמש.",
     "init-description": "init",
-    "init-used-positive-description": "משתמש ב-'init' כדי להפעיל את המערכת."
+    "init-used-positive-description": "משתמש ב-'init' כדי להפעיל את המערכת.",
+    "no-fixed-schedule-description": "אין לוח זמנים קבוע להשחרור."
 }

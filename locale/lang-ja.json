@@ -373,5 +373,6 @@
     "installation-guiding-page-title": "インストール: ヘルプ",
     "no-guiding-cli-setup-description": "インストールはコンソールベースで、柔軟にユーザーが定義した順序で行えます。",
     "init-description": "初期化",
-    "init-used-positive-description": "システムを起動するために「init」を使用します。"
+    "init-used-positive-description": "システムを起動するために「init」を使用します。",
+    "no-fixed-schedule-description": "固定のリリーススケジュールはありません。"
 }

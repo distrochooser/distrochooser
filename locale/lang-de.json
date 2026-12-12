@@ -373,5 +373,6 @@
     "installation-guiding-page-title": "Installation: Hilfe",
     "no-guiding-cli-setup-description": "Die Installation erfolgt über die Konsole und kann in einer flexiblen, benutzerdefinierten Reihenfolge durchgeführt werden.",
     "init-description": "Init",
-    "init-used-positive-description": "Nutzt 'init' zum Hochfahren des Systems."
+    "init-used-positive-description": "Nutzt 'init' zum Hochfahren des Systems.",
+    "no-fixed-schedule-description": "Es gibt keinen festen Veröffentlichungsplan."
 }
