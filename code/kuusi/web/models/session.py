@@ -29,6 +29,7 @@ from sqids import Sqids
 from time import time
 from random import randint
 from os import environ
+from web.models.choosable import Choosable
 
 
 def get_session_result_id() -> str:
@@ -122,7 +123,7 @@ class Session(models.Model):
         return self.language_code in RTL_LANGUAGES
 
     @property
-    def duration(self):
+    def duration_str(self):
         if not self.is_ack or not self.ack_date_time:
             return "No duration"
         duration = self.ack_date_time - self.started
@@ -176,3 +177,19 @@ class SessionMeta(models.Model):
 
     def __str__(self) -> str:
         return f"{self.session}: {self.meta_key} -> {self.meta_value}"
+
+
+class SessionResult(models.Model):
+    created = models.DateTimeField(default=timezone.now, null=False, blank=False)
+    session = models.ForeignKey(
+        to="Session",
+        on_delete=models.SET_NULL,
+        null=True,
+        default=None,
+        blank=True,
+        related_name="sessionresult_session",
+    )
+    duration = models.DurationField(blank=False, null=False)
+    list_length = models.IntegerField(default=0, blank=False, null=False)
+    list_length_positive = models.IntegerField(default=0, blank=False, null=False)
+    facettes_count = models.IntegerField(default=0, blank=False, null=False)

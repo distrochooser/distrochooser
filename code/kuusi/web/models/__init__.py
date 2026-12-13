@@ -17,7 +17,7 @@ along with this program.  If not, see <http://www.gnu.org/licenses/>.
 """
 
 from .http import WebHttpRequest
-from .session import Session, get_session_result_id, SessionMeta
+from .session import Session, get_session_result_id, SessionMeta, SessionResult
 from .widget import Widget
 from .sessionversion import SessionVersion, SessionVersionWidget
 from .choosable import Choosable, ChoosableMeta

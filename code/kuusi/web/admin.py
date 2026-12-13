@@ -54,6 +54,7 @@ from web.models import (
     Click,
     ResultListFilterConfigWidget,
     Glossary,
+    SessionResult,
 )
 
 from django.utils.timezone import now
@@ -63,7 +64,7 @@ from calendar import monthrange
 class SessionAdmin(admin.ModelAdmin):
     list_display = (
         "started",
-        "duration",
+        "duration_str",
         "entry_point",
         "referrer",
         "language_code",
@@ -85,6 +86,17 @@ class SessionAdmin(admin.ModelAdmin):
         "entry_point",
         "import_date_time",
     ]
+
+
+class SessionResultAdmin(admin.ModelAdmin):
+    list_display = (
+        "session",
+        "created",
+        "facettes_count",
+        "list_length_positive",
+        "list_length",
+        "duration",
+    )
 
 
 class FacetteSelectionAdmin(admin.ModelAdmin):
@@ -166,6 +178,9 @@ class TimeFrameAdmin(admin.ModelAdmin):
         "results",
         "daily",
         "duration",
+        "facette_count",
+        "list_length",
+        "list_length_positive",
         "top_result_day",
         "top_language_results",
         "top_hit_domain",
@@ -301,6 +316,7 @@ class GlossaryAdmin(admin.ModelAdmin):
         (GivenFeedback, GivenFeedbackAdmin),
         (ChoosableMeta,),
         (Page, PageAdmin),
+        (SessionResult, SessionResultAdmin),
         (HTMLWidget,),
         (NavigationWidget,),
         (FacetteSelectionWidget,),

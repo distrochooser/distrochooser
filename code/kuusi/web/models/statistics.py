@@ -49,8 +49,8 @@ class TimeFrame(models.Model):
 
     @property
     def rank(self) -> str:
-        if self.has_output("rank"):
-            return self.get_output("rank")
+        if self._has_output("rank"):
+            return self._get_output("rank")
         all_frames = list(
             TimeFrame.objects.filter(time_frame_type=self.time_frame_type)
         )
@@ -76,8 +76,8 @@ class TimeFrame(models.Model):
 
     @property
     def visitor_estimate(self) -> str:
-        if self.has_output("visitor_estimate"):
-            return self.get_output("visitor_estimate")
+        if self._has_output("visitor_estimate"):
+            return self._get_output("visitor_estimate")
         if self.all_visitors_raw == 0:
             return 0
         end_day = self.get_month_end_day()
@@ -111,8 +111,8 @@ class TimeFrame(models.Model):
 
     @property
     def all_visitors(self) -> str:
-        if self.has_output("all_visitors"):
-            return self.get_output("all_visitors")
+        if self._has_output("all_visitors"):
+            return self._get_output("all_visitors")
 
         previous_entry = (
             TimeFrame.objects.order_by("date")
@@ -124,8 +124,8 @@ class TimeFrame(models.Model):
         )
         all_count = self.all_visitors_raw
         if previous_entry:
-            average_diff = self.result_count - self.average("all_visitors_raw")
-            average_diff_year = self.all_visitors_raw - self.average(
+            average_diff = self.result_count - self._average("all_visitors_raw")
+            average_diff_year = self.all_visitors_raw - self._average(
                 "all_visitors_raw", False
             )
             diff = self.all_visitors_raw - previous_entry.all_visitors_raw
@@ -139,8 +139,8 @@ class TimeFrame(models.Model):
 
     @property
     def percentage_of_year(self) -> str:
-        if self.has_output("percentage_of_year"):
-            return self.get_output("percentage_of_year")
+        if self._has_output("percentage_of_year"):
+            return self._get_output("percentage_of_year")
 
         percentage = self.percentage("all_visitors_raw", False)
         return self.cell_output(
@@ -162,8 +162,8 @@ class TimeFrame(models.Model):
 
     @property
     def all_visitors_of_year(self) -> str:
-        if self.has_output("all_visitors_of_year"):
-            return self.get_output("all_visitors_of_year")
+        if self._has_output("all_visitors_of_year"):
+            return self._get_output("all_visitors_of_year")
         last_year_frame = TimeFrame.objects.filter(
             date__year=self.date.year - 1,
             date__month=self.date.month,
@@ -192,10 +192,10 @@ class TimeFrame(models.Model):
 
     @property
     def results(self) -> str:
-        if self.has_output("results"):
-            return self.get_output("results")
-        average_diff = self.result_count - self.average("result_count")
-        average_diff_year = self.result_count - self.average("result_count", False)
+        if self._has_output("results"):
+            return self._get_output("results")
+        average_diff = self.result_count - self._average("result_count")
+        average_diff_year = self.result_count - self._average("result_count", False)
         return self.cell_output(
             f"{self.result_count} ({self._coloring(self.result_diff)})<br>{self._coloring(average_diff, "⌀")}<br>{self._coloring(average_diff_year, "y⌀")}",
             "results",
@@ -260,8 +260,8 @@ class TimeFrame(models.Model):
 
         if previous_month:
             result = round(self.daily_results - previous_month.daily_results, 2)
-            average_diff = self.daily_results - self.average("daily_results")
-            average_diff_year = self.daily_results - self.average(
+            average_diff = self.daily_results - self._average("daily_results")
+            average_diff_year = self.daily_results - self._average(
                 "daily_results", False
             )
             return mark_safe(
@@ -326,8 +326,8 @@ class TimeFrame(models.Model):
         return f"<span style='color: {color}'>{prefix}{"+" if value >= 0 else ""}{round(value, 2)}</span>"
 
     def top_language_results(self) -> str:
-        if self.has_output("top_language_results"):
-            return self.get_output("top_language_results")
+        if self._has_output("top_language_results"):
+            return self._get_output("top_language_results")
 
         return self.cell_output(
             self._top_n(TimeFrameRow.TimeFrameRowType.LANGUAGE, with_ack=True),
@@ -336,8 +336,8 @@ class TimeFrame(models.Model):
 
     @property
     def daily(self) -> str:
-        if self.has_output("daily"):
-            return self.get_output("daily")
+        if self._has_output("daily"):
+            return self._get_output("daily")
 
         return self.cell_output(
             mark_safe(f"{self.daily_results} ({self.daily_results_diff})"), "daily"
@@ -345,8 +345,8 @@ class TimeFrame(models.Model):
 
     @property
     def top_hit_crawlers(self) -> str:
-        if self.has_output("top_hit_crawlers"):
-            return self.get_output("top_hit_crawlers")
+        if self._has_output("top_hit_crawlers"):
+            return self._get_output("top_hit_crawlers")
         return self.cell_output(
             self._top_n(TimeFrameRow.TimeFrameRowType.CRAWLER), "top_hit_crawlers"
         )
@@ -364,8 +364,8 @@ class TimeFrame(models.Model):
 
     @property
     def all_crawlers(self) -> str:
-        if self.has_output("all_crawlers"):
-            return self.get_output("all_crawlers")
+        if self._has_output("all_crawlers"):
+            return self._get_output("all_crawlers")
         previous_entry = (
             TimeFrame.objects.order_by("date")
             .filter(
@@ -394,8 +394,8 @@ class TimeFrame(models.Model):
 
     @property
     def crawler_with_result(self) -> str:
-        if self.has_output("crawler_with_result"):
-            return self.get_output("crawler_with_result")
+        if self._has_output("crawler_with_result"):
+            return self._get_output("crawler_with_result")
         summarized = self.crawler_with_result_raw
         return self.cell_output(
             "yes" if summarized > 0 else "no", "crawler_with_result"
@@ -410,7 +410,7 @@ class TimeFrame(models.Model):
             )
         )
 
-    def average(self, property_name: str, overall=True) -> float:
+    def _average(self, property_name: str, overall=True) -> float:
         frames = self._frames(overall)
         sum_value = 0
         for frame in frames:
@@ -462,11 +462,11 @@ class TimeFrame(models.Model):
             TimeFrameCell(time_frame=self, key=key, content=what).save()
         return mark_safe(what)
 
-    def has_output(self, key: str):
+    def _has_output(self, key: str):
         matches = TimeFrameCell.objects.filter(time_frame=self, key=key)
         return matches.count() == 1
 
-    def get_output(self, key: str):
+    def _get_output(self, key: str):
         matches = TimeFrameCell.objects.filter(time_frame=self, key=key)
         if matches.count() == 1:
             return mark_safe(matches.first().content)
@@ -474,8 +474,8 @@ class TimeFrame(models.Model):
 
     @property
     def backlinks(self) -> str:
-        if self.has_output("backlinks"):
-            return self.get_output("backlinks")
+        if self._has_output("backlinks"):
+            return self._get_output("backlinks")
         previous_month = (
             TimeFrame.objects.order_by("date")
             .filter(
@@ -485,8 +485,8 @@ class TimeFrame(models.Model):
             .last()
         )
         if previous_month:
-            average_diff = self.unique_backlinks - self.average("unique_backlinks")
-            average_diff_year = self.unique_backlinks - self.average(
+            average_diff = self.unique_backlinks - self._average("unique_backlinks")
+            average_diff_year = self.unique_backlinks - self._average(
                 "unique_backlinks", False
             )
             result = self.unique_backlinks - previous_month.unique_backlinks
@@ -498,24 +498,24 @@ class TimeFrame(models.Model):
 
     @property
     def top_result_domain(self) -> str:
-        if self.has_output("top_result_domain"):
-            return self.get_output("top_result_domain")
+        if self._has_output("top_result_domain"):
+            return self._get_output("top_result_domain")
         return self.cell_output(
             self._top_n(TimeFrameRow.TimeFrameRowType.DOMAIN, True), "top_result_domain"
         )
 
     @property
     def clicks(self) -> str:
-        if self.has_output("clicks"):
-            return self.get_output("clicks")
+        if self._has_output("clicks"):
+            return self._get_output("clicks")
         return self.cell_output(
             self._top_n(TimeFrameRow.TimeFrameRowType.CLICKS, False), "clicks"
         )
 
     @property
     def entry_points(self) -> str:
-        if self.has_output("entry_points"):
-            return self.get_output("entry_points")
+        if self._has_output("entry_points"):
+            return self._get_output("entry_points")
         return self.cell_output(
             self._top_n(TimeFrameRow.TimeFrameRowType.ENTRY_POINT, False),
             "entry_points",
@@ -523,20 +523,15 @@ class TimeFrame(models.Model):
 
     @property
     def top_hit_domain(self) -> str:
-        if self.has_output("top_result_domain"):
-            return self.get_output("top_result_domain")
+        if self._has_output("top_result_domain"):
+            return self._get_output("top_result_domain")
         return self.cell_output(
             self._top_n(TimeFrameRow.TimeFrameRowType.DOMAIN, False), "top_hit_domain"
         )
 
     @property
     def top_results_day_raw(self) -> int:
-        got = TimeFrameRow.objects.filter(
-            time_frame=self,
-            row_type=TimeFrameRow.TimeFrameRowType.TOP_DAY,
-            time_frame__time_frame_type=self.time_frame_type,
-        ).first()
-        return got.row_value_with_ack
+        return self._get_raw_value(TimeFrameRow.TimeFrameRowType.TOP_DAY, True)
 
     @property
     def top_results_day_day_raw(self) -> int:
@@ -549,8 +544,8 @@ class TimeFrame(models.Model):
 
     @property
     def top_result_day(self) -> str:
-        if self.has_output("top_result_day"):
-            return self.get_output("top_result_day")
+        if self._has_output("top_result_day"):
+            return self._get_output("top_result_day")
         day_of_week = self.date.replace(day=int(self.top_results_day_day_raw)).strftime(
             "%a"
         )
@@ -577,31 +572,93 @@ class TimeFrame(models.Model):
 
     @property
     def top_result_os(self) -> str:
-        if self.has_output("top_result_os"):
-            return self.get_output("top_result_os")
+        if self._has_output("top_result_os"):
+            return self._get_output("top_result_os")
         return self.cell_output(
             self._top_n(TimeFrameRow.TimeFrameRowType.OS, with_ack=True),
             "top_result_os",
         )
 
-    @property
-    def raw_duration(self) -> float:
+    def _get_raw_value(
+        self, key: TimeFrameRow.TimeFrameRowType, with_ack: bool = True
+    ) -> float:
         got = (
             TimeFrameRow.objects.filter(
                 time_frame=self,
-                row_type=TimeFrameRow.TimeFrameRowType.DURATION,
+                row_type=key,
                 time_frame__time_frame_type=self.time_frame_type,
             )
-            .order_by("-row_value_with_ack")
+            .order_by(f"-{"row_value_with_ack" if with_ack else "row_value_no_ack"}")
             .first()
         )
+        return round(
+            float(got.row_value_with_ack if with_ack else got.row_value_no_ack), 3
+        )
 
-        return float(got.row_value_with_ack)
+    def _get_output_value(self, property_name: str, output_name: str) -> str:
+        if self._has_output(output_name):
+            return self._get_output(output_name)
+        previous_month = (
+            TimeFrame.objects.order_by("date")
+            .filter(
+                date__lt=self.date,
+                time_frame_type=self.time_frame_type,
+            )
+            .last()
+        )
+        self_value = getattr(self, property_name)
+
+        if previous_month:
+            prev_value = getattr(previous_month, property_name)
+            diff = int(self_value - prev_value)
+
+            average_diff = self_value - self._average(property_name)
+            average_diff_year = self_value - self._average(property_name, False)
+
+            return self.cell_output(
+                mark_safe(
+                    f"{self_value} ({self._coloring(diff)}s)<br/>{self._coloring(average_diff, "⌀")}<br/>{self._coloring(average_diff_year, "y⌀")}"
+                ),
+                output_name,
+            )
+
+        return self.cell_output(f"{self_value}", output_name)
+
+    @property
+    def raw_facette_count(self) -> float:
+        return self._get_raw_value(TimeFrameRow.TimeFrameRowType.FACETTE_COUNT, True)
+
+    @property
+    def facette_count(self) -> str:
+        return self._get_output_value("raw_facette_count", "facette_count")
+
+    @property
+    def raw_list_length(self) -> float:
+        return self._get_raw_value(TimeFrameRow.TimeFrameRowType.LIST_LENGTH, True)
+
+    @property
+    def list_length(self) -> str:
+        return self._get_output_value("raw_list_length", "list_length")
+
+    @property
+    def raw_list_length_positive(self) -> float:
+        return self._get_raw_value(TimeFrameRow.TimeFrameRowType.LIST_LENGTH_POS, True)
+
+    @property
+    def list_length_positive(self) -> str:
+        return self._get_output_value(
+            "raw_list_length_positive", "list_length_positive"
+        )
+
+    @property
+    def raw_duration(self) -> float:
+        return self._get_raw_value(TimeFrameRow.TimeFrameRowType.DURATION, True)
 
     @property
     def duration(self) -> str:
-        if self.has_output("duration"):
-            return self.get_output("duration")
+
+        if self._has_output("duration"):
+            return self._get_output("duration")
         previous_month = (
             TimeFrame.objects.order_by("date")
             .filter(
@@ -614,8 +671,8 @@ class TimeFrame(models.Model):
         if previous_month:
             diff = int(self.raw_duration - previous_month.raw_duration)
 
-            average_diff = self.raw_duration - self.average("raw_duration")
-            average_diff_year = self.raw_duration - self.average("raw_duration", False)
+            average_diff = self.raw_duration - self._average("raw_duration")
+            average_diff_year = self.raw_duration - self._average("raw_duration", False)
             return self.cell_output(
                 mark_safe(
                     f"{self_duration} ({self._coloring(diff)}s)<br/>{self._coloring(average_diff, "⌀")}<br/>{self._coloring(average_diff_year, "y⌀")}"
@@ -668,8 +725,8 @@ class TimeFrame(models.Model):
 
     @property
     def container_visiblility(self) -> str:
-        if self.has_output("container_visibility"):
-            return self.get_output("container_visibility")
+        if self._has_output("container_visibility"):
+            return self._get_output("container_visibility")
 
         previous_month = (
             TimeFrame.objects.order_by("date")
@@ -731,8 +788,8 @@ class TimeFrame(models.Model):
 
     @property
     def crawler_over_average(self) -> str:
-        if self.has_output("crawler_over_average"):
-            return self.get_output("crawler_over_average")
+        if self._has_output("crawler_over_average"):
+            return self._get_output("crawler_over_average")
         over_average_str = ""
         for key, value in self.crawler_over_average_raw.items():
             over_average_str += f"{key} ({self._coloring(value, "⌀m")})<br/>"
@@ -761,6 +818,9 @@ class TimeFrameRow(models.Model):
         CTR_TEST = "CTR_TEST", "CTR_TEST"
         IMPORTED = "IMPORTED", "IMPORTED"
         CLICKS = "CLICKS", "CLICKS"
+        LIST_LENGTH = "LIST_LENGTH", "LIST_LENGTH"
+        LIST_LENGTH_POS = "LIST_LENGTH_POS", "LIST_LENGTH_POS"
+        FACETTE_COUNT = "FACETTE_COUNT", "FACETTE_COUNT"
 
         def transform(
             row_type: TimeFrameRowType.choices, value: str
@@ -795,15 +855,15 @@ class TimeFrameRow(models.Model):
             return {row_type: value}
 
     row_type = models.CharField(
-        max_length=12,
+        max_length=20,
         choices=TimeFrameRowType.choices,
         null=False,
         blank=False,
     )
 
     row_key = models.CharField(null=True, blank=True, default=None)
-    row_value_with_ack = models.IntegerField(null=False, blank=False, default=0)
-    row_value_no_ack = models.IntegerField(null=False, blank=False, default=0)
+    row_value_with_ack = models.FloatField(null=False, blank=False, default=0)
+    row_value_no_ack = models.FloatField(null=False, blank=False, default=0)
     ack_percentage = models.FloatField(default=0, blank=False)
 
     def save(self, **kwargs):

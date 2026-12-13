@@ -17,7 +17,15 @@ along with this program.  If not, see <http://www.gnu.org/licenses/>.
 """
 
 from django.core.management.base import BaseCommand, CommandParser
-from web.models import Session, TimeFrame, TimeFrameRow, Stats, Choosable, Click
+from web.models import (
+    Session,
+    TimeFrame,
+    TimeFrameRow,
+    Stats,
+    Choosable,
+    Click,
+    SessionResult,
+)
 from termcolor import colored
 from tqdm import tqdm
 from kuusi.settings import SESSION_NUMBER_OFFSET
@@ -26,6 +34,7 @@ from django.utils.dateparse import parse_datetime
 from datetime import timedelta
 from calendar import monthrange
 from time import mktime
+from django.db.models import Sum
 
 
 class Command(BaseCommand):
@@ -213,6 +222,10 @@ class Command(BaseCommand):
 
             day_results = {}
             duration_sum = 0
+            facettes_count_sum = 0
+            list_length_sum = 0
+            list_length_positive_sum = 0
+            results_per_session_sum = 0
             for s in tqdm(sessions):
                 day = s.started.strftime("%d")
                 if day not in day_results:
@@ -220,6 +233,19 @@ class Command(BaseCommand):
                 day_results[day] += 1
                 if s.is_ack and s.ack_date_time:
                     duration_sum += (s.ack_date_time - s.started).seconds
+                    # ADR-0043: Result statistics
+                    session_results = SessionResult.objects.filter(session=s)
+                    results_per_session_sum += session_results.count()
+                    facettes_count_sum += session_results.aggregate(
+                        facettes_count=Sum("facettes_count", default=0)
+                    )["facettes_count"]
+                    list_length_sum += session_results.aggregate(
+                        list_length=Sum("list_length", default=0)
+                    )["list_length"]
+                    list_length_positive_sum += session_results.aggregate(
+                        list_length_positive=Sum("list_length_positive", default=0)
+                    )["list_length_positive"]
+
                 for prop in properties:
                     row_type = row_types[prop]
 
@@ -326,4 +352,38 @@ class Command(BaseCommand):
                 row_key=None,
                 row_value_with_ack=imported_sessions_count_with_ack,
                 row_value_no_ack=imported_sessions_count_no_ack,
+            ).save()
+
+            TimeFrameRow(
+                time_frame=frame,
+                row_type=TimeFrameRow.TimeFrameRowType.LIST_LENGTH,
+                row_key=None,
+                row_value_with_ack=(
+                    list_length_sum / results_per_session_sum
+                    if results_per_session_sum > 0
+                    else 0
+                ),
+                row_value_no_ack=0,
+            ).save()
+            TimeFrameRow(
+                time_frame=frame,
+                row_type=TimeFrameRow.TimeFrameRowType.LIST_LENGTH_POS,
+                row_key=None,
+                row_value_with_ack=(
+                    list_length_positive_sum / results_per_session_sum
+                    if results_per_session_sum > 0
+                    else 0
+                ),
+                row_value_no_ack=0,
+            ).save()
+            TimeFrameRow(
+                time_frame=frame,
+                row_type=TimeFrameRow.TimeFrameRowType.FACETTE_COUNT,
+                row_key=None,
+                row_value_with_ack=(
+                    facettes_count_sum / results_per_session_sum
+                    if results_per_session_sum > 0
+                    else 0
+                ),
+                row_value_no_ack=0,
             ).save()

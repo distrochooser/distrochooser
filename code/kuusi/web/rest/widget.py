@@ -52,6 +52,7 @@ from web.models import (
     MetaFilterWidget,
     NavigationWidget,
     Page,
+    SessionResult,
     ResultListWidget,
     ResultShareWidget,
     Session,
@@ -352,6 +353,9 @@ class ResultListWidgetSerializer(WidgetSerializer):
         )
         has_meta_values = stored_meta_filter_values.count() > 0
         results = []
+
+        choosable_count_with_at_least_one_assignment = 0
+        choosable_count_with_at_least_one_positive_assignment = 0
         for choosable in choosables:
             if choosable.pk not in assignments_results:
                 assignments_results[choosable.pk] = []
@@ -426,6 +430,10 @@ class ResultListWidgetSerializer(WidgetSerializer):
 
             score_map[choosable.pk] = choosable_scores
             results.append(choosable)
+            if len(assignments_results[choosable.pk]) > 0:
+                choosable_count_with_at_least_one_assignment += 1
+            if choosable_scores[FacetteAssignment.AssignmentType.POSITIVE] > 0:
+                choosable_count_with_at_least_one_positive_assignment += 1
         for key, value in score_map.items():
             position_map[key] = self.get_position(score_map, key)
         serializer = RankedChoosableSerializer(results, many=True)
@@ -436,6 +444,15 @@ class ResultListWidgetSerializer(WidgetSerializer):
         serializer.context["weight_map"] = assignments_weight_map
         serializer.context["negative_handling_active"] = negative_handling_active
 
+        # See ADR-0043
+        stat_result = SessionResult(
+            session=session,
+            list_length=choosable_count_with_at_least_one_assignment,
+            list_length_positive=choosable_count_with_at_least_one_positive_assignment,
+            facettes_count=selected_facettes.count(),
+            duration=(session.ack_date_time - session.started),
+        )
+        stat_result.save()
         return serializer.data
 
 
