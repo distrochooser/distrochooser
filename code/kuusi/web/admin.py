@@ -261,6 +261,7 @@ class ViolationAdmin(admin.ModelAdmin):
     list_display = (
         "user_agent",
         "created",
+        "action",
         "valid_until",
         "reason",
         "more_context",

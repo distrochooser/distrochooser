@@ -456,10 +456,15 @@ class SessionViewSet(ViewSet):
             violation.save()
             text = violation.reason
             if violation.valid_until:
-                text += f" Block will be lifted: {violation.valid_until}"
-            return HttpResponse(
-                status=status.HTTP_509_BANDWIDTH_LIMIT_EXCEEDED, content=text
-            )
+                text += f"\n\nLimitation will be lifted: {violation.valid_until}"
+            else:
+                text += "\n\nThis limitation is permanent."
+            status_code = None
+            if "FAIL" in violation.action:
+                status_code = int(violation.action.replace("FAIL_", ""))
+
+            if status_code:
+                return HttpResponse(status=status_code, content=text)
 
         session = self.get_fresh_session(lang, user_agent, referrer, entry_point)
         old_session = None

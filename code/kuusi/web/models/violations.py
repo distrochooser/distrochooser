@@ -22,7 +22,6 @@ from django.utils.timezone import now
 
 # See ADR-0036
 class Violation(models.Model):
-
     created = models.DateTimeField(default=now, null=False, blank=False)
     user_agent = models.CharField(blank=False, null=False, max_length=500)
     reason = models.CharField(blank=False, null=False, max_length=500)
@@ -31,6 +30,23 @@ class Violation(models.Model):
     last_hit = models.DateTimeField(default=None, blank=True, null=True)
     valid_until = models.DateField(default=None, blank=True, null=True)
     invalidated = models.BooleanField(default=False)
+
+    # The Rest endpoint of session will derive the status code from
+    # any ViolationAction starting with "FAIL", so FAIL_123 -> 123
+    class ViolationAction(models.TextChoices):
+        FAIL_509 = "FAIL_509", "509 - Bandwidth Limit Exceeded"
+        FAIL_405 = "FAIL_405", "405 - Method not allowed"
+        FAIL_451 = "FAIL_451", "451 - Unavailable for legal reasons"
+        FAIL_429 = "FAIL_429", "429 - Too many requests"
+        MONITOR = "MONITOR", "Monitor only"
+
+    action = models.CharField(
+        max_length=20,
+        choices=ViolationAction.choices,
+        null=False,
+        blank=False,
+        default=ViolationAction.MONITOR,
+    )
 
     class Meta:
         indexes = [

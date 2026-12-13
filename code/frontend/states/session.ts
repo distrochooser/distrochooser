@@ -347,7 +347,7 @@ export const useSessionStore = defineStore('websiteStore', {
                 this.isLoading = false;
 
             }).catch((got: ResponseError) => {
-                if (got.response.status == 509) {
+                if (got.response.status !== 200 && got.response.status !== 500) {
 
                     this.hardSessionFail = got // SEE ADR-0036
                 }
