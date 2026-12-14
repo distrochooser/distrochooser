@@ -591,6 +591,8 @@ class TimeFrame(models.Model):
             .order_by(f"-{"row_value_with_ack" if with_ack else "row_value_no_ack"}")
             .first()
         )
+        if not got:
+            return 0
         return round(
             float(got.row_value_with_ack if with_ack else got.row_value_no_ack), 3
         )
