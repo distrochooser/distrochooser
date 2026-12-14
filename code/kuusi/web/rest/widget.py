@@ -364,46 +364,51 @@ class ResultListWidgetSerializer(WidgetSerializer):
             choosable_assignments = assignments.filter(choosables__in=[choosable])
             for assignment in choosable_assignments:
                 # FIXME: The facettes must be at some point converted to a many to one field
-                selection = selections.get(
+                selection_matches = selections.filter(
                     facette=assignment.facettes.first(),
                 )
-                selection_weight_key = selection.weight
-                selection_weight_value = WEIGHT_MAP[selection_weight_key]
+                # Even as the user selected a facette that does not mean that
+                # this particular facette also matches the choosables assignment facettes:
+                # UserSession -> FacetteSelections  -> Facette !== Choosable -> FacetteAssignment -> Facettes
+                if selection_matches.exists():
+                    selection = selection_matches.first()
+                    selection_weight_key = selection.weight
+                    selection_weight_value = WEIGHT_MAP[selection_weight_key]
 
-                # Make sure that there is not a assignments twice in the list per choosable
-                is_already_seen = (
-                    len(
-                        list(
-                            filter(
-                                lambda a: a.assignment_type
-                                == assignment.assignment_type
-                                and a.description == assignment.description,
-                                assignments_results[choosable.pk],
+                    # Make sure that there is not a assignments twice in the list per choosable
+                    is_already_seen = (
+                        len(
+                            list(
+                                filter(
+                                    lambda a: a.assignment_type
+                                    == assignment.assignment_type
+                                    and a.description == assignment.description,
+                                    assignments_results[choosable.pk],
+                                )
                             )
                         )
+                        != 0
                     )
-                    != 0
-                )
-                if not is_already_seen:
+                    if not is_already_seen:
 
-                    # See ADR-0035
-                    if (
-                        selection.negative_handling_active
-                        and assignment.assignment_type
-                        == FacetteAssignment.AssignmentType.NEGATIVE
-                    ):
-                        copied_assignment = deepcopy(assignment)
-                        copied_assignment.assignment_type = (
-                            FacetteAssignment.AssignmentType.BLOCKING
-                        )
-                        assignments_results[choosable.pk].append(copied_assignment)
-                        negative_handling_active[choosable.pk].append(
-                            copied_assignment.pk
-                        )
-                    else:
-                        assignments_results[choosable.pk].append(assignment)
+                        # See ADR-0035
+                        if (
+                            selection.negative_handling_active
+                            and assignment.assignment_type
+                            == FacetteAssignment.AssignmentType.NEGATIVE
+                        ):
+                            copied_assignment = deepcopy(assignment)
+                            copied_assignment.assignment_type = (
+                                FacetteAssignment.AssignmentType.BLOCKING
+                            )
+                            assignments_results[choosable.pk].append(copied_assignment)
+                            negative_handling_active[choosable.pk].append(
+                                copied_assignment.pk
+                            )
+                        else:
+                            assignments_results[choosable.pk].append(assignment)
 
-                    assignments_weight_map[assignment.pk] = selection_weight_value
+                        assignments_weight_map[assignment.pk] = selection_weight_value
 
             # Step 2: Get Assignments from given Meta filters
             if has_meta_values:
@@ -436,6 +441,8 @@ class ResultListWidgetSerializer(WidgetSerializer):
                 choosable_count_with_at_least_one_positive_assignment += 1
         for key, value in score_map.items():
             position_map[key] = self.get_position(score_map, key)
+
+        # Fill up the serialization context
         serializer = RankedChoosableSerializer(results, many=True)
         serializer.context["session"] = session
         serializer.context["score_map"] = score_map
