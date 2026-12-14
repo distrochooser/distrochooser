@@ -374,5 +374,11 @@
     "no-guiding-cli-setup-description": "安裝是基於控制台的，可以按照使用者自定義的靈活順序進行。",
     "init-description": "init",
     "init-used-positive-description": "使用 'init' 來啟動系統。",
-    "no-fixed-schedule-description": "沒有固定的發布時間表。"
+    "no-fixed-schedule-description": "沒有固定的發布時間表。",
+    "metafilter-filter-number-gt-matches": "這個Linux發行版可用足夠久",
+    "metafilter-filter-number-gt-does-not-match": "不符合您的開發生命週期要求。",
+    "must_match_language-does-not-match": "不符合您的語言要求。",
+    "must_match_language-matches": "符合您的語言要求",
+    "operational_center-matches": "該Linux發行版的管理部門位於符合您需求的國家。",
+    "operational_center-does-not-match": "該組織的原籍國不符合您的要求。"
 }

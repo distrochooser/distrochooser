@@ -65,21 +65,21 @@ class MetaFilterWidgetElement:
     def filter_must_match_language(
         self, obj: Choosable, value: Any, collected_assignments, session: Session
     ) -> FacetteAssignment | None:
+        if "LANGUAGES" not in obj.meta:
+            return None
         matches = (
             "LANGUAGES" in obj.meta
             and session.language_code in obj.meta["LANGUAGES"].meta_value
         )
         result = FacetteAssignment(
-            catalogue_id=f"{self.cell_name}-"
-            + ("suitable" if matches else "not-suitable"),
-            description="suitable" if matches else "not-suitable",
+            catalogue_id=f"{self.cell_name}",
+            description=f"{self.cell_name}-{'matches' if matches else 'does-not-match'}",
             assignment_type=(
                 FacetteAssignment.AssignmentType.POSITIVE
                 if matches
                 else FacetteAssignment.AssignmentType.NEGATIVE
             ),
         )
-        result.save()
         return result
 
     def filter_number_gt(
@@ -87,18 +87,20 @@ class MetaFilterWidgetElement:
     ) -> FacetteAssignment | None:
         if "AGE" not in obj.meta:
             return None
-        matches = int(obj.meta["AGE"].years_since) < int(value)
+        matches = int(obj.meta["AGE"].years_since) >= int(value)
         result = FacetteAssignment(
-            catalogue_id=f"{self.cell_name}-"
-            + ("suitable" if matches else "not-suitable"),
-            description="suitable" if matches else "not-suitable",
+            catalogue_id=f"{self.cell_name}",
+            description=(
+                "metafilter-filter-number-gt-matches"
+                if matches
+                else "metafilter-filter-number-gt-does-not-match"
+            ),
             assignment_type=(
                 FacetteAssignment.AssignmentType.POSITIVE
                 if matches
                 else FacetteAssignment.AssignmentType.NEGATIVE
             ),
         )
-        result.save()
         return result
 
     def filter_by_meta(
@@ -122,7 +124,7 @@ class MetaFilterWidgetElement:
         if matched_value_str != "":
             result = FacetteAssignment(
                 catalogue_id=matched_value_str,
-                description=meta_name,
+                description=f"{meta_name.lower()}-matches",
                 assignment_type=FacetteAssignment.AssignmentType.POSITIVE,
             )
             return result
@@ -130,7 +132,7 @@ class MetaFilterWidgetElement:
         # as the choosable has a set of meta values, but none matched -> create a negative hit
         result = FacetteAssignment(
             catalogue_id=meta_name,
-            description=meta_name,
+            description=f"{meta_name.lower()}-does-not-match",
             assignment_type=FacetteAssignment.AssignmentType.NEGATIVE,
         )
         return result

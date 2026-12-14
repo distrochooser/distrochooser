@@ -374,5 +374,11 @@
     "no-guiding-cli-setup-description": "Instalacja jest oparta na konsoli i może być przeprowadzana w elastycznej, zdefiniowanej przez użytkownika kolejności.",
     "init-description": "inicjalizacja",
     "init-used-positive-description": "Używa 'init', aby uruchomić system.",
-    "no-fixed-schedule-description": "Nie ma stałego harmonogramu wydawniczego."
+    "no-fixed-schedule-description": "Nie ma stałego harmonogramu wydawniczego.",
+    "metafilter-filter-number-gt-matches": "Dystrybucja Linuksa jest dostępna na tyle długo",
+    "metafilter-filter-number-gt-does-not-match": "Nie spełnia twojego wymogu żywotności deweloperskiej.",
+    "must_match_language-does-not-match": "Nie pasuje do Twoich wymagań językowych.",
+    "must_match_language-matches": "Pasuje do Twoich wymagań językowych",
+    "operational_center-matches": "Zarządzanie tej dystrybucją Linuksa ma siedzibę w kraju pasującym do Twoich wymagań.",
+    "operational_center-does-not-match": "Kraj pochodzenia organizacji nie pasuje do Twojego wymogu."
 }

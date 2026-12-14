@@ -374,5 +374,11 @@
     "no-guiding-cli-setup-description": "インストールはコンソールベースで、柔軟にユーザーが定義した順序で行えます。",
     "init-description": "初期化",
     "init-used-positive-description": "システムを起動するために「init」を使用します。",
-    "no-fixed-schedule-description": "固定のリリーススケジュールはありません。"
+    "no-fixed-schedule-description": "固定のリリーススケジュールはありません。",
+    "metafilter-filter-number-gt-matches": "Linuxディストリビューションは十分に利用可能です",
+    "metafilter-filter-number-gt-does-not-match": "開発のライフサイクル要件に一致しません。",
+    "must_match_language-does-not-match": "言語の要件に一致しません。",
+    "must_match_language-matches": "言語の要件に一致します",
+    "operational_center-matches": "このLinuxディストリビューションの管理チームは、あなたのニーズに合った国に拠点を置いています。",
+    "operational_center-does-not-match": "組織の出身国があなたの要件と一致しません。"
 }

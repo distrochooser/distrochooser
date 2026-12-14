@@ -374,5 +374,11 @@
     "no-guiding-cli-setup-description": "Việc cài đặt được thực hiện trên console theo một trình tự linh hoạt và do người dùng tự định nghĩa.",
     "init-description": "init",
     "init-used-positive-description": "Sử dụng 'init' để khởi động hệ thống.",
-    "no-fixed-schedule-description": "Không có lịch phát hành cố định."
+    "no-fixed-schedule-description": "Không có lịch phát hành cố định.",
+    "metafilter-filter-number-gt-matches": "Bản phân phối Linux có sẵn đủ lâu",
+    "metafilter-filter-number-gt-does-not-match": "Không khớp với yêu cầu về vòng đời phát triển của bạn.",
+    "must_match_language-does-not-match": "Không khớp với yêu cầu ngôn ngữ của bạn.",
+    "must_match_language-matches": "Phù hợp với yêu cầu ngôn ngữ của bạn",
+    "operational_center-matches": "Ban quản lý của bản phân phối Linux này đặt tại một quốc gia phù hợp với yêu cầu của bạn.",
+    "operational_center-does-not-match": "Quốc gia nguồn gốc của tổ chức không khớp với yêu cầu của bạn."
 }

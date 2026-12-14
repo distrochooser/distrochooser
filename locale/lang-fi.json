@@ -374,5 +374,11 @@
     "no-guiding-cli-setup-description": "Asennus tapahtuu komentorivillä ja sen voi määrittää joustavasti käyttäjän määrittelemällä järjestyksellä.",
     "init-description": "init",
     "init-used-positive-description": "Käyttää 'init'-ohjelmaa järjestelmän käynnistämiseen.",
-    "no-fixed-schedule-description": "Vakiintunutta julkaisuaikataulua ei ole."
+    "no-fixed-schedule-description": "Vakiintunutta julkaisuaikataulua ei ole.",
+    "metafilter-filter-number-gt-matches": "Linux-jakelu on saatavilla tarpeeksi kauan",
+    "metafilter-filter-number-gt-does-not-match": "Ei vastaa kehityksen elinikävaatimusta.",
+    "must_match_language-does-not-match": "Ei vastaa kielivaatimuksia.",
+    "must_match_language-matches": "Vastaa kielivaatimuksiisi",
+    "operational_center-matches": "Tämän Linux-jakelun hallinnointi sijaitsee maassa, joka sopii tarpeisiisi.",
+    "operational_center-does-not-match": "Organisaationin alkuperämaa ei vastaa vaatimustasi."
 }

@@ -376,5 +376,11 @@
     "no-guiding-cli-setup-description": "Installation is console based in a flexible, user-defined order.",
     "init-description": "init",
     "init-used-positive-description": "Uses 'init' to start up the system",
-    "no-fixed-schedule-description": "There is no fixed release schedule."
+    "no-fixed-schedule-description": "There is no fixed release schedule.",
+    "metafilter-filter-number-gt-matches": "The Linux distribution is available long enough",
+    "metafilter-filter-number-gt-does-not-match": "Does not match your development lifespan requirement",
+    "must_match_language-does-not-match": "Does not match your language requirements.",
+    "must_match_language-matches": "Matches your language requirements",
+    "operational_center-matches": "The management team for this Linux distribution is based in a country that fits your needs.",
+    "operational_center-does-not-match": "The organization's origin country doesn't match your requirement."
 }

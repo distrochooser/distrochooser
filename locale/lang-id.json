@@ -374,5 +374,11 @@
     "no-guiding-cli-setup-description": "Instalasi berbasis konsol dalam urutan yang fleksibel dan ditentukan oleh pengguna.",
     "init-description": "inisialisasi",
     "init-used-positive-description": "Menggunakan 'init' untuk memulai sistem.",
-    "no-fixed-schedule-description": "Tidak ada jadwal rilis yang tetap."
+    "no-fixed-schedule-description": "Tidak ada jadwal rilis yang tetap.",
+    "metafilter-filter-number-gt-matches": "Distribusi Linux tersedia cukup lama",
+    "metafilter-filter-number-gt-does-not-match": "Tidak sesuai dengan persyaratan masa pakai pengembangan Anda.",
+    "must_match_language-does-not-match": "Tidak sesuai dengan persyaratan bahasamu.",
+    "must_match_language-matches": "Sesuai dengan kebutuhan bahasamu",
+    "operational_center-matches": "Manajemen distribusi Linux ini berbasis di negara yang sesuai dengan kebutuhanmu.",
+    "operational_center-does-not-match": "Negara asal organisasi tidak sesuai dengan kebutuhanmu."
 }

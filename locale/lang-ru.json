@@ -374,5 +374,11 @@
     "no-guiding-cli-setup-description": "Установка выполняется в консоли и может быть выполнена в гибком, заданном пользователем порядке.",
     "init-description": "инициализация",
     "init-used-positive-description": "Использует 'init' для запуска системы.",
-    "no-fixed-schedule-description": "Нет фиксированного расписания выпуска."
+    "no-fixed-schedule-description": "Нет фиксированного расписания выпуска.",
+    "metafilter-filter-number-gt-matches": "Дистрибутив Linux доступен достаточно долго",
+    "metafilter-filter-number-gt-does-not-match": "Не соответствует вашему требованию к сроку жизни разработки.",
+    "must_match_language-does-not-match": "Не соответствует вашим языковым требованиям.",
+    "must_match_language-matches": "Соответствует вашим языковым требованиям",
+    "operational_center-matches": "Управление дистрибутива Linux базируется в стране, соответствующей вашим требованиям.",
+    "operational_center-does-not-match": "Страна происхождения организации не соответствует вашему требованию."
 }

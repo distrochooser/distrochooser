@@ -374,5 +374,11 @@
     "no-guiding-cli-setup-description": "Installationen sker i konsolen i en flexibel, användardefinierad ordning.",
     "init-description": "init",
     "init-used-positive-description": "Använder 'init' för att starta upp systemet.",
-    "no-fixed-schedule-description": "Det finns inget fast utgivningsschema."
+    "no-fixed-schedule-description": "Det finns inget fast utgivningsschema.",
+    "metafilter-filter-number-gt-matches": "Linux-distributionen finns tillgänglig tillräckligt länge",
+    "metafilter-filter-number-gt-does-not-match": "Matchar inte ditt krav på utvecklingens livslängd.",
+    "must_match_language-does-not-match": "Matchar inte dina språkkrav.",
+    "must_match_language-matches": "Matchar dina språkbehov",
+    "operational_center-matches": "Förvaltningen av denna Linux-distribution har sitt säte i ett land som passar dina krav.",
+    "operational_center-does-not-match": "Organisationens ursprungsland matchar inte ditt krav."
 }

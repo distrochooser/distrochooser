@@ -374,5 +374,11 @@
     "no-guiding-cli-setup-description": "Namestitev je konsolna in jo lahko izvedete v fleksibilnem, uporabniško določenem vrstnem redu.",
     "init-description": "init",
     "init-used-positive-description": "Uporablja 'init' za zaženje sistema.",
-    "no-fixed-schedule-description": "Ničja ni fiksna rasporeditev izdajanja."
+    "no-fixed-schedule-description": "Ničja ni fiksna rasporeditev izdajanja.",
+    "metafilter-filter-number-gt-matches": "Linux distribucija je dovolj dolgo na voljo",
+    "metafilter-filter-number-gt-does-not-match": "Ne ustreza zahtevani življenjski cikel za razvoj.",
+    "must_match_language-does-not-match": "Ne ustreza zahtevam jezika.",
+    "must_match_language-matches": "Ugađa zahtevam za jezik",
+    "operational_center-matches": "Upravljanje Linux distribucije je zasnovano v državi, ki ustrezajo vašim zahtevam.",
+    "operational_center-does-not-match": "Državna država porekla organizacije ni skladna z vašo zahtevo."
 }

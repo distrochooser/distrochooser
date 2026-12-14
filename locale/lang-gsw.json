@@ -374,5 +374,11 @@
     "no-guiding-cli-setup-description": "D'Installation lauft im Terminal und chasch es flexibel und nach de Bedenk vo de Useri bestimmä.",
     "init-description": "init",
     "init-used-positive-description": "Brucht 'init' zum Starte vom System.",
-    "no-fixed-schedule-description": "Nei hät kei fixe Usgabeschema."
+    "no-fixed-schedule-description": "Nei hät kei fixe Usgabeschema.",
+    "metafilter-filter-number-gt-matches": "Die Linux-Verteilung ist lange genug verfügbar",
+    "metafilter-filter-number-gt-does-not-match": "Does not fit your dev life requirement.",
+    "must_match_language-does-not-match": "Pas mit dine Sproch-Aaforderige.",
+    "must_match_language-matches": "Passt zu dine Sproch-Aaforderige",
+    "operational_center-matches": "D'Organisatiounskontroll vo däm Linux-Distributioun isch i eme Land basiert, wo zu dine Bedürfnis passt.",
+    "operational_center-does-not-match": "S'Herkunftsland vo dr Organisation passt nöd zu dinere Aforderig."
 }

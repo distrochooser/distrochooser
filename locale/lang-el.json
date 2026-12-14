@@ -374,5 +374,11 @@
     "no-guiding-cli-setup-description": "Η εγκατάσταση γίνεται μέσω κονσόλας με ευέλικτη, καθορισμένη από τον χρήστη σειρά.",
     "init-description": "init",
     "init-used-positive-description": "Χρησιμοποιεί 'init' για την εκκίνηση του συστήματος.",
-    "no-fixed-schedule-description": "Δεν υπάρχει σταθερό πρόγραμμα κυκλοφορίας."
+    "no-fixed-schedule-description": "Δεν υπάρχει σταθερό πρόγραμμα κυκλοφορίας.",
+    "metafilter-filter-number-gt-matches": "Η διανομή Linux είναι διαθέσιμη αρκετά καιρό",
+    "metafilter-filter-number-gt-does-not-match": "Δεν ταιριάζει με την απαίτησή σου για τη διάρκεια ζωής της ανάπτυξης.",
+    "must_match_language-does-not-match": "Δεν ταιριάζει με τις απαιτήσεις γλώσσας σου.",
+    "must_match_language-matches": "Ταιριάζει στις απαιτήσεις γλώσσας σου",
+    "operational_center-matches": "Η διοικητική διαχείριση της διανομής Linux βασίζεται σε μια χώρα που ταιριάζει στις ανάγκες σου.",
+    "operational_center-does-not-match": "Η χώρα προέλευσης της οργάνωσης δεν ταιριάζει με την απαίτηση σου."
 }

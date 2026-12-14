@@ -374,5 +374,11 @@
     "no-guiding-cli-setup-description": "Die Installation erfolgt über die Konsole und kann in einer flexiblen, benutzerdefinierten Reihenfolge durchgeführt werden.",
     "init-description": "Init",
     "init-used-positive-description": "Nutzt 'init' zum Hochfahren des Systems.",
-    "no-fixed-schedule-description": "Es gibt keinen festen Veröffentlichungsplan."
+    "no-fixed-schedule-description": "Es gibt keinen festen Veröffentlichungsplan.",
+    "metafilter-filter-number-gt-matches": "Die Linux-Distribution ist lange genug verfügbar",
+    "metafilter-filter-number-gt-does-not-match": "Passt nicht zu deinen Anforderungen an die Lebensdauer der Entwicklung.",
+    "must_match_language-does-not-match": "Passt nicht zu deinen Sprachanforderungen.",
+    "must_match_language-matches": "Entspricht deinen Sprachanforderungen",
+    "operational_center-matches": "Die Verwaltung dieser Linux-Distribution sitzt in einem Land, das zu deinen Anforderungen passt.",
+    "operational_center-does-not-match": "Das Herkunftsland der Organisation stimmt nicht mit deiner Anforderung überein."
 }

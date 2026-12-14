@@ -374,5 +374,11 @@
     "no-guiding-cli-setup-description": "ההתקנה היא מבוססת קונסולה ובסדר גמיש המוגדר על ידי המשתמש.",
     "init-description": "init",
     "init-used-positive-description": "משתמש ב-'init' כדי להפעיל את המערכת.",
-    "no-fixed-schedule-description": "אין לוח זמנים קבוע להשחרור."
+    "no-fixed-schedule-description": "אין לוח זמנים קבוע להשחרור.",
+    "metafilter-filter-number-gt-matches": "ההפצה של לינוקס זמינה מספיק זמן",
+    "metafilter-filter-number-gt-does-not-match": "אינו תואם לדרישת אורך חיי הפיתוח שלך.",
+    "must_match_language-does-not-match": "לא תואם לדרישות השפה שלך.",
+    "must_match_language-matches": "תואם לדרישות השפה שלך",
+    "operational_center-matches": "הנהלת ההפצה של לינוקס ממוקמת במדינה המתאימה לדרישות שלך.",
+    "operational_center-does-not-match": "מדינת המקור של הארגון אינה תואמת את הדרישה שלך."
 }

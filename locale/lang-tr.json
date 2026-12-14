@@ -374,5 +374,11 @@
     "no-guiding-cli-setup-description": "Kurulum konsol tabanlıdır ve esnek, kullanıcı tarafından tanımlanmış bir sırayla yapılabilir.",
     "init-description": "init",
     "init-used-positive-description": "Sistemi başlatmak için 'init' kullanır.",
-    "no-fixed-schedule-description": "Sabit bir sürüm takvimi yok."
+    "no-fixed-schedule-description": "Sabit bir sürüm takvimi yok.",
+    "metafilter-filter-number-gt-matches": "Linux dağıtımı yeterince uzun süre mevcut",
+    "metafilter-filter-number-gt-does-not-match": "Geliştirme yaşam döngüsü gereksinimine uymuyor.",
+    "must_match_language-does-not-match": "Dil gereksinimlerinize uymuyor.",
+    "must_match_language-matches": "Dil gereksinimlerinize uyuyor",
+    "operational_center-matches": "Bu Linux dağıtımının yönetimi, ihtiyacınıza uygun bir ülkede bulunmaktadır.",
+    "operational_center-does-not-match": "Kurumun menşe ülkesi gereksiniminizle eşleşmiyor."
 }

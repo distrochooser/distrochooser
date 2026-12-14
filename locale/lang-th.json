@@ -376,5 +376,11 @@
     "no-guiding-cli-setup-description": "การติดตั้งใช้คอนโซล โดยมีลำดับที่ยืดหยุ่นและกำหนดโดยผู้ใช้",
     "init-description": "อินิต",
     "init-used-positive-description": "ใช้ 'init' เพื่อเริ่มต้นระบบ",
-    "no-fixed-schedule-description": "ไม่มีกำหนดการปล่อยตัวที่ตายตัว"
+    "no-fixed-schedule-description": "ไม่มีกำหนดการปล่อยตัวที่ตายตัว",
+    "metafilter-filter-number-gt-matches": "การแจกจ่าย Linux มีให้ใช้เป็นเวลานานพอ",
+    "metafilter-filter-number-gt-does-not-match": "ไม่ตรงตามข้อกำหนดอายุการใช้งานในการพัฒนาของคุณ",
+    "must_match_language-does-not-match": "ไม่ตรงตามข้อกำหนดทางภาษาของคุณ",
+    "must_match_language-matches": "ตรงตามความต้องการภาษาของคุณ",
+    "operational_center-matches": "การจัดการของดิสโทรลินุกซ์นี้ตั้งอยู่ในประเทศที่ตรงกับความต้องการของคุณ",
+    "operational_center-does-not-match": "ประเทศต้นทางขององค์กรไม่ตรงกับที่คุณต้องการ"
 }

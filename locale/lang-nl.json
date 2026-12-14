@@ -374,5 +374,11 @@
     "no-guiding-cli-setup-description": "De installatie is console-gebaseerd en kan in een flexibele, door de gebruiker gedefinieerde volgorde worden uitgevoerd.",
     "init-description": "init",
     "init-used-positive-description": "Gebruikt 'init' om het systeem op te starten.",
-    "no-fixed-schedule-description": "Er is geen vast releasedchema."
+    "no-fixed-schedule-description": "Er is geen vast releasedchema.",
+    "metafilter-filter-number-gt-matches": "De Linux-distributie is lang genoeg beschikbaar",
+    "metafilter-filter-number-gt-does-not-match": "Komt niet overeen met je levensduurvereiste voor ontwikkeling.",
+    "must_match_language-does-not-match": "Komt niet overeen met je taalvereisten.",
+    "must_match_language-matches": "Komt overeen met je taalvereisten",
+    "operational_center-matches": "Het beheer van deze Linux-distributie is gevestigd in een land dat aan je eisen voldoet.",
+    "operational_center-does-not-match": "Het herkomstland van de organisatie komt niet overeen met je vereiste."
 }
