@@ -382,5 +382,8 @@
     "must_match_language-does-not-match": "Does not match your language requirements.",
     "must_match_language-matches": "Matches your language requirements",
     "operational_center-matches": "The management team for this Linux distribution is based in a country that fits your needs.",
-    "operational_center-does-not-match": "The organization's origin country doesn't match your requirement."
+    "operational_center-does-not-match": "The organization's origin country doesn't match your requirement.",
+    "archs-does-not-match": "Required CPU architectures are not matched.",
+    "archs-matches": "Your required CPU architectures are supported by the Linux Distribution.",
+    "archs-do-not-match": "Your required CPU architectures are not supported by this Linux Distribution."
 }

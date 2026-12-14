@@ -380,5 +380,8 @@
     "must_match_language-does-not-match": "Komt niet overeen met je taalvereisten.",
     "must_match_language-matches": "Komt overeen met je taalvereisten",
     "operational_center-matches": "Het beheer van deze Linux-distributie is gevestigd in een land dat aan je eisen voldoet.",
-    "operational_center-does-not-match": "Het herkomstland van de organisatie komt niet overeen met je vereiste."
+    "operational_center-does-not-match": "Het herkomstland van de organisatie komt niet overeen met je vereiste.",
+    "archs-does-not-match": "De vereiste CPU-architecturen komen niet overeen.",
+    "archs-matches": "De Linux-distributie ondersteunt de CPU-architectuur die je nodig hebt.",
+    "archs-do-not-match": "De vereiste CPU-architecturen worden niet ondersteund door deze Linux-distributie."
 }

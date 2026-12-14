@@ -380,5 +380,8 @@
     "must_match_language-does-not-match": "לא תואם לדרישות השפה שלך.",
     "must_match_language-matches": "תואם לדרישות השפה שלך",
     "operational_center-matches": "הנהלת ההפצה של לינוקס ממוקמת במדינה המתאימה לדרישות שלך.",
-    "operational_center-does-not-match": "מדינת המקור של הארגון אינה תואמת את הדרישה שלך."
+    "operational_center-does-not-match": "מדינת המקור של הארגון אינה תואמת את הדרישה שלך.",
+    "archs-does-not-match": "ארכיטקטורות המעבד הנדרשות אינן תואמות.",
+    "archs-matches": "ההתפלגות לינוקס תומכת בארכיטקטורת ה-CPU הנדרשת שלך.",
+    "archs-do-not-match": "מבני ה-CPU הנדרשים שלך אינם נתמכים על ידי הפצת לינוקס."
 }

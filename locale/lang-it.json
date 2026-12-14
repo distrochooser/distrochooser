@@ -380,5 +380,8 @@
     "must_match_language-does-not-match": "Non corrisponde alle tue richieste di lingua.",
     "must_match_language-matches": "Corrisponde ai tuoi requisiti linguistici",
     "operational_center-matches": "La gestione di questa distribuzione Linux è basata in un Paese che soddisfa le tue esigenze.",
-    "operational_center-does-not-match": "Il paese d'origine dell'organizzazione non corrisponde alla tua richiesta."
+    "operational_center-does-not-match": "Il paese d'origine dell'organizzazione non corrisponde alla tua richiesta.",
+    "archs-does-not-match": "Le architetture CPU richieste non corrispondono.",
+    "archs-matches": "La distribuzione Linux supporta l'architettura CPU che ti serve.",
+    "archs-do-not-match": "Le architetture di CPU richieste non sono supportate da questa distribuzione Linux."
 }

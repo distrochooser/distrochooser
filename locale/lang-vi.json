@@ -380,5 +380,8 @@
     "must_match_language-does-not-match": "Không khớp với yêu cầu ngôn ngữ của bạn.",
     "must_match_language-matches": "Phù hợp với yêu cầu ngôn ngữ của bạn",
     "operational_center-matches": "Ban quản lý của bản phân phối Linux này đặt tại một quốc gia phù hợp với yêu cầu của bạn.",
-    "operational_center-does-not-match": "Quốc gia nguồn gốc của tổ chức không khớp với yêu cầu của bạn."
+    "operational_center-does-not-match": "Quốc gia nguồn gốc của tổ chức không khớp với yêu cầu của bạn.",
+    "archs-does-not-match": "Kiến trúc CPU yêu cầu không khớp.",
+    "archs-matches": "Bản phân phối Linux này hỗ trợ kiến trúc CPU bạn cần.",
+    "archs-do-not-match": "Các kiến trúc CPU yêu cầu của bạn không được hỗ trợ bởi bản phân phối Linux này."
 }

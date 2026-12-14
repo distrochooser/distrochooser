@@ -380,5 +380,8 @@
     "must_match_language-does-not-match": "Dil tələblərinizə uyğun gəlmir.",
     "must_match_language-matches": "Uyğun dil tələblərinə uyğundur",
     "operational_center-matches": "Linux-distribucionun idarəetməsi ehtiyacınıza uyğun bir ölkədə yerləşir.",
-    "operational_center-does-not-match": "Təşkilatın mənşei ölkəsi tələbinizlə uyğun gəlmir"
+    "operational_center-does-not-match": "Təşkilatın mənşei ölkəsi tələbinizlə uyğun gəlmir",
+    "archs-does-not-match": "Tələb olunan CPU arxitekturaları uyğun gəlmir.",
+    "archs-matches": "Tələb olunan CPU arxitekturaları Linux Distribusiyası tərəfindən dəstəklənir.",
+    "archs-do-not-match": "Tal Linux dağıtrosu tələb olunan CPU arxitekturalarını dəstəkləmir."
 }

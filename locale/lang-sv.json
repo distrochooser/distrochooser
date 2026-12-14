@@ -380,5 +380,8 @@
     "must_match_language-does-not-match": "Matchar inte dina språkkrav.",
     "must_match_language-matches": "Matchar dina språkbehov",
     "operational_center-matches": "Förvaltningen av denna Linux-distribution har sitt säte i ett land som passar dina krav.",
-    "operational_center-does-not-match": "Organisationens ursprungsland matchar inte ditt krav."
+    "operational_center-does-not-match": "Organisationens ursprungsland matchar inte ditt krav.",
+    "archs-does-not-match": "Krävd CPU-arkitekturer matchar inte.",
+    "archs-matches": "Denna Linux-distribution stöder den CPU-arkitektur du behöver.",
+    "archs-do-not-match": "De nödvändiga CPU-arkitekturerna stöds inte av denna Linux-distribution."
 }

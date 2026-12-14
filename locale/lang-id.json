@@ -380,5 +380,8 @@
     "must_match_language-does-not-match": "Tidak sesuai dengan persyaratan bahasamu.",
     "must_match_language-matches": "Sesuai dengan kebutuhan bahasamu",
     "operational_center-matches": "Manajemen distribusi Linux ini berbasis di negara yang sesuai dengan kebutuhanmu.",
-    "operational_center-does-not-match": "Negara asal organisasi tidak sesuai dengan kebutuhanmu."
+    "operational_center-does-not-match": "Negara asal organisasi tidak sesuai dengan kebutuhanmu.",
+    "archs-does-not-match": "Arsitektur CPU yang diperlukan tidak cocok.",
+    "archs-matches": "Distribusi Linux ini mendukung arsitektur CPU yang kamu butuhkan.",
+    "archs-do-not-match": "Arsitektur CPU yang kamu butuhkan tidak didukung oleh Distribusi Linux ini."
 }

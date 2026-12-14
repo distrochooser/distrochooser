@@ -380,5 +380,8 @@
     "must_match_language-does-not-match": "Pas mit dine Sproch-Aaforderige.",
     "must_match_language-matches": "Passt zu dine Sproch-Aaforderige",
     "operational_center-matches": "D'Organisatiounskontroll vo däm Linux-Distributioun isch i eme Land basiert, wo zu dine Bedürfnis passt.",
-    "operational_center-does-not-match": "S'Herkunftsland vo dr Organisation passt nöd zu dinere Aforderig."
+    "operational_center-does-not-match": "S'Herkunftsland vo dr Organisation passt nöd zu dinere Aforderig.",
+    "archs-does-not-match": "Die nötigi CPU-Architekture stimt ned.",
+    "archs-matches": "Kusambazaji la Linux linasaidia miundo ya CPU unayohitaji.",
+    "archs-do-not-match": "Din benötigte CPU-Architekturene werde vo däre Linux-Distribusion nid unterstützt."
 }

@@ -380,5 +380,8 @@
     "must_match_language-does-not-match": "Ne ustreza zahtevam jezika.",
     "must_match_language-matches": "Ugađa zahtevam za jezik",
     "operational_center-matches": "Upravljanje Linux distribucije je zasnovano v državi, ki ustrezajo vašim zahtevam.",
-    "operational_center-does-not-match": "Državna država porekla organizacije ni skladna z vašo zahtevo."
+    "operational_center-does-not-match": "Državna država porekla organizacije ni skladna z vašo zahtevo.",
+    "archs-does-not-match": "Zahtevane arhitekture CPU ni najpasmajo.",
+    "archs-matches": "Linux distribucija podpira potrebne arhitekture CPU.",
+    "archs-do-not-match": "Zahtevane CPU arhitekture ali pa kompatibilne z Linux distribucijo."
 }

@@ -380,5 +380,8 @@
     "must_match_language-does-not-match": "不符合您的語言要求。",
     "must_match_language-matches": "符合您的語言要求",
     "operational_center-matches": "該Linux發行版的管理部門位於符合您需求的國家。",
-    "operational_center-does-not-match": "該組織的原籍國不符合您的要求。"
+    "operational_center-does-not-match": "該組織的原籍國不符合您的要求。",
+    "archs-does-not-match": "所需的CPU架構不匹配。",
+    "archs-matches": "該Linux發行版支持所需的CPU架構。",
+    "archs-do-not-match": "所需的CPU架構不受此Linux發行版支援。"
 }
