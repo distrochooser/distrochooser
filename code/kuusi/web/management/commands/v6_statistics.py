@@ -35,6 +35,7 @@ from datetime import timedelta
 from calendar import monthrange
 from time import mktime
 from django.db.models import Sum
+from urllib.parse import urlparse
 
 
 class Command(BaseCommand):
@@ -45,6 +46,11 @@ class Command(BaseCommand):
         parser.add_argument("--end_date", type=str, nargs="?")
         parser.add_argument("--year", type=int, nargs="?")
         parser.add_argument("--csv", action="store_true", default=False)
+        parser.add_argument("--crawler_csv", action="store_true", default=False)
+        parser.add_argument("--os_csv", action="store_true", default=False)
+        parser.add_argument("--backlinks_csv", action="store_true", default=False)
+        parser.add_argument("--browser_csv", action="store_true", default=False)
+        parser.add_argument("--only_ack", action="store_true", default=False)
 
     def generate_csv(self):
         frames = TimeFrame.objects.filter(
@@ -64,6 +70,117 @@ class Command(BaseCommand):
 
         print(content)
 
+    def row_key_csv(
+        self, row_type: TimeFrame.TimeFrameType, only_ack: bool = False
+    ) -> str:
+        frames = TimeFrame.objects.filter(
+            time_frame_type=TimeFrame.TimeFrameType.MONTH
+        ).order_by("date")
+
+        keys = {}
+
+        ignore_keys = [
+            "unknown",
+            "beta.distrochooser.de",
+            "distrochooser.de",
+            "127.0.0.1",
+        ]
+
+        columns = ["Other"]
+        for frame in frames:
+            month_str = frame.date.strftime("%b %y")
+            rows = (
+                TimeFrameRow.objects.filter(time_frame=frame)
+                .filter(row_type=row_type)
+                .order_by("-row_value_no_ack")
+                .order_by("-row_value_with_ack")
+            )
+
+            month_results = {}
+            for row in rows:
+                key = row.row_key
+                if row_type == TimeFrameRow.TimeFrameRowType.REFERRER:
+                    key = urlparse(key).hostname
+                if not key:
+                    key = "Other"
+                if key in ignore_keys:
+                    key = "Other"
+                row_key_sum = (
+                    row.row_value_no_ack + row.row_value_with_ack
+                    if not only_ack
+                    else row.row_value_with_ack
+                )
+                if key in month_results:
+                    month_results[key] += row_key_sum
+                else:
+                    month_results[key] = row_key_sum
+            keys[month_str] = month_results
+
+        # get rid of small ones
+
+        others = []
+
+        for month_str, month_results in keys.items():
+            all_sum = 0
+            for key, count in month_results.items():
+                all_sum += count
+
+            new_month_results = {"Other": 0}
+
+            top = {}
+            for key, count in month_results.items():
+                percentage = count / all_sum if all_sum > 0 else 0
+                top[key] = percentage
+
+            top = {k: v for k, v in sorted(top.items(), key=lambda item: -item[1])}
+
+            top_n = []
+            for key, value in top.items():
+                if value > 0.02:
+                    top_n.append(key)
+
+            key: str
+            for key, value in month_results.items():
+                if key == "unknown":
+                    key = "Other"
+                if key in top_n:
+                    new_month_results[key] = value
+                    if key not in columns:
+                        columns.append(key)
+                else:
+                    new_month_results["Other"] += value
+
+            keys[month_str] = new_month_results
+
+        content = "month;" + ";".join(columns) + "\n"
+
+        for month, key_stats in keys.items():
+            row = [month]
+            for column in columns:
+                appened = False
+                for crawler, count in key_stats.items():
+                    if column == crawler:
+                        row.append(str(count))
+                        appened = True
+                        break
+                if not appened:
+                    row.append("0")
+
+            content += ";".join(row) + "\n"
+        return content
+
+    def generate_crawler_csv(self):
+        print(self.row_key_csv(TimeFrameRow.TimeFrameRowType.CRAWLER))
+
+    def generate_os_csv(self, only_ack: bool):
+        print(self.row_key_csv(TimeFrameRow.TimeFrameRowType.OS, only_ack))
+
+    def generate_backlinks_csv(self, only_ack: bool):
+        print(self.row_key_csv(TimeFrameRow.TimeFrameRowType.REFERRER, only_ack))
+
+    def generate_browser_csv(self, only_ack: bool):
+        print(self.row_key_csv(TimeFrameRow.TimeFrameRowType.BROWSER, only_ack))
+
     def update_public_stats(self):
         tests = SESSION_NUMBER_OFFSET + Session.objects.filter(is_ack=True).count()
         clicks = SESSION_NUMBER_OFFSET + Session.objects.all().count()
@@ -74,6 +191,20 @@ class Command(BaseCommand):
         if options["csv"]:
             self.generate_csv()
             return
+        if options["crawler_csv"]:
+            self.generate_crawler_csv()
+            return
+
+        if options["os_csv"]:
+            self.generate_os_csv(options["only_ack"])
+            return
+        if options["backlinks_csv"]:
+            self.generate_backlinks_csv()
+            return
+        if options["browser_csv"]:
+            self.generate_browser_csv(options["only_ack"])
+            return
+
         print(f"Setting public stats...")
 
         year = options["year"]
