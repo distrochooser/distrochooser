@@ -64,18 +64,18 @@ along with this program.  If not, see <http://www.gnu.org/licenses/>.
         </div>
         <div class="card-body p-0 pb-0" v-if="props.choosable.assignments.length > 0">
           <div class="row g-0">
-            <div class="col-12 col-xl-4">
+            <div :class="assignmentListWidth">
               <AssignmentList :choosable="props.choosable" :coloring="'list-group-item-success'"
                 :assignment-type="AssignmentTypeEnum.Positive" />
             </div>
-            <div class="col-12 col-xl-4">
+            <div :class="assignmentListWidth">
               <AssignmentList :choosable="props.choosable" :coloring="'list-group-item-danger'"
                 :assignment-type="AssignmentTypeEnum.Negative" />
 
               <AssignmentList :choosable="props.choosable" :coloring="'list-group-item-danger'"
                 :assignment-type="AssignmentTypeEnum.Blocking" />
             </div>
-            <div class="col-12 col-xl-4">
+            <div :class="assignmentListWidth">
               <AssignmentList :choosable="props.choosable" :coloring="''"
                 :assignment-type="AssignmentTypeEnum.Neutral" />
             </div>
@@ -85,27 +85,29 @@ along with this program.  If not, see <http://www.gnu.org/licenses/>.
     </div>
     <div class="col" v-if="choosableToCompare">
       <RankedChoosable v-if="choosableToCompare" :choosable="choosableToCompare" :others="[]" :all="[]"
-        :on-comparison-close="onComparisonClose" />
+        :on-comparison-close="onComparisonClose" :force-wide-list="true" />
     </div>
   </div>
 
 </template>
 <script setup lang="ts">
-import { AssignmentTypeEnum, type FacetteAssignment, type RankedChoosable } from "../../sdk";
+import { AssignmentTypeEnum, type RankedChoosable } from "../../sdk";
 import ChoosableMeta from "./rankedchoosable/ChoosableMeta.vue";
-import Assignment from "./facettes/Assignment.vue";
 import { computed, ref } from "vue";
 import AssignmentList from "../AssignmentList.vue";
 
-interface WidgetProps {
+interface RankedChoosableProps {
   choosable: RankedChoosable;
   others: RankedChoosable[];
-  all: RankedChoosable[]
+  all: RankedChoosable[];
+  forceWideList?: boolean;
 }
 
-const props = defineProps<WidgetProps>();
+const props = defineProps<RankedChoosableProps>();
 
 const choosableToCompare = ref<RankedChoosable | null>(null)
+
+const assignmentListWidth = computed(() => props.forceWideList || choosableToCompare.value !== null ? 'col-12' : 'col-12 col-xl-4')
 
 const styling = computed(() => 'background-color: ' +
   props.choosable.bgColor +
@@ -123,6 +125,9 @@ const isTieWithPrevious = computed(() => {
   const index = props.all.indexOf(props.choosable)
   if (index === 0) {
     return false
+  }
+  if (props.all.length == 0) {
+    return false;
   }
   const previous = props.all[index - 1]
   return previous.rank === props.choosable.rank
