@@ -49,6 +49,10 @@ class Command(BaseCommand):
         parser.add_argument("--crawler_csv", action="store_true", default=False)
         parser.add_argument("--os_csv", action="store_true", default=False)
         parser.add_argument("--backlinks_csv", action="store_true", default=False)
+        parser.add_argument(
+            "--unique_backlinks_csv", action="store_true", default=False
+        )
+        parser.add_argument("--lang_csv", action="store_true", default=False)
         parser.add_argument("--browser_csv", action="store_true", default=False)
         parser.add_argument("--only_ack", action="store_true", default=False)
 
@@ -71,7 +75,10 @@ class Command(BaseCommand):
         print(content)
 
     def row_key_csv(
-        self, row_type: TimeFrame.TimeFrameType, only_ack: bool = False
+        self,
+        row_type: TimeFrame.TimeFrameType,
+        only_ack: bool = False,
+        threshold: bool = True,
     ) -> str:
         frames = TimeFrame.objects.filter(
             time_frame_type=TimeFrame.TimeFrameType.MONTH
@@ -101,8 +108,8 @@ class Command(BaseCommand):
                 key = row.row_key
                 if row_type == TimeFrameRow.TimeFrameRowType.REFERRER:
                     key = urlparse(key).hostname
-                if not key:
-                    key = "Other"
+                    if not key:
+                        key = "Other"
                 if key in ignore_keys:
                     key = "Other"
                 row_key_sum = (
@@ -117,10 +124,13 @@ class Command(BaseCommand):
             keys[month_str] = month_results
 
         # get rid of small ones
+        return self._get_content(keys, columns, threshold)
+
+    def _get_content(self, haystack: dict, columns: list, threshold: bool) -> str:
 
         others = []
 
-        for month_str, month_results in keys.items():
+        for month_str, month_results in haystack.items():
             all_sum = 0
             for key, count in month_results.items():
                 all_sum += count
@@ -136,13 +146,11 @@ class Command(BaseCommand):
 
             top_n = []
             for key, value in top.items():
-                if value > 0.02:
+                if not threshold or value > 0.02:
                     top_n.append(key)
 
             key: str
             for key, value in month_results.items():
-                if key == "unknown":
-                    key = "Other"
                 if key in top_n:
                     new_month_results[key] = value
                     if key not in columns:
@@ -150,11 +158,11 @@ class Command(BaseCommand):
                 else:
                     new_month_results["Other"] += value
 
-            keys[month_str] = new_month_results
+            haystack[month_str] = new_month_results
 
         content = "month;" + ";".join(columns) + "\n"
 
-        for month, key_stats in keys.items():
+        for month, key_stats in haystack.items():
             row = [month]
             for column in columns:
                 appened = False
@@ -181,6 +189,18 @@ class Command(BaseCommand):
     def generate_browser_csv(self, only_ack: bool):
         print(self.row_key_csv(TimeFrameRow.TimeFrameRowType.BROWSER, only_ack))
 
+    def generate_lang_csv(self, only_ack: bool):
+        print(self.row_key_csv(TimeFrameRow.TimeFrameRowType.LANGUAGE, only_ack, False))
+
+    def generate_unique_backlinks_csv(self, only_ack: bool):
+        frames = TimeFrame.objects.all().order_by("date")
+        content = "month;unique_backlinks\n"
+        for frame in frames:
+            month_str = frame.date.strftime("%b %y")
+            content += f"{month_str};{frame.unique_backlinks}\n"
+
+        print(content)
+
     def update_public_stats(self):
         tests = SESSION_NUMBER_OFFSET + Session.objects.filter(is_ack=True).count()
         clicks = SESSION_NUMBER_OFFSET + Session.objects.all().count()
@@ -198,8 +218,14 @@ class Command(BaseCommand):
         if options["os_csv"]:
             self.generate_os_csv(options["only_ack"])
             return
+        if options["lang_csv"]:
+            self.generate_lang_csv(options["only_ack"])
+            return
         if options["backlinks_csv"]:
             self.generate_backlinks_csv(options["only_ack"])
+            return
+        if options["unique_backlinks_csv"]:
+            self.generate_unique_backlinks_csv(options["only_ack"])
             return
         if options["browser_csv"]:
             self.generate_browser_csv(options["only_ack"])
