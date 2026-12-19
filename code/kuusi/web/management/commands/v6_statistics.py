@@ -199,7 +199,7 @@ class Command(BaseCommand):
             self.generate_os_csv(options["only_ack"])
             return
         if options["backlinks_csv"]:
-            self.generate_backlinks_csv()
+            self.generate_backlinks_csv(options["only_ack"])
             return
         if options["browser_csv"]:
             self.generate_browser_csv(options["only_ack"])
