@@ -383,5 +383,6 @@
     "operational_center-does-not-match": "組織の出身国があなたの要件と一致しません。",
     "archs-does-not-match": "必要なCPUアーキテクチャが一致しません。",
     "archs-matches": "そのLinuxディストリビューションは、必要なCPUアーキテクチャをサポートしています。",
-    "archs-do-not-match": "必要なCPUアーキテクチャはこのLinuxディストリビューションではサポートされていません。"
+    "archs-do-not-match": "必要なCPUアーキテクチャはこのLinuxディストリビューションではサポートされていません。",
+    "red-and-green-vision-deficiency": "赤緑色覚異常"
 }

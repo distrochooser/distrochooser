@@ -383,5 +383,6 @@
     "operational_center-does-not-match": "S'Herkunftsland vo dr Organisation passt nöd zu dinere Aforderig.",
     "archs-does-not-match": "Die nötigi CPU-Architekture stimt ned.",
     "archs-matches": "Kusambazaji la Linux linasaidia miundo ya CPU unayohitaji.",
-    "archs-do-not-match": "Din benötigte CPU-Architekturene werde vo däre Linux-Distribusion nid unterstützt."
+    "archs-do-not-match": "Din benötigte CPU-Architekturene werde vo däre Linux-Distribusion nid unterstützt.",
+    "red-and-green-vision-deficiency": "red-green color vision deficiency"
 }

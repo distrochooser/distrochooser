@@ -383,5 +383,6 @@
     "operational_center-does-not-match": "Državna država porekla organizacije ni skladna z vašo zahtevo.",
     "archs-does-not-match": "Zahtevane arhitekture CPU ni najpasmajo.",
     "archs-matches": "Linux distribucija podpira potrebne arhitekture CPU.",
-    "archs-do-not-match": "Zahtevane CPU arhitekture ali pa kompatibilne z Linux distribucijo."
+    "archs-do-not-match": "Zahtevane CPU arhitekture ali pa kompatibilne z Linux distribucijo.",
+    "red-and-green-vision-deficiency": "pomanjkanje barvnega vidnega mišljenja"
 }

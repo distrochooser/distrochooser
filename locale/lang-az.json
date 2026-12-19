@@ -383,5 +383,6 @@
     "operational_center-does-not-match": "Təşkilatın mənşei ölkəsi tələbinizlə uyğun gəlmir",
     "archs-does-not-match": "Tələb olunan CPU arxitekturaları uyğun gəlmir.",
     "archs-matches": "Tələb olunan CPU arxitekturaları Linux Distribusiyası tərəfindən dəstəklənir.",
-    "archs-do-not-match": "Tal Linux dağıtrosu tələb olunan CPU arxitekturalarını dəstəkləmir."
+    "archs-do-not-match": "Tal Linux dağıtrosu tələb olunan CPU arxitekturalarını dəstəkləmir.",
+    "red-and-green-vision-deficiency": "Qırmızı-yaşıl rəng görmə qüsuru"
 }

@@ -383,5 +383,6 @@
     "operational_center-does-not-match": "該組織的原籍國不符合您的要求。",
     "archs-does-not-match": "所需的CPU架構不匹配。",
     "archs-matches": "該Linux發行版支持所需的CPU架構。",
-    "archs-do-not-match": "所需的CPU架構不受此Linux發行版支援。"
+    "archs-do-not-match": "所需的CPU架構不受此Linux發行版支援。",
+    "red-and-green-vision-deficiency": "紅綠色盲"
 }

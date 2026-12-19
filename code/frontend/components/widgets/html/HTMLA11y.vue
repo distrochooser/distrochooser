@@ -13,6 +13,15 @@
                 Dark Mode
             </label>
         </div>
+
+        <div class="form-check mb-3">
+            <input :key="store.redGreenDeficiency ? 'red-and-green-vision-deficiency' : ''" class="form-check-input"
+                type="checkbox" id="red-and-green-vision-deficiency" v-model="store.redGreenDeficiency"
+                :checked="store.redGreenDeficiency">
+            <label class="form-check-label" for="red-and-green-vision-deficiency">
+                <LanguageTranslation translation-key="red-and-green-vision-deficiency" />
+            </label>
+        </div>
         <label class="form-check-label" for="font">
             Font
         </label>

@@ -18,7 +18,7 @@ along with this program.  If not, see <http://www.gnu.org/licenses/>.
 <template>
 
     <span
-        :class="{ 'badge  me-1 ': true, 'less-weight-badge': assignment.weight < 0, 'more-weight-badge': assignment.weight > 0 }"
+        :class="{ 'badge': true, 'less-weight-badge': assignment.weight < 0, 'more-weight-badge': assignment.weight > 0 }"
         v-if="props.displayWeigth && props.assignment.weight != null && weightText != null">
 
         <Icon :name="props.assignment.weight > 0 ? 'ion:trending-up-outline' : 'ion:trending-down-outline'"
@@ -26,20 +26,6 @@ along with this program.  If not, see <http://www.gnu.org/licenses/>.
 
         <span class="align-middle">
             <LanguageTranslation :translation-key="weightText" />
-        </span>
-    </span>
-    <span :class="'badge badge-right-flat align-middle ' + assignmentTypeCssMap[assignment.assignmentType]">
-        <Icon :name="assignmentTypeIconMap[assignment.assignmentType]"
-            :class="'me-1 align-middle ' + assignmentTextColor[assignment.assignmentType]"></Icon>
-        <span :class="'align-middle ' + assignmentTextColor[assignment.assignmentType]">
-            <LanguageTranslation :translation-key="assignment.assignmentType" />
-        </span>
-    </span>
-
-    <span class="badge text-bg-light badge-left-flat align-middle ">
-        <span class="align-middle">
-            {{ store.session.scoreMap[assignment.assignmentType] > 0 ? "+" : "" }}
-            {{ store.session.scoreMap[assignment.assignmentType] }}P
         </span>
     </span>
 

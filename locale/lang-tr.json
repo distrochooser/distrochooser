@@ -383,5 +383,6 @@
     "operational_center-does-not-match": "Kurumun menşe ülkesi gereksiniminizle eşleşmiyor.",
     "archs-does-not-match": "Gerekli CPU mimarileri eşleşmiyor.",
     "archs-matches": "Linux dağıtımı, ihtiyaç duyduğun CPU mimarisini destekliyor.",
-    "archs-do-not-match": "Gereken CPU mimarileri bu Linux Dağıtımı tarafından desteklenmiyor."
+    "archs-do-not-match": "Gereken CPU mimarileri bu Linux Dağıtımı tarafından desteklenmiyor.",
+    "red-and-green-vision-deficiency": "kırmızı-yeşil renk görme eksikliği"
 }

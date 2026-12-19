@@ -30,10 +30,7 @@ along with this program.  If not, see <http://www.gnu.org/licenses/>.
                     isTieWithPrevious ? "=" : "" }}{{
                     props.choosable.position }}.
                 </span>
-                <span class="choosable-position badge align-middle ms-1" :style="invertedStyling">
-                  <ChoosableRank :choosable="choosable" :all="all" :styling="invertedStyling" />
-                </span>
-                <span class="me-1 align-middle d-block mt-1">
+                <span class="ms-1 d-block-inline align-middle ">
                   <b>{{ props.choosable.name }}</b>
                 </span>
                 <div class="mb-1 mt-1">
@@ -65,11 +62,24 @@ along with this program.  If not, see <http://www.gnu.org/licenses/>.
             </div>
           </div>
         </div>
-        <div class="card-body" v-if="props.choosable.assignments.length > 0">
-          <li class="list-group-item" v-for="(key, index) in props.choosable.assignments" :key="index">
-            <Assignment :display-weigth="true" :assignment="key" :key="index" :query-choosables="false" :facette="null"
-              :negative-handling-active="props.choosable.negativeHandlingActive" :choosable="props.choosable" />
-          </li>
+        <div class="card-body p-0 pb-0" v-if="props.choosable.assignments.length > 0">
+          <div class="row g-0">
+            <div class="col-12 col-xl-4">
+              <AssignmentList :choosable="props.choosable" :coloring="'list-group-item-success'"
+                :assignment-type="AssignmentTypeEnum.Positive" />
+            </div>
+            <div class="col-12 col-xl-4">
+              <AssignmentList :choosable="props.choosable" :coloring="'list-group-item-danger'"
+                :assignment-type="AssignmentTypeEnum.Negative" />
+
+              <AssignmentList :choosable="props.choosable" :coloring="'list-group-item-danger'"
+                :assignment-type="AssignmentTypeEnum.Blocking" />
+            </div>
+            <div class="col-12 col-xl-4">
+              <AssignmentList :choosable="props.choosable" :coloring="''"
+                :assignment-type="AssignmentTypeEnum.Neutral" />
+            </div>
+          </div>
         </div>
       </div>
     </div>
@@ -81,13 +91,11 @@ along with this program.  If not, see <http://www.gnu.org/licenses/>.
 
 </template>
 <script setup lang="ts">
-import type { FacetteAssignment, RankedChoosable } from "../../sdk";
+import { AssignmentTypeEnum, type FacetteAssignment, type RankedChoosable } from "../../sdk";
 import ChoosableMeta from "./rankedchoosable/ChoosableMeta.vue";
 import Assignment from "./facettes/Assignment.vue";
 import { computed, ref } from "vue";
-import { useSessionStore } from "../../states/session.ts";
-import ClickBadge from "../ClickBadge.vue";
-import ChoosableRank from "../ChoosableRank.vue";
+import AssignmentList from "../AssignmentList.vue";
 
 interface WidgetProps {
   choosable: RankedChoosable;

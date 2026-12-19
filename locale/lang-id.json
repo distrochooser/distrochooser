@@ -383,5 +383,6 @@
     "operational_center-does-not-match": "Negara asal organisasi tidak sesuai dengan kebutuhanmu.",
     "archs-does-not-match": "Arsitektur CPU yang diperlukan tidak cocok.",
     "archs-matches": "Distribusi Linux ini mendukung arsitektur CPU yang kamu butuhkan.",
-    "archs-do-not-match": "Arsitektur CPU yang kamu butuhkan tidak didukung oleh Distribusi Linux ini."
+    "archs-do-not-match": "Arsitektur CPU yang kamu butuhkan tidak didukung oleh Distribusi Linux ini.",
+    "red-and-green-vision-deficiency": "defisiensi penglihatan warna merah-hijau"
 }

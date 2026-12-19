@@ -383,5 +383,6 @@
     "operational_center-does-not-match": "Organisaationin alkuperämaa ei vastaa vaatimustasi.",
     "archs-does-not-match": "Vaaditut CPU-arkkitehtuurien on oltava kohdassa.",
     "archs-matches": "Linux-jakelu tukee tarvitsemaasi CPU-arkkitehtuuria.",
-    "archs-do-not-match": "Tarvitsemasi CPU-arkkitehtuurit eivät ole tuetut tässä Linux-jakaumassa."
+    "archs-do-not-match": "Tarvitsemasi CPU-arkkitehtuurit eivät ole tuetut tässä Linux-jakaumassa.",
+    "red-and-green-vision-deficiency": "puna-vihreä värisokeus"
 }

@@ -383,5 +383,6 @@
     "operational_center-does-not-match": "El país de origen de la organización no coincide con tu requisito.",
     "archs-does-not-match": "Las arquitecturas de CPU requeridas no coinciden.",
     "archs-matches": "La distribución Linux soporta la arquitectura de CPU que necesitas.",
-    "archs-do-not-match": "Las arquitecturas de CPU que necesitas no son compatibles con esta distribución de Linux."
+    "archs-do-not-match": "Las arquitecturas de CPU que necesitas no son compatibles con esta distribución de Linux.",
+    "red-and-green-vision-deficiency": "deficiencia de visión del color rojo-verde"
 }

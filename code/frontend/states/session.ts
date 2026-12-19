@@ -49,6 +49,7 @@ interface SessionState {
     previousVersionResultId: string | null;
     containerVisible: boolean;
     hardSessionFail: ResponseError | null;
+    redGreenDeficiency: boolean;
 }
 let sessionApi: SessionApi = null;
 
@@ -81,7 +82,8 @@ export const useSessionStore = defineStore('websiteStore', {
         previousVersionResultId: null,
         showImportanceOptions: true,
         containerVisible: false,
-        hardSessionFail: null
+        hardSessionFail: null,
+        redGreenDeficiency: false
     }),
     getters: {
         sessionApi(): SessionApi {

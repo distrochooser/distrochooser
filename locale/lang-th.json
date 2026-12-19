@@ -385,5 +385,6 @@
     "operational_center-does-not-match": "ประเทศต้นทางขององค์กรไม่ตรงกับที่คุณต้องการ",
     "archs-does-not-match": "สถาปัตยกรรม CPU ที่กำหนดไม่ตรงกัน",
     "archs-matches": "การแจกจ่าย Linux นี้รองรับสถาปัตยกรรม CPU ที่คุณต้องการ",
-    "archs-do-not-match": "สถาปัตยกรรม CPU ที่คุณต้องการไม่ได้รับการสนับสนุนจาก Linux Distribution นี้"
+    "archs-do-not-match": "สถาปัตยกรรม CPU ที่คุณต้องการไม่ได้รับการสนับสนุนจาก Linux Distribution นี้",
+    "red-and-green-vision-deficiency": "ภาวะตาบอดสีแดง-เขียว"
 }

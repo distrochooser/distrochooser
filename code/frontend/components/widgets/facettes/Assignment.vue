@@ -20,14 +20,32 @@ along with this program.  If not, see <http://www.gnu.org/licenses/>.
     <div class="row">
       <div class="col row">
         <div class="col">
-          <AssignmentType :assignment="assignment" :display-weigth="props.displayWeigth"
-            :has-negative-handling-active="negativeHandlingActive.indexOf(assignment.id) !== -1" />
 
           <div class="description">
-            <LanguageTranslation :translation-key="assignment.description" /><span v-if="assignment.contextArgument">:
-              {{ assignment.contextArgument }}</span>
+            <div class="icon d-inline-block">
+
+              <Icon name="ion:thumbs-up" v-if="assignment.assignmentType == AssignmentTypeEnum.Positive"
+                class="me-1 align-middle"></Icon>
+              <Icon name="ion:thumbs-down" v-else-if="assignment.assignmentType == AssignmentTypeEnum.Negative"
+                class="me-1 align-middle"></Icon>
+              <Icon name="ion:warning" v-else-if="assignment.assignmentType == AssignmentTypeEnum.Blocking"
+                class="me-1 align-middle"></Icon>
+              <Icon name="ion:help-circle" v-else-if="assignment.assignmentType == AssignmentTypeEnum.Neutral"
+                class="me-1 align-middle"></Icon>
+            </div>
+
+            <span class="align-middle">
+              <LanguageTranslation :translation-key="assignment.description" /><span v-if="assignment.contextArgument">:
+                {{ assignment.contextArgument }}</span>
+            </span>
+
 
             <AssignmentSources :raw-string="assignment.sources" :choosable-identifier="props.choosable.catalogueId" />
+
+            <div class="mt-1" v-if="props.displayWeigth || negativeHandlingActive.indexOf(assignment.id) !== -1">
+              <AssignmentType :assignment="assignment" :display-weigth="props.displayWeigth"
+                :has-negative-handling-active="negativeHandlingActive.indexOf(assignment.id) !== -1" />
+            </div>
           </div>
         </div>
         <div class="col text-end" v-if="queryChoosables">
@@ -82,6 +100,7 @@ along with this program.  If not, see <http://www.gnu.org/licenses/>.
 </template>
 <script setup lang="ts">
 import {
+  AssignmentTypeEnum,
   type Choosable,
   type Facette,
   type FacetteAssignment
