@@ -158,12 +158,12 @@ class MetaFilterWidgetElement:
         unit = get_translation("major_update_interval_unit", session.language_code)
 
         is_match = False
-        is_rolling = f"{value:.1f}" == f"0.0"
+        is_rolling = f"{value:.2f}" == f"0.00"
         description = meta_name
         context_argument = None
 
         if is_rolling:
-            is_match = f"{meta_value:.1f}" == f"{value:.1f}"
+            is_match = f"{meta_value:.2f}" == f"{value:.2f}"
             description = "rolling-update-interval-match"
         else:
             is_match = meta_value >= value
@@ -173,7 +173,7 @@ class MetaFilterWidgetElement:
             result = FacetteAssignment(
                 catalogue_id=meta_name,
                 description=description,
-                context_argument=context_argument,
+                context_argument=f"~{context_argument}",
                 assignment_type=FacetteAssignment.AssignmentType.POSITIVE,
                 sources=sources,
             )
