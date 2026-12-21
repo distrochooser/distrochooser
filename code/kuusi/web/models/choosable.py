@@ -73,6 +73,20 @@ class Choosable(models.Model):
         return clicks.count()
 
     @property
+    def is_most_clicked(self) -> bool:
+        top_clicks = -1
+        top_choosable = None
+        choosables = Choosable.objects.all()
+        for choosable in choosables:
+            if choosable.clicks_this_month > top_clicks:
+                top_clicks = choosable.clicks_this_month
+                top_choosable = choosable
+        # Using ADR-0044 change here
+        if not top_choosable:
+            return False
+        return top_choosable.catalogue_id == self.catalogue_id
+
+    @property
     def meta(self) -> Dict[str, any]:
         cache_key = f"choosable-{self.pk}-metas"
         cached = False

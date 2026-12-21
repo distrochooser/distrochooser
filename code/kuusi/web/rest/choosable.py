@@ -16,7 +16,7 @@ You should have received a copy of the GNU Affero General Public License
 along with this program.  If not, see <http://www.gnu.org/licenses/>.
 """
 
-from web.models import Choosable, ChoosableMeta
+from web.models import Choosable, ChoosableMeta, TimeFrame
 from rest_framework import serializers
 from drf_spectacular.types import OpenApiTypes
 from drf_spectacular.utils import OpenApiParameter, extend_schema, OpenApiResponse
@@ -24,6 +24,7 @@ from rest_framework import status
 from rest_framework.response import Response
 from rest_framework.viewsets import GenericViewSet
 from rest_framework.mixins import ListModelMixin
+from django.utils import timezone
 from typing import Dict, Any
 
 CHOOSABLE_SERIALIZER_BASE_FIELDS = (
@@ -35,6 +36,7 @@ CHOOSABLE_SERIALIZER_BASE_FIELDS = (
     "variants",
     "catalogue_id",
     "clicks_this_month",
+    "is_most_clicked",
 )
 
 
