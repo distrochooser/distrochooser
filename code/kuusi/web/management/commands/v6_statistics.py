@@ -36,6 +36,7 @@ from calendar import monthrange
 from time import mktime
 from django.db.models import Sum
 from urllib.parse import urlparse
+from tld import get_tld
 
 
 class Command(BaseCommand):
@@ -55,6 +56,8 @@ class Command(BaseCommand):
         parser.add_argument("--lang_csv", action="store_true", default=False)
         parser.add_argument("--browser_csv", action="store_true", default=False)
         parser.add_argument("--only_ack", action="store_true", default=False)
+        parser.add_argument("--omit_threshold", action="store_true", default=False)
+        parser.add_argument("--days", action="store_true", default=False)
 
     def generate_csv(self):
         frames = TimeFrame.objects.filter(
@@ -88,12 +91,11 @@ class Command(BaseCommand):
 
         ignore_keys = [
             "unknown",
-            "beta.distrochooser.de",
-            "distrochooser.de",
             "127.0.0.1",
+            "localhost",
         ]
 
-        columns = ["Other"]
+        columns = []
         for frame in frames:
             month_str = frame.date.strftime("%b %y")
             rows = (
@@ -106,63 +108,88 @@ class Command(BaseCommand):
             month_results = {}
             for row in rows:
                 key = row.row_key
-                if row_type == TimeFrameRow.TimeFrameRowType.REFERRER:
-                    key = urlparse(key).hostname
-                    if not key:
-                        key = "Other"
-                if key in ignore_keys:
-                    key = "Other"
-                row_key_sum = (
-                    row.row_value_no_ack + row.row_value_with_ack
-                    if not only_ack
-                    else row.row_value_with_ack
-                )
-                if key in month_results:
-                    month_results[key] += row_key_sum
-                else:
-                    month_results[key] = row_key_sum
+                ignore_it = False
+                for ignored_key in ignore_keys:
+                    if (
+                        key.lower() == ignored_key.lower()
+                        or ignored_key.lower() in key.lower()
+                    ):
+                        ignore_it = True
+                        break
+                if not ignore_it:
+                    if (
+                        key != "Other"
+                        and row_type == TimeFrameRow.TimeFrameRowType.REFERRER
+                    ):
+
+                        if "android-app://" in key:
+                            key = "Android apps"
+                        elif "distrochooser.de" in key:
+                            key = "Self refer"
+                        else:
+                            if not key.startswith("http"):
+                                key = f"http://{key}"
+                            try:
+                                parts = get_tld(key, as_object=True)
+                                key = f"{parts.domain}.{parts.tld}"
+                            except:
+                                ignore_it = True
+                        if not key:
+                            key = "Other"
+                    if not ignore_it:
+                        row_key_sum = (
+                            row.row_value_no_ack + row.row_value_with_ack
+                            if not only_ack
+                            else row.row_value_with_ack
+                        )
+                        if key in month_results:
+                            month_results[key] += row_key_sum
+                        else:
+                            month_results[key] = row_key_sum
             keys[month_str] = month_results
 
         # get rid of small ones
-        return self._get_content(keys, columns, threshold)
+        return self._get_content(keys, threshold)
 
-    def _get_content(self, haystack: dict, columns: list, threshold: bool) -> str:
+    def _get_content(self, haystack: dict, threshold: bool) -> str:
 
         others = []
 
+        top = {}
+
+        all_sum = 0
+
         for month_str, month_results in haystack.items():
-            all_sum = 0
             for key, count in month_results.items():
                 all_sum += count
 
-            new_month_results = {"Other": 0}
-
-            top = {}
+        for month_str, month_results in haystack.items():
             for key, count in month_results.items():
-                percentage = count / all_sum if all_sum > 0 else 0
+                percentage = count / all_sum
                 top[key] = percentage
+        top = {k: v for k, v in sorted(top.items(), key=lambda item: -item[1])}
+        ignore_list = []
+        for key, value in top.items():
+            if threshold and value < 0.00005:
+                ignore_list.append(key)
+        other_count = {}
+        columns = []
 
-            top = {k: v for k, v in sorted(top.items(), key=lambda item: -item[1])}
-
-            top_n = []
-            for key, value in top.items():
-                if not threshold or value > 0.02:
-                    top_n.append(key)
-
+        for month_str, month_results in haystack.items():
             key: str
             for key, value in month_results.items():
-                if key in top_n:
-                    new_month_results[key] = value
+                if key not in ignore_list:
                     if key not in columns:
                         columns.append(key)
                 else:
-                    new_month_results["Other"] += value
-
-            haystack[month_str] = new_month_results
-
+                    if month_str not in other_count:
+                        other_count[month_str] = 0
+                    other_count[month_str] += value
+        columns.append("Other")
         content = "month;" + ";".join(columns) + "\n"
 
         for month, key_stats in haystack.items():
+            key_stats["Other"] = other_count[month] if month in other_count else 0
             row = [month]
             for column in columns:
                 appened = False
@@ -173,18 +200,25 @@ class Command(BaseCommand):
                         break
                 if not appened:
                     row.append("0")
-
             content += ";".join(row) + "\n"
         return content
 
-    def generate_crawler_csv(self):
-        print(self.row_key_csv(TimeFrameRow.TimeFrameRowType.CRAWLER))
+    def generate_crawler_csv(self, threshold):
+        print(
+            self.row_key_csv(
+                TimeFrameRow.TimeFrameRowType.CRAWLER, False, not threshold
+            )
+        )
 
     def generate_os_csv(self, only_ack: bool):
         print(self.row_key_csv(TimeFrameRow.TimeFrameRowType.OS, only_ack))
 
-    def generate_backlinks_csv(self, only_ack: bool):
-        print(self.row_key_csv(TimeFrameRow.TimeFrameRowType.REFERRER, only_ack))
+    def generate_backlinks_csv(self, only_ack: bool, threshold: bool):
+        print(
+            self.row_key_csv(
+                TimeFrameRow.TimeFrameRowType.REFERRER, only_ack, not threshold
+            )
+        )
 
     def generate_browser_csv(self, only_ack: bool):
         print(self.row_key_csv(TimeFrameRow.TimeFrameRowType.BROWSER, only_ack))
@@ -201,6 +235,27 @@ class Command(BaseCommand):
 
         print(content)
 
+    def generate_days(self):
+        sessions = Session.objects.all().order_by("started")
+        packages = {}
+        for session in tqdm(sessions):
+            year = session.started.year
+            if year not in packages:
+                packages[year] = {}
+                for i in range(1, 367):
+                    packages[year][i] = 0
+
+            day_number = session.started.date().timetuple().tm_yday
+            packages[year][day_number] += 1
+
+        content = ""
+        for year, days in packages.items():
+            content += f"{year};"
+            for day in days:
+                content += f"{days[day]};"
+            content += "\n"
+        print(content)
+
     def update_public_stats(self):
         tests = SESSION_NUMBER_OFFSET + Session.objects.filter(is_ack=True).count()
         clicks = SESSION_NUMBER_OFFSET + Session.objects.all().count()
@@ -212,7 +267,10 @@ class Command(BaseCommand):
             self.generate_csv()
             return
         if options["crawler_csv"]:
-            self.generate_crawler_csv()
+            self.generate_crawler_csv(options["omit_threshold"])
+            return
+        if options["days"]:
+            self.generate_days()
             return
 
         if options["os_csv"]:
@@ -222,7 +280,7 @@ class Command(BaseCommand):
             self.generate_lang_csv(options["only_ack"])
             return
         if options["backlinks_csv"]:
-            self.generate_backlinks_csv(options["only_ack"])
+            self.generate_backlinks_csv(options["only_ack"], options["omit_threshold"])
             return
         if options["unique_backlinks_csv"]:
             self.generate_unique_backlinks_csv(options["only_ack"])
