@@ -384,5 +384,6 @@
     "archs-does-not-match": "Die benötigten CPU-Architekturen stimmen nicht überein.",
     "archs-matches": "Die Linux-Distribution unterstützt deine benötigte CPU-Architektur.",
     "archs-do-not-match": "Die benötigten CPU-Architekturen werden von dieser Linux-Distribution nicht unterstützt.",
-    "red-and-green-vision-deficiency": "Rot-Grün-Farbsehschwäche"
+    "red-and-green-vision-deficiency": "Rot-Grün-Farbsehschwäche",
+    "rolling-update-interval-match": "Die Linux-Distribution verwendet einen Rolling-Release-Ansatz"
 }

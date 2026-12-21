@@ -287,6 +287,10 @@ class ClickAdmin(admin.ModelAdmin):
     )
 
 
+class MetaFilterValueAdmin(admin.ModelAdmin):
+    list_display = ("session", "key", "value")
+
+
 class GivenFeedbackAdmin(admin.ModelAdmin):
     list_display = ("session", "text", "is_bug", "is_imported")
     list_filter = ["is_bug", "is_imported"]
@@ -323,7 +327,7 @@ class GlossaryAdmin(admin.ModelAdmin):
         (FacetteSelectionWidget,),
         (FacetteRadioSelectionWidget,),
         (MetaFilterWidget,),
-        (MetaFilterValue,),
+        (MetaFilterValue, MetaFilterValueAdmin),
         (Facette, FacetteAdmin),
         (FacetteBehaviour,),
         (Session, SessionAdmin),

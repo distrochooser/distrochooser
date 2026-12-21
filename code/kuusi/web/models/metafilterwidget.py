@@ -152,14 +152,28 @@ class MetaFilterWidgetElement:
             return None
         value_parsed = loads(raw_value.replace("'", '"'))[0]
         value = float(value_parsed)
+
         meta_value = float(obj.meta[meta_name].meta_value)
         sources = obj.meta[meta_name].meta_sources
         unit = get_translation("major_update_interval_unit", session.language_code)
-        if meta_value >= value:
+
+        is_match = False
+        is_rolling = f"{value:.1f}" == f"0.0"
+        description = meta_name
+        context_argument = None
+
+        if is_rolling:
+            is_match = f"{meta_value:.1f}" == f"{value:.1f}"
+            description = "rolling-update-interval-match"
+        else:
+            is_match = meta_value >= value
+            context_argument = get_interval_string(meta_value, session.language_code)
+
+        if is_match:
             result = FacetteAssignment(
                 catalogue_id=meta_name,
-                description=meta_name,
-                context_argument=get_interval_string(meta_value, session.language_code),
+                description=description,
+                context_argument=context_argument,
                 assignment_type=FacetteAssignment.AssignmentType.POSITIVE,
                 sources=sources,
             )
@@ -253,11 +267,13 @@ class MetaFilterWidget(Widget):
 
         for stored_value in meta_filter_values:
             cell_obj = structure.get_cell_from_structure(stored_value.key)
+
             if cell_obj:
                 stored_value_value = stored_value.value
                 result = cell_obj.apply_cell_func(
                     choosable, stored_value_value, collected_assignments, session
                 )
+
                 if result:
                     return result
         return None
@@ -282,3 +298,6 @@ class MetaFilterValue(models.Model):
         null=True,
         related_name="meta_filter_value_page",
     )
+
+    def __str__(self) -> str:
+        return f"{self.key}: {self.value}"

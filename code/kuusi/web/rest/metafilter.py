@@ -16,10 +16,8 @@ You should have received a copy of the GNU Affero General Public License
 along with this program.  If not, see <http://www.gnu.org/licenses/>.
 """
 
-
 from drf_spectacular.types import OpenApiTypes
-from drf_spectacular.utils import (OpenApiParameter, OpenApiResponse,
-                                   extend_schema)
+from drf_spectacular.utils import OpenApiParameter, OpenApiResponse, extend_schema
 from rest_framework import serializers, status
 from rest_framework.mixins import DestroyModelMixin, ListModelMixin
 from rest_framework.response import Response
@@ -30,42 +28,54 @@ from web.models import MetaFilterValue, Session, Page
 class MetaFilterValueSerializer(serializers.ModelSerializer):
     class Meta:
         model = MetaFilterValue
-        fields = ('id', 'key', 'value', 'page' )
+        fields = ("id", "key", "value", "page")
+
 
 class CreateMetaFilterValueSerializer(serializers.ModelSerializer):
     class Meta:
         model = MetaFilterValue
-        fields = ( 'key', 'value',  'page')   
+        fields = ("key", "value", "page")
+
 
 class MetaFilterValueViewSet(ListModelMixin, GenericViewSet, DestroyModelMixin):
     queryset = MetaFilterValue.objects.all()
     serializer_class = MetaFilterValueSerializer
+
     @extend_schema(
         responses={
-            status.HTTP_200_OK: OpenApiResponse(response=MetaFilterValueSerializer, description="The list of meta values store within this session"),
+            status.HTTP_200_OK: OpenApiResponse(
+                response=MetaFilterValueSerializer,
+                description="The list of meta values store within this session",
+            ),
         },
-        parameters=[ 
-          OpenApiParameter("session_pk", OpenApiTypes.STR, OpenApiParameter.PATH, required=True),
+        parameters=[
+            OpenApiParameter(
+                "session_pk", OpenApiTypes.STR, OpenApiParameter.PATH, required=True
+            ),
         ],
     )
-    def list(self, request,  *args, **kwargs):    
+    def list(self, request, *args, **kwargs):
         session: Session = Session.get(kwargs["session_pk"])
         results = MetaFilterValue.objects.filter(session=session)
-        serializer = MetaFilterValueSerializer(
-            results,
-            many=True
-        )
+        serializer = MetaFilterValueSerializer(results, many=True)
         serializer.context["session_pk"] = kwargs["session_pk"]
         return Response(serializer.data)
-    
 
     @extend_schema(
         request=None,
         parameters=[
-          OpenApiParameter("id", OpenApiTypes.INT, OpenApiParameter.PATH,description="The meta filter value ID to delete", required=True),
-          OpenApiParameter("session_pk", OpenApiTypes.STR, OpenApiParameter.PATH, required=True),
-        ]
-    ) 
+            OpenApiParameter(
+                "id",
+                OpenApiTypes.INT,
+                OpenApiParameter.PATH,
+                description="The meta filter value ID to delete",
+                required=True,
+            ),
+            OpenApiParameter(
+                "session_pk", OpenApiTypes.STR, OpenApiParameter.PATH, required=True
+            ),
+        ],
+    )
     def destroy(self, request, session_pk, pk):
         session: Session = Session.get(session_pk)
         MetaFilterValue.objects.filter(pk=pk).filter(session=session).delete()
@@ -73,19 +83,28 @@ class MetaFilterValueViewSet(ListModelMixin, GenericViewSet, DestroyModelMixin):
 
     @extend_schema(
         responses={
-            status.HTTP_200_OK: OpenApiResponse(response=MetaFilterValueSerializer, description="The created meta filter value"),
-            status.HTTP_404_NOT_FOUND: OpenApiResponse(response=None, description="Session was not found"),
-            status.HTTP_406_NOT_ACCEPTABLE: OpenApiResponse(response=None, description="Either key or value are null")
+            status.HTTP_200_OK: OpenApiResponse(
+                response=MetaFilterValueSerializer,
+                description="The created meta filter value",
+            ),
+            status.HTTP_404_NOT_FOUND: OpenApiResponse(
+                response=None, description="Session was not found"
+            ),
+            status.HTTP_406_NOT_ACCEPTABLE: OpenApiResponse(
+                response=None, description="Either key or value are null"
+            ),
         },
-        parameters=[ 
-          OpenApiParameter("session_pk", OpenApiTypes.STR, OpenApiParameter.PATH, required=True),
+        parameters=[
+            OpenApiParameter(
+                "session_pk", OpenApiTypes.STR, OpenApiParameter.PATH, required=True
+            ),
         ],
     )
     def create(self, request, session_pk) -> MetaFilterValue:
         session: Session = Session.get(session_pk)
         if session is None:
             return Response(status=status.HTTP_404_NOT_FOUND)
-        
+
         key = request.data["key"]
         value = request.data["value"]
         page = request.data["page"]
@@ -95,16 +114,10 @@ class MetaFilterValueViewSet(ListModelMixin, GenericViewSet, DestroyModelMixin):
 
         page_obj = Page.objects.get(pk=page)
         MetaFilterValue.objects.filter(session=session).filter(key=key).delete()
-        obj = MetaFilterValue(
-            key=key,
-            session=session,
-            value=value,
-            page=page_obj
-        )
+        obj = MetaFilterValue(key=key, session=session, value=value, page=page_obj)
         obj.save()
         serializer = MetaFilterValueSerializer(
             obj,
         )
-        print(obj)
         serializer.context["session_pk"] = session_pk
         return Response(serializer.data)

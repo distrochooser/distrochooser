@@ -384,5 +384,6 @@
     "archs-does-not-match": "ארכיטקטורות המעבד הנדרשות אינן תואמות.",
     "archs-matches": "ההתפלגות לינוקס תומכת בארכיטקטורת ה-CPU הנדרשת שלך.",
     "archs-do-not-match": "מבני ה-CPU הנדרשים שלך אינם נתמכים על ידי הפצת לינוקס.",
-    "red-and-green-vision-deficiency": "ליקוי ראייה צבעוני אדום-ירוק"
+    "red-and-green-vision-deficiency": "ליקוי ראייה צבעוני אדום-ירוק",
+    "rolling-update-interval-match": "מערך הלינוקס משתמש בגישת rolling release\"\""
 }

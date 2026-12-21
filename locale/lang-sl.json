@@ -384,5 +384,6 @@
     "archs-does-not-match": "Zahtevane arhitekture CPU ni najpasmajo.",
     "archs-matches": "Linux distribucija podpira potrebne arhitekture CPU.",
     "archs-do-not-match": "Zahtevane CPU arhitekture ali pa kompatibilne z Linux distribucijo.",
-    "red-and-green-vision-deficiency": "pomanjkanje barvnega vidnega mišljenja"
+    "red-and-green-vision-deficiency": "pomanjkanje barvnega vidnega mišljenja",
+    "rolling-update-interval-match": "Linux distribucija uporablja pristop rolling release\"\""
 }

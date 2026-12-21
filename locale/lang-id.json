@@ -384,5 +384,6 @@
     "archs-does-not-match": "Arsitektur CPU yang diperlukan tidak cocok.",
     "archs-matches": "Distribusi Linux ini mendukung arsitektur CPU yang kamu butuhkan.",
     "archs-do-not-match": "Arsitektur CPU yang kamu butuhkan tidak didukung oleh Distribusi Linux ini.",
-    "red-and-green-vision-deficiency": "defisiensi penglihatan warna merah-hijau"
+    "red-and-green-vision-deficiency": "defisiensi penglihatan warna merah-hijau",
+    "rolling-update-interval-match": "Distribusi Linux menggunakan pendekatan rilis bergulir"
 }

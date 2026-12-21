@@ -384,5 +384,6 @@
     "archs-does-not-match": "Wymagane architektury CPU nie pasują.",
     "archs-matches": "Ta dystrybucja Linuksa wspiera wymagane architektury CPU.",
     "archs-do-not-match": "Wymagane architektury CPU nie są obsługiwane przez tę dystrybucję Linuksa.",
-    "red-and-green-vision-deficiency": "niedostrzeganie kolorów czerwono-zielonych"
+    "red-and-green-vision-deficiency": "niedostrzeganie kolorów czerwono-zielonych",
+    "rolling-update-interval-match": "Dystrybucja Linuksa używa podejścia typu rolling release"
 }

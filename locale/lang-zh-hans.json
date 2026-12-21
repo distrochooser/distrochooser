@@ -384,5 +384,6 @@
     "archs-does-not-match": "所需的CPU架构不匹配。",
     "archs-matches": "该Linux发行版支持所需的CPU架构。",
     "archs-do-not-match": "所需的CPU架构不受此Linux发行版支持。",
-    "red-and-green-vision-deficiency": "红绿色盲"
+    "red-and-green-vision-deficiency": "红绿色盲",
+    "rolling-update-interval-match": "该Linux发行版采用滚动发布模式"
 }

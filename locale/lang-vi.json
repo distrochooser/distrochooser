@@ -384,5 +384,6 @@
     "archs-does-not-match": "Kiến trúc CPU yêu cầu không khớp.",
     "archs-matches": "Bản phân phối Linux này hỗ trợ kiến trúc CPU bạn cần.",
     "archs-do-not-match": "Các kiến trúc CPU yêu cầu của bạn không được hỗ trợ bởi bản phân phối Linux này.",
-    "red-and-green-vision-deficiency": "thiếu hụt thị lực màu đỏ-xanh lá"
+    "red-and-green-vision-deficiency": "thiếu hụt thị lực màu đỏ-xanh lá",
+    "rolling-update-interval-match": "Bản phân phối Linux sử dụng phương pháp phát hành liên tục"
 }

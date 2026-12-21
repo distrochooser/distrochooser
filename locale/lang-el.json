@@ -384,5 +384,6 @@
     "archs-does-not-match": "Δεν ταιριάζουν οι απαιτούμενες αρχιτεκτονικές CPU.",
     "archs-matches": "Η διανομή Linux υποστηρίζει τις απαιτούμενες αρχιτεκτονικές CPU.",
     "archs-do-not-match": "Οι απαιτούμενες αρχιτεκτονικές CPU δεν υποστηρίζονται από την Linux Κατανομή.",
-    "red-and-green-vision-deficiency": "Δυσλειτουργία όρασης χρώματος κόκκινο-πράσινο"
+    "red-and-green-vision-deficiency": "Δυσλειτουργία όρασης χρώματος κόκκινο-πράσινο",
+    "rolling-update-interval-match": "Η διανομή Linux χρησιμοποιεί μια προσέγγιση rolling release"
 }
