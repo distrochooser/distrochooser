@@ -19,9 +19,17 @@
 
 
 [choosable.ubuntu]
-bg_color = "#E95420"
-fg_color = "#FFFFFF"
 name = "Ubuntu"
+
+[[meta]]
+choosable="ubuntu"
+meta_name = "bg_color"
+meta_value = "#E95420"
+
+[[meta]]
+choosable="ubuntu"
+meta_name = "fg_color"
+meta_value = "white"
 
 [[meta]]
 choosable="ubuntu"
@@ -56,8 +64,16 @@ meta_value = "amd64,arm64,armhf,ppc64el,s390x,riscv64"
 
 [choosable.debian]
 name = "Debian"
-bg_color = "#d70a53"
-fg_color = "white"
+
+[[meta]]
+choosable="debian"
+meta_name = "bg_color"
+meta_value = "#d70a53"
+
+[[meta]]
+choosable="debian"
+meta_name = "fg_color"
+meta_value = "white"
 
 # https://www.debian.org/ports/#portlist-released
 [[meta]]
@@ -89,8 +105,16 @@ meta_value = "en"
 
 [choosable.tails]
 name = "Tails"
-bg_color = "#56347c"
-fg_color = "white"
+
+[[meta]]
+choosable="tails"
+meta_name = "bg_color"
+meta_value = "#56347c"
+
+[[meta]]
+choosable="tails"
+meta_name = "fg_color"
+meta_value = "white"
 
 
 # https://tails.net/doc/about/requirements/
@@ -122,9 +146,17 @@ meta_value = "en"
 
 
 [choosable.devuan]
-bg_color = "#E5EDB0"
-fg_color = "#662984"
 name = "Devuan"
+
+[[meta]]
+choosable="devuan"
+meta_name = "bg_color"
+meta_value = "#E5EDB0"
+
+[[meta]]
+choosable="devuan"
+meta_name = "fg_color"
+meta_value = "#662984"
 
 # https://www.devuan.org/os/
 [[meta]]
@@ -151,8 +183,16 @@ meta_value = "en"
 
 [choosable.arch]
 name = "Arch"
-bg_color = "#08c"
-fg_color = "white"
+
+[[meta]]
+choosable="arch"
+meta_name = "bg_color"
+meta_value = "#08c"
+
+[[meta]]
+choosable="arch"
+meta_name = "fg_color"
+meta_value = "white"
 
 # https://wiki.archlinux.org/title/Frequently_asked_questions#What_architectures_does_Arch_support?
 [[meta]]
@@ -179,8 +219,16 @@ meta_value = "en"
 
 [choosable.mint]
 name = "Linux Mint"
-bg_color = "#a4e265"
-fg_color = "white"
+
+[[meta]]
+choosable="mint"
+meta_name = "bg_color"
+meta_value = "#a4e265"
+
+[[meta]]
+choosable="mint"
+meta_name = "fg_color"
+meta_value = "white"
 
 # https://en.wikipedia.org/wiki/Linux_Mint (in lack of a better source)
 [[meta]]
@@ -212,8 +260,6 @@ meta_value = "en"
 
 [choosable.opensuse]
 name = "openSUSE"
-bg_color = "#173f4f"
-fg_color = "#35b9ab"
 
 # https://en.wikipedia.org/wiki/OpenSUSE
 # i386 excluded as this choosable is not equals tumbleweed
@@ -242,12 +288,47 @@ choosable="opensuse"
 meta_name = "languages"
 meta_value = "en"
 
+[[meta]]
+choosable="opensuse"
+meta_name = "bg_color"
+meta_value = "#173f4f"
+
+[[meta]]
+choosable="opensuse"
+meta_name = "fg_color"
+meta_value = "#35b9ab"
+
+[[meta]]
+choosable="opensuse"
+meta_name = "variant"
+meta_value = "Leap,Tumbleweed"
+
+[[meta]]
+choosable="opensuse"
+meta_name = "bg_color"
+meta_variants = "tumbleweed"
+meta_value = "#17a2b8"
+
+[[meta]]
+choosable="opensuse"
+meta_name = "fg_color"
+meta_variants = "tumbleweed"
+meta_value = "white"
+
 
 
 [choosable.solus]
 name = "Solus OS"
-bg_color = "#5294E2"
-fg_color = "white"
+
+[[meta]]
+choosable="solus"
+meta_name = "bg_color"
+meta_value = "#5294E2"
+
+[[meta]]
+choosable="solus"
+meta_name = "fg_color"
+meta_value = "white"
 
 # https://en.wikipedia.org/wiki/Solus_(operating_system)
 [[meta]]
@@ -274,8 +355,16 @@ meta_value = "en"
 
 [choosable.manjaro]
 name = "Manjaro"
-bg_color = "#34be5b"
-fg_color = "white"
+
+[[meta]]
+choosable="manjaro"
+meta_name = "bg_color"
+meta_value = "#34be5b"
+
+[[meta]]
+choosable="manjaro"
+meta_name = "fg_color"
+meta_value = "white"
 
 # https://manjaro.org/products
 [[meta]]
@@ -307,8 +396,17 @@ meta_value = "en"
 
 [choosable.pclinuxos]
 name = "PCLinuxOS"
-bg_color = "black"
-fg_color = "white"
+
+[[meta]]
+choosable="pclinuxos"
+meta_name = "bg_color"
+meta_value = "black"
+
+[[meta]]
+choosable="pclinuxos"
+meta_name = "fg_color"
+meta_value = "white"
+
 
 # https://pclosusers.com/wiki/index.php?title=Hardware_recommendations
 [[meta]]
@@ -340,8 +438,16 @@ meta_value = "en"
 
 [choosable.rocky]
 name = "Rocky Linux"
-bg_color = "#10b981"
-fg_color = "white"
+
+[[meta]]
+choosable="rocky"
+meta_name = "bg_color"
+meta_value = "#10b981"
+
+[[meta]]
+choosable="rocky"
+meta_name = "fg_color"
+meta_value = "white"
 
 # https://docs.rockylinux.org/10/guides/minimum_hardware_requirements/
 [[meta]]
@@ -373,8 +479,16 @@ meta_value = "en"
 
 [choosable.rhel]
 name = "Red Hat Enterprise Linux (RHEL)"
-bg_color = "#cf0000"
-fg_color = "white"
+
+[[meta]]
+choosable="rhel"
+meta_name = "bg_color"
+meta_value = "#cf0000"
+
+[[meta]]
+choosable="rhel"
+meta_name = "fg_color"
+meta_value = "white"
 
 # https://en.wikipedia.org/wiki/Red_Hat_Enterprise_Linux 
 # (not full list)
@@ -407,8 +521,16 @@ meta_value = "en"
 
 [choosable.mxlinux]
 name = "MX Linux"
-bg_color = "#134452"
-fg_color = "white"
+
+[[meta]]
+choosable="mxlinux"
+meta_name = "bg_color"
+meta_value = "#134452"
+
+[[meta]]
+choosable="mxlinux"
+meta_name = "fg_color"
+meta_value = "white"
 
 # https://en.wikipedia.org/wiki/MX_Linux
 [[meta]]
@@ -435,8 +557,17 @@ meta_value = "en"
 
 [choosable.fedora]
 name = "Fedora"
-bg_color = "#3c6eb4"
-fg_color = "white"
+
+[[meta]]
+choosable="fedora"
+meta_name = "bg_color"
+meta_value = "#3c6eb4"
+
+[[meta]]
+choosable="fedora"
+meta_name = "fg_color"
+meta_value = "white"
+
 
 # https://www.fedoraproject.org/workstation/download
 [[meta]]
@@ -468,8 +599,16 @@ meta_value = "en"
 
 [choosable.gentoo]
 name = "Gentoo"
-bg_color = "#4d4270"
-fg_color = "white"
+
+[[meta]]
+choosable="gentoo"
+meta_name = "bg_color"
+meta_value = "#4d4270"
+
+[[meta]]
+choosable="gentoo"
+meta_name = "fg_color"
+meta_value = "white"
 
 # https://wiki.gentoo.org/wiki/Handbook:Main_Page#Viewing_the_Handbook
 [[meta]]
@@ -501,8 +640,16 @@ meta_value = "en"
 
 [choosable.knoppix]
 name = "Knoppix"
-bg_color = "#dddddd"
-fg_color = "blue"
+
+[[meta]]
+choosable="knoppix"
+meta_name = "bg_color"
+meta_value = "#dddddd"
+
+[[meta]]
+choosable="knoppix"
+meta_name = "fg_color"
+meta_value = "blue"
 
 # https://de.wikipedia.org/wiki/Knoppix
 [[meta]]
@@ -534,8 +681,16 @@ meta_value = "en"
 
 [choosable.cruxlinux]
 name = "Crux Linux"
-bg_color = "#dfeeee"
-fg_color = "black"
+
+[[meta]]
+choosable="cruxlinux"
+meta_name = "bg_color"
+meta_value = "#dfeeee"
+
+[[meta]]
+choosable="cruxlinux"
+meta_name = "fg_color"
+meta_value = "black"
 
 # https://crux.nu/Main/Handbook3-8-Install
 [[meta]]
@@ -557,8 +712,16 @@ meta_value = "en"
 
 [choosable.zorinos]
 name = "Zorin OS"
-bg_color = "#15a6f0"
-fg_color = "white"
+
+[[meta]]
+choosable="zorinos"
+meta_name = "bg_color"
+meta_value = "#15a6f0"
+
+[[meta]]
+choosable="zorinos"
+meta_name = "fg_color"
+meta_value = "white"
 
 # https://help.zorin.com/docs/getting-started/system-requirements/
 [[meta]]
@@ -590,8 +753,16 @@ meta_value = "en"
 
 [choosable.elementaryos]
 name = "elementary OS"
-bg_color = "#555761"
-fg_color = "white"
+
+[[meta]]
+choosable="elementaryos"
+meta_name = "bg_color"
+meta_value = "#555761"
+
+[[meta]]
+choosable="elementaryos"
+meta_name = "fg_color"
+meta_value = "white"
 
 # https://elementary.io/docs/installation#installation
 [[meta]]
@@ -623,8 +794,16 @@ meta_value = "en"
 
 [choosable.qubesos]
 name = "Qubes OS"
-bg_color = "#f5f5f5"
-fg_color = "black"
+
+[[meta]]
+choosable="qubesos"
+meta_name = "bg_color"
+meta_value = "#f5f5f5"
+
+[[meta]]
+choosable="qubesos"
+meta_name = "fg_color"
+meta_value = "black"
 
 # https://doc.qubes-os.org/en/latest/user/hardware/system-requirements.html
 [[meta]]
@@ -651,8 +830,16 @@ meta_value = "en"
 
 [choosable.nixos]
 name = "NixOS"
-bg_color = "#3b5487"
-fg_color = "#e8effc"
+
+[[meta]]
+choosable="nixos"
+meta_name = "bg_color"
+meta_value = "#3b5487"
+
+[[meta]]
+choosable="nixos"
+meta_name = "fg_color"
+meta_value = "#e8effc"
 
 # https://en.wikipedia.org/wiki/NixOS
 [[meta]]
@@ -679,8 +866,16 @@ meta_value = "en"
 
 [choosable.xubuntu]
 name = "Xubuntu"
-bg_color = "#0c72b7"
-fg_color = "white"
+
+[[meta]]
+choosable="xubuntu"
+meta_name = "bg_color"
+meta_value = "#0c72b7"
+
+[[meta]]
+choosable="xubuntu"
+meta_name = "fg_color"
+meta_value = "white"
 
 # https://xubuntu.org/download/
 [[meta]]
@@ -707,8 +902,16 @@ meta_value = "en"
 
 [choosable.lubuntu]
 name = "Lubuntu"
-bg_color = "#3e2e53"
-fg_color = "white"
+
+[[meta]]
+choosable="lubuntu"
+meta_name = "bg_color"
+meta_value = "#3e2e53"
+
+[[meta]]
+choosable="lubuntu"
+meta_name = "fg_color"
+meta_value = "white"
 
 # https://manual.lubuntu.me/stable/1/1.1/retrieving_the_image.html
 [[meta]]
@@ -735,8 +938,16 @@ meta_value = "en"
 
 [choosable.ubuntumate]
 name = "Ubuntu MATE"
-bg_color = "#87a556"
-fg_color = "white"
+
+[[meta]]
+choosable="ubuntumate"
+meta_name = "bg_color"
+meta_value = "#87a556"
+
+[[meta]]
+choosable="ubuntumate"
+meta_name = "fg_color"
+meta_value = "white"
 
 # https://ubuntu-mate.org/about/requirements/
 # there might be arm support, but this will kept out for now
@@ -765,8 +976,16 @@ meta_value = "en"
 
 [choosable.void]
 name = "Void Linux"
-bg_color = "#478061"
-fg_color = "white"
+
+[[meta]]
+choosable="void"
+meta_name = "bg_color"
+meta_value = "#478061"
+
+[[meta]]
+choosable="void"
+meta_name = "fg_color"
+meta_value = "white"
 
 # https://docs.voidlinux.org/installation/index.html
 [[meta]]
@@ -793,8 +1012,16 @@ meta_value = "en"
 
 [choosable.artix]
 name = "Artix"
-bg_color = "black"
-fg_color = "#8bf"
+
+[[meta]]
+choosable="artix"
+meta_name = "bg_color"
+meta_value = "black"
+
+[[meta]]
+choosable="artix"
+meta_name = "fg_color"
+meta_value = "#8bf"
 
 # https://en.wikipedia.org/wiki/Artix_Linux
 [[meta]]
@@ -821,8 +1048,16 @@ meta_value = "en"
 
 [choosable.kubuntu]
 name = "Kubuntu"
-bg_color = "#0079C1"
-fg_color = "white"
+
+[[meta]]
+choosable="kubuntu"
+meta_name = "bg_color"
+meta_value = "#0079C1"
+
+[[meta]]
+choosable="kubuntu"
+meta_name = "fg_color"
+meta_value = "white"
 
 # https://en.wikipedia.org/wiki/Kubuntu
 [[meta]]
@@ -854,8 +1089,17 @@ meta_value = "en"
 
 [choosable.popos]
 name = "Pop!_OS"
-bg_color = "#48b9c7"
-fg_color = "white"
+
+[[meta]]
+choosable="popos"
+meta_name = "bg_color"
+meta_value = "#48b9c7"
+
+[[meta]]
+choosable="popos"
+meta_name = "fg_color"
+meta_value = "white"
+
 
 # https://system76.com/pop/download/
 [[meta]]
@@ -887,8 +1131,16 @@ meta_value = "en"
 
 [choosable.deepin]
 name = "Deepin"
-bg_color = "#2fc6ff"
-fg_color = "white"
+
+[[meta]]
+choosable="deepin"
+meta_name = "bg_color"
+meta_value = "#2fc6ff"
+
+[[meta]]
+choosable="deepin"
+meta_name = "fg_color"
+meta_value = "white"
 
 # https://simple.wikipedia.org/wiki/Deepin
 [[meta]]
@@ -918,8 +1170,16 @@ meta_value = "en"
 
 [choosable.asahi]
 name = "Asahi"
-bg_color = "#d3506f"
-fg_color = "white"
+
+[[meta]]
+choosable="asahi"
+meta_name = "bg_color"
+meta_value = "#d3506f"
+
+[[meta]]
+choosable="asahi"
+meta_name = "fg_color"
+meta_value = "white"
 
 [[meta]]
 choosable="asahi"
@@ -938,8 +1198,16 @@ meta_value = "apple-silicon"
 
 [choosable.bazzite]
 name = "Bazzite"
-bg_color = "#5934cf"
-fg_color = "#e0e0f5"
+
+[[meta]]
+choosable="bazzite"
+meta_name = "bg_color"
+meta_value = "#5934cf"
+
+[[meta]]
+choosable="bazzite"
+meta_name = "fg_color"
+meta_value = "#e0e0f5"
 
 [[meta]]
 choosable="bazzite"
@@ -958,8 +1226,16 @@ meta_value = "amd64"
 
 [choosable.cachyos]
 name = "CachyOS"
-bg_color = "#40bfbf"
-fg_color = "#020202"
+
+[[meta]]
+choosable="cachyos"
+meta_name = "bg_color"
+meta_value = "#40bfbf"
+
+[[meta]]
+choosable="cachyos"
+meta_name = "fg_color"
+meta_value = "#020202"
 
 [[meta]]
 choosable="cachyos"
@@ -978,8 +1254,16 @@ meta_value = "x86-64-v3,x86-64-v4"
 
 [choosable.nobara]
 name = "Nobara Linux"
-bg_color = "#4a2995"
-fg_color = "#c4cad4"
+
+[[meta]]
+choosable="nobara"
+meta_name = "bg_color"
+meta_value = "#4a2995"
+
+[[meta]]
+choosable="nobara"
+meta_name = "fg_color"
+meta_value = "#c4cad4"
 
 
 # https://en.wikipedia.org/wiki/Nobara_%28operating_system%29#cite_note-nobara_initial_release-1
@@ -1004,8 +1288,16 @@ meta_value = "amd64,aarch64,ppc64le"
 
 [choosable.emmabuntus]
 name = "Emmabuntüs"
-bg_color = "#0c5580"
-fg_color = "#dfe7e9"
+
+[[meta]]
+choosable="emmabuntus"
+meta_name = "bg_color"
+meta_value = "#0c5580"
+
+[[meta]]
+choosable="emmabuntus"
+meta_name = "fg_color"
+meta_value = "#dfe7e9"
 
 [[meta]]
 choosable="emmabuntus"
@@ -1027,8 +1319,16 @@ meta_value = "amd64,x86"
 
 [choosable.parrot]
 name = "Parrot OS"
-bg_color = "#0b1421"
-fg_color = "#4dc6e6"
+
+[[meta]]
+choosable="parrot"
+meta_name = "bg_color"
+meta_value = "#0b1421"
+
+[[meta]]
+choosable="parrot"
+meta_name = "fg_color"
+meta_value = "#4dc6e6"
 
 # https://www.parrotsec.org/about/
 [[meta]]

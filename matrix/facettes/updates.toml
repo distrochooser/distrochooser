@@ -18,9 +18,9 @@
 
 
 [facette.prefer-stable]
-topic = "updates"
+topic = "deprecated-updates"
 
 
 
 [facette.prefer-fast]
-topic = "updates"
+topic = "deprecated-updates"

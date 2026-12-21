@@ -59,7 +59,7 @@ meta_sources = [
     "https://endoflife.date/ubuntu"
 ]
 
-# 
+
 [[meta]]
 choosable="elementaryos"
 meta_name = "major_update_interval"
@@ -68,9 +68,17 @@ meta_sources = [
     "https://github.com/elementary/os/wiki/Release-Upgrades"
 ]
 
+[[meta]]
+choosable="popos"
+meta_name = "major_update_interval"
+meta_value = "0.5"
+meta_sources = [
+    "https://pop-os.github.io/docs/introduction/pop-development-roadmap.html"
+]
+
 
 [[meta]]
-choosable="linuxmint"
+choosable="mint"
 meta_name = "major_update_interval"
 meta_value = "1"
 meta_sources = [
@@ -100,6 +108,14 @@ meta_value = "2"
 meta_sources = [
     "https://mxlinux.org/release-cycle/"
 ]
+
+# Deriving from the Debian cycle here 
+
+[[meta]]
+choosable="emmabuntus"
+meta_name = "major_update_interval"
+meta_value = "2"
+meta_sources = []
 
 # RHEL and Rocky are bound here together
 # We will map this based on the 
@@ -154,6 +170,16 @@ meta_sources = [
     "https://docs.fedoraproject.org/en-US/releases/lifecycle/"
 ]
 
+# Deriving fedora here also
+
+[[meta]]
+choosable="asahilinux"
+meta_name = "major_update_interval"
+meta_value = "0.5"
+meta_sources = [
+]
+
+
 # Bazzite derives the update from fedora
 
 [[meta]]
@@ -161,6 +187,24 @@ choosable="bazzite"
 meta_name = "major_update_interval"
 meta_value = "0.5"
 meta_sources = [
+]
+
+[[meta]]
+choosable="opensuse"
+meta_name = "major_update_interval"
+meta_variants = "leap"
+meta_value = "1"
+meta_sources = [
+    "https://en.opensuse.org/openSUSE:Roadmap"
+]
+
+[[meta]]
+choosable="opensuse"
+meta_name = "major_update_interval"
+meta_variants = "tumbleweed"
+meta_value = "0"
+meta_sources = [
+    "https://en.opensuse.org/openSUSE:Roadmap"
 ]
 
 # Tails is super frequent -> TODO: Make Rolling?
@@ -240,3 +284,46 @@ meta_sources = [
     "https://en.wikipedia.org/wiki/PCLinuxOS"
 ]
 
+[[meta]]
+choosable="nobara"
+meta_name = "major_update_interval"
+meta_value = "0"
+meta_sources = [
+    "https://wiki.nobaraproject.org/en/general-usage/troubleshooting/upgrade-nobara"
+]
+
+
+# No fixed schedule
+
+[[meta]]
+choosable="slackware"
+meta_name = "major_update_interval"
+meta_value = "-1"
+meta_sources = [
+    "https://docs.slackware.com/slackware:faq"
+]
+
+[[meta]]
+choosable="qubesos"
+meta_name = "major_update_interval"
+meta_value = "-1"
+meta_sources = [
+    "https://doc.qubes-os.org/en/latest/developer/releases/version-scheme.html#release-schedule-policy"
+]
+
+[[meta]]
+choosable="cruxlinux"
+meta_name = "major_update_interval"
+meta_value = "-1"
+meta_sources = [
+    "https://crux.nu/Wiki/FaqGeneral"
+]
+
+# TODO: no new update since years
+
+[[meta]]
+choosable="knoppix"
+meta_name = "major_update_interval"
+meta_value = "-1"
+meta_sources = [
+]
