@@ -385,5 +385,6 @@
     "archs-matches": "ההתפלגות לינוקס תומכת בארכיטקטורת ה-CPU הנדרשת שלך.",
     "archs-do-not-match": "מבני ה-CPU הנדרשים שלך אינם נתמכים על ידי הפצת לינוקס.",
     "red-and-green-vision-deficiency": "ליקוי ראייה צבעוני אדום-ירוק",
-    "rolling-update-interval-match": "מערך הלינוקס משתמש בגישת rolling release\"\""
+    "rolling-update-interval-match": "מערך הלינוקס משתמש בגישת rolling release\"\"",
+    "nixos-unstable-rolling-option-description": "אתה יכול להשתמש בערוץ 'unstable', שמספק עדכוני rolling release שנבדקו."
 }

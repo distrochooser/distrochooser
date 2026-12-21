@@ -385,5 +385,6 @@
     "archs-matches": "Linux distribucija podpira potrebne arhitekture CPU.",
     "archs-do-not-match": "Zahtevane CPU arhitekture ali pa kompatibilne z Linux distribucijo.",
     "red-and-green-vision-deficiency": "pomanjkanje barvnega vidnega mišljenja",
-    "rolling-update-interval-match": "Linux distribucija uporablja pristop rolling release\"\""
+    "rolling-update-interval-match": "Linux distribucija uporablja pristop rolling release\"\"",
+    "nixos-unstable-rolling-option-description": "Lahkoči uporabiti kanal 'unstable', ki ponuja preizkušene posodobitve rolling release."
 }

@@ -385,5 +385,6 @@
     "archs-matches": "Эта Linux-дистрибуция поддерживает требуемую архитектуру ЦП.",
     "archs-do-not-match": "Требуемые архитектуры процессора не поддерживаются этой дистрибуцией Linux.",
     "red-and-green-vision-deficiency": "дефицит цветового зрения красного-зеленого",
-    "rolling-update-interval-match": "Дистрибутив Linux использует подход роллинг-релиза\"\""
+    "rolling-update-interval-match": "Дистрибутив Linux использует подход роллинг-релиза\"\"",
+    "nixos-unstable-rolling-option-description": "Вы можете использовать канал 'unstable', который предоставляет протестированные обновления rolling release."
 }

@@ -385,5 +385,6 @@
     "archs-matches": "Kusambazaji la Linux linasaidia miundo ya CPU unayohitaji.",
     "archs-do-not-match": "Din benötigte CPU-Architekturene werde vo däre Linux-Distribusion nid unterstützt.",
     "red-and-green-vision-deficiency": "red-green color vision deficiency",
-    "rolling-update-interval-match": "Die Linux-Distribution verwende en Rolling-Release-Ansatz"
+    "rolling-update-interval-match": "Die Linux-Distribution verwende en Rolling-Release-Ansatz",
+    "nixos-unstable-rolling-option-description": "Du kana 'unstable' chasch verwende, wo gtesteti, rolling release Updates git."
 }

@@ -385,5 +385,6 @@
     "archs-matches": "Η διανομή Linux υποστηρίζει τις απαιτούμενες αρχιτεκτονικές CPU.",
     "archs-do-not-match": "Οι απαιτούμενες αρχιτεκτονικές CPU δεν υποστηρίζονται από την Linux Κατανομή.",
     "red-and-green-vision-deficiency": "Δυσλειτουργία όρασης χρώματος κόκκινο-πράσινο",
-    "rolling-update-interval-match": "Η διανομή Linux χρησιμοποιεί μια προσέγγιση rolling release"
+    "rolling-update-interval-match": "Η διανομή Linux χρησιμοποιεί μια προσέγγιση rolling release",
+    "nixos-unstable-rolling-option-description": "Μπορείς να χρησιμοποιήσεις το κανάλι 'unstable', το οποίο παρέχει δοκιμασμένες ενημερώσεις rolling release."
 }

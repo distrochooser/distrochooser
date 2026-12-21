@@ -385,5 +385,6 @@
     "archs-matches": "そのLinuxディストリビューションは、必要なCPUアーキテクチャをサポートしています。",
     "archs-do-not-match": "必要なCPUアーキテクチャはこのLinuxディストリビューションではサポートされていません。",
     "red-and-green-vision-deficiency": "赤緑色覚異常",
-    "rolling-update-interval-match": "このLinuxディストリビューションはローリングリリース方式を採用しています"
+    "rolling-update-interval-match": "このLinuxディストリビューションはローリングリリース方式を採用しています",
+    "nixos-unstable-rolling-option-description": "「unstable」チャンネルを使用できます。そこではテスト済みのローリングリリース更新が提供されています。"
 }

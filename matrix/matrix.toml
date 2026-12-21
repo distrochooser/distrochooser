@@ -37,6 +37,7 @@
 
 #include ./choosables/choosables.toml
 #include ./choosables/update_intervals.toml
+#include ./choosables/nixos_update_intervals.toml
 
 #include ./assignments/assignments.toml
 #include ./assignments/use-case.toml

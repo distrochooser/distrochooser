@@ -385,5 +385,6 @@
     "archs-matches": "Bản phân phối Linux này hỗ trợ kiến trúc CPU bạn cần.",
     "archs-do-not-match": "Các kiến trúc CPU yêu cầu của bạn không được hỗ trợ bởi bản phân phối Linux này.",
     "red-and-green-vision-deficiency": "thiếu hụt thị lực màu đỏ-xanh lá",
-    "rolling-update-interval-match": "Bản phân phối Linux sử dụng phương pháp phát hành liên tục"
+    "rolling-update-interval-match": "Bản phân phối Linux sử dụng phương pháp phát hành liên tục",
+    "nixos-unstable-rolling-option-description": "Bạn có thể sử dụng kênh 'unstable', nơi cung cấp các bản cập nhật rolling release đã được kiểm tra."
 }

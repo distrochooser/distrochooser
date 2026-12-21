@@ -385,5 +385,6 @@
     "archs-matches": "该Linux发行版支持所需的CPU架构。",
     "archs-do-not-match": "所需的CPU架构不受此Linux发行版支持。",
     "red-and-green-vision-deficiency": "红绿色盲",
-    "rolling-update-interval-match": "该Linux发行版采用滚动发布模式"
+    "rolling-update-interval-match": "该Linux发行版采用滚动发布模式",
+    "nixos-unstable-rolling-option-description": "你可以使用“unstable”频道，它提供经过测试的滚动更新。"
 }

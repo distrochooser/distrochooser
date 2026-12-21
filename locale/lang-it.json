@@ -385,5 +385,6 @@
     "archs-matches": "La distribuzione Linux supporta l'architettura CPU che ti serve.",
     "archs-do-not-match": "Le architetture di CPU richieste non sono supportate da questa distribuzione Linux.",
     "red-and-green-vision-deficiency": "carenza di visione dei colori rosso-verde",
-    "rolling-update-interval-match": "La distribuzione Linux utilizza un approccio di rilascio continuo (rolling release)"
+    "rolling-update-interval-match": "La distribuzione Linux utilizza un approccio di rilascio continuo (rolling release)",
+    "nixos-unstable-rolling-option-description": "Puoi usare il canale 'unstable', che fornisce aggiornamenti di rilascio continuo testati."
 }

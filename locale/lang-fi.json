@@ -385,5 +385,6 @@
     "archs-matches": "Linux-jakelu tukee tarvitsemaasi CPU-arkkitehtuuria.",
     "archs-do-not-match": "Tarvitsemasi CPU-arkkitehtuurit eivät ole tuetut tässä Linux-jakaumassa.",
     "red-and-green-vision-deficiency": "puna-vihreä värisokeus",
-    "rolling-update-interval-match": "Linux-jakelu käyttää pyörivää julkaisumallia"
+    "rolling-update-interval-match": "Linux-jakelu käyttää pyörivää julkaisumallia",
+    "nixos-unstable-rolling-option-description": "Voit käyttää 'unstable'-kanavaa, joka tarjoaa testatut, rolling release -päivitykset."
 }

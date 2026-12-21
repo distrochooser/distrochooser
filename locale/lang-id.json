@@ -385,5 +385,6 @@
     "archs-matches": "Distribusi Linux ini mendukung arsitektur CPU yang kamu butuhkan.",
     "archs-do-not-match": "Arsitektur CPU yang kamu butuhkan tidak didukung oleh Distribusi Linux ini.",
     "red-and-green-vision-deficiency": "defisiensi penglihatan warna merah-hijau",
-    "rolling-update-interval-match": "Distribusi Linux menggunakan pendekatan rilis bergulir"
+    "rolling-update-interval-match": "Distribusi Linux menggunakan pendekatan rilis bergulir",
+    "nixos-unstable-rolling-option-description": "Kamu bisa menggunakan saluran 'unstable', yang menyediakan pembaruan rolling release yang teruji."
 }

@@ -385,5 +385,6 @@
     "archs-matches": "Linux dağıtımı, ihtiyaç duyduğun CPU mimarisini destekliyor.",
     "archs-do-not-match": "Gereken CPU mimarileri bu Linux Dağıtımı tarafından desteklenmiyor.",
     "red-and-green-vision-deficiency": "kırmızı-yeşil renk görme eksikliği",
-    "rolling-update-interval-match": "Linux dağıtımı rolling release yaklaşımını kullanıyor"
+    "rolling-update-interval-match": "Linux dağıtımı rolling release yaklaşımını kullanıyor",
+    "nixos-unstable-rolling-option-description": "Test edilmiş, rolling release güncellemeleri sağlayan 'unstable' kanalını kullanabilirsin."
 }
