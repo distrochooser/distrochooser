@@ -149,6 +149,7 @@ class MetaFilterWidgetElement:
     ):
         meta_name = "major_update_interval".upper()
         if meta_name not in obj.meta:
+            # TODO: NEUTRAL MATCH
             return None
         value_parsed = loads(raw_value.replace("'", '"'))[0]
         value = float(value_parsed)
@@ -158,30 +159,32 @@ class MetaFilterWidgetElement:
         unit = get_translation("major_update_interval_unit", session.language_code)
 
         is_match = False
-        is_rolling = f"{value:.2f}" == f"0.00"
-        description = meta_name
-        context_argument = None
+        user_wants_rolling = f"{value:.2f}" == f"0.00"
+        is_rolling = f"{meta_value:.2f}" == f"0.00"
+        description = meta_name if not is_rolling else "rolling-update-interval-match"
+        context_argument = (
+            f"~{get_interval_string(meta_value, session.language_code)}"
+            if not is_rolling
+            else None
+        )
 
-        if is_rolling:
+        if user_wants_rolling:
             is_match = f"{meta_value:.2f}" == f"{value:.2f}"
-            description = "rolling-update-interval-match"
         else:
             is_match = meta_value >= value
-            context_argument = (
-                f"~{get_interval_string(meta_value, session.language_code)}"
-            )
 
-        if is_match:
-            result = FacetteAssignment(
-                catalogue_id=meta_name,
-                description=description,
-                context_argument=context_argument,
-                assignment_type=FacetteAssignment.AssignmentType.POSITIVE,
-                sources=sources,
-            )
-            return result
-        else:
-            return None
+        result = FacetteAssignment(
+            catalogue_id=meta_name,
+            description=description,
+            context_argument=context_argument,
+            assignment_type=(
+                FacetteAssignment.AssignmentType.POSITIVE
+                if is_match
+                else FacetteAssignment.AssignmentType.NEGATIVE
+            ),
+            sources=sources,
+        )
+        return result
 
     def filter_archs(
         self, obj: Choosable, value: Any, collected_assignments, session
