@@ -88,7 +88,6 @@ const formValue = useState<string[]>(props.cellString, () => [])
 const storedFormValue = computed(() => store.metaValues.find(m => m.key == id.value)?.value)
 
 const sortFunction = (a: string, b: string) => {
-    const areNumbers = !isNaN(parseFloat(a)) && !isNaN(parseFloat(b))
     return a.localeCompare(b)
 }
 
