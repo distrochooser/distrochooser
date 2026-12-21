@@ -89,7 +89,6 @@ const storedFormValue = computed(() => store.metaValues.find(m => m.key == id.va
 
 const sortFunction = (a: string, b: string) => {
     const areNumbers = !isNaN(parseFloat(a)) && !isNaN(parseFloat(b))
-    console.log(a, b)
     return a.localeCompare(b)
 }
 
