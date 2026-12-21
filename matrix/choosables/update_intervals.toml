@@ -146,8 +146,22 @@ meta_sources = [
     "https://help.zorin.com/docs/system-software/when-will-the-next-version-be-released/"
 ]
 
+[[meta]]
+choosable="fedora"
+meta_name = "major_update_interval"
+meta_value = "0.5"
+meta_sources = [
+    "https://docs.fedoraproject.org/en-US/releases/lifecycle/"
+]
 
+# Bazzite derives the update from fedora
 
+[[meta]]
+choosable="bazzite"
+meta_name = "major_update_interval"
+meta_value = "0.5"
+meta_sources = [
+]
 
 # Tails is super frequent -> TODO: Make Rolling?
 
