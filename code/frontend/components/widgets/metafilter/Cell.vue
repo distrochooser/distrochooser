@@ -16,46 +16,27 @@ You should have received a copy of the GNU Affero General Public License
 along with this program.  If not, see <http://www.gnu.org/licenses/>.
 -->
 <template>
-    <div class="mb-3">
-        <div v-if="['radio', 'checkbox', 'select', 'singleSelect'].indexOf(type) == -1">
-            <label :for="id" class="form-label" :class="{ 'fw-bold': storedFormValue }">
-                <LanguageTranslation :translation-key="id" />
-            </label>
-            <input :value="formValue.length > 0 ? formValue[0] : ''" class="form-control" :type="type" :id="id"
-                v-on:change="updateValue($event, type)">
-        </div>
-
-        <div v-else-if="type == 'select'">
-            <label :for="id" class="form-label">
-                <LanguageTranslation :translation-key="id" />
-            </label>
-            <select class="form-select" multiple="true" :id="id" v-on:change="updateValue($event, type)">
-                <option v-for="key in argKeys" :key="key" :value="key"
-                    :selected="formValue.indexOf(key.toString()) !== -1">
-                    {{ arg[key] }}
-                </option>
-            </select>
-        </div>
-
-        <div v-else-if="type == 'singleSelect'">
-            <label :for="id" class="form-label">
-                <LanguageTranslation :translation-key="id" />
-            </label>
-            <select class="form-select" :id="id" v-on:change="updateValue($event, type)">
-                <option value="">-</option>
+    <div class="mb-1">
+        <label :for="id" class="form-label" :class="{ 'fw-bold': storedFormValue }">
+            <LanguageTranslation :translation-key="id" />
+        </label>
+        <div class="input-group">
+            <select v-if="type == 'select' || type === 'singleSelect'" class="form-select"
+                :multiple="type !== 'singleSelect'" :id="id" v-on:change="updateValue($event, type)">
+                <option value="" v-if="type === 'singleSelect'">-</option>
                 <option v-for="key in argKeys" :key="key" :value="key"
                     :selected="formValue.indexOf(key.toString()) !== -1">
                     {{ translateSelectValue(arg[key]) }}
                 </option>
             </select>
+            <input v-else :value="formValue.length > 0 ? formValue[0] : ''" class="form-control" :type="type" :id="id"
+                v-on:change="updateValue($event, type)">
         </div>
-
-        <div v-else class="form-check">
-            <label class="form-check-label" :for="id" :class="{ 'fw-bold': storedFormValue }">
-                <LanguageTranslation :translation-key="id" />
-            </label>
-            <input v-on:change="updateValue($event, type)" :checked="formValue.length > 0" class="form-check-input"
-                :type="type" :id="id">
+        <div class="form-text" v-if="type.indexOf('elect') !== -1">
+            <Icon name="ion:funnel" class="align-middle" />
+            <span class="align-middle ms-1">
+                <LanguageTranslation translation-key="metafilter-cell-value-source" />
+            </span>
         </div>
     </div>
 </template>

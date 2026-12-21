@@ -388,5 +388,6 @@
     "rolling-update-interval-match": "Bản phân phối Linux sử dụng phương pháp phát hành liên tục",
     "nixos-unstable-rolling-option-description": "Bạn có thể sử dụng kênh 'unstable', nơi cung cấp các bản cập nhật rolling release đã được kiểm tra.",
     "opensuse_tumbleweed-description": "Tumbleweed là một biến thể của openSUSE được thiết kế cho nhà phát triển và gaming, và nó sử dụng chế độ cập nhật rolling release.",
-    "opensuse_leap-description": "Leap là một biến thể của openSUSE được thiết kế cho những người dùng thích chế độ phát hành điểm truyền thống."
+    "opensuse_leap-description": "Leap là một biến thể của openSUSE được thiết kế cho những người dùng thích chế độ phát hành điểm truyền thống.",
+    "metafilter-cell-value-source": "Các mục này dựa trên dữ liệu cơ sở của chúng tôi và có thể không bao gồm tất cả các lĩnh vực."
 }

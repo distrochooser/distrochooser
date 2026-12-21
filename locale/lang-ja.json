@@ -388,5 +388,6 @@
     "rolling-update-interval-match": "このLinuxディストリビューションはローリングリリース方式を採用しています",
     "nixos-unstable-rolling-option-description": "「unstable」チャンネルを使用できます。そこではテスト済みのローリングリリース更新が提供されています。",
     "opensuse_tumbleweed-description": "Tumbleweed は、開発者やゲーミング向けに設計された openSUSE の派生版で、ローリングリリース更新モードを使用しています。",
-    "opensuse_leap-description": "Leapは、クラシックなポイントリリースモードを好むユーザー向けに設計されたopenSUSEのバリアントです。"
+    "opensuse_leap-description": "Leapは、クラシックなポイントリリースモードを好むユーザー向けに設計されたopenSUSEのバリアントです。",
+    "metafilter-cell-value-source": "エントリは当社のデータベースに基づいていますので、すべての領域をカバーしていない場合があります。"
 }

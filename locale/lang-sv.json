@@ -388,5 +388,6 @@
     "rolling-update-interval-match": "Linux-distributionen använder en rolling release-metod",
     "nixos-unstable-rolling-option-description": "Du kan använda 'unstable'-kanalen, som tillhandahåller testade rolling release-uppdateringar.",
     "opensuse_tumbleweed-description": "Tumbleweed är en openSUSE-variant designad för utvecklare och gaming, och den använder ett rolling release-uppdateringsläge.",
-    "opensuse_leap-description": "Leap är en openSUSE-variant som är utformad för användare som föredrar ett klassiskt point-release-läge."
+    "opensuse_leap-description": "Leap är en openSUSE-variant som är utformad för användare som föredrar ett klassiskt point-release-läge.",
+    "metafilter-cell-value-source": "Posterna är baserade på vår databas och kanske täcker inte alla områden."
 }

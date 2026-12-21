@@ -388,5 +388,6 @@
     "rolling-update-interval-match": "Dystrybucja Linuksa używa podejścia typu rolling release",
     "nixos-unstable-rolling-option-description": "Możesz używać kanału 'unstable', który dostarcza przetestowane aktualizacje rolling release.",
     "opensuse_tumbleweed-description": "Tumbleweed to wariant openSUSE zaprojektowany dla programistów i gier, który wykorzystuje tryb aktualizacji rolling release.",
-    "opensuse_leap-description": "Leap to wariant openSUSE zaprojektowany dla użytkowników, którzy wolą klasyczny tryb wydawniczy (point release)."
+    "opensuse_leap-description": "Leap to wariant openSUSE zaprojektowany dla użytkowników, którzy wolą klasyczny tryb wydawniczy (point release).",
+    "metafilter-cell-value-source": "Wpisy opierają się na danych w naszej bazie i mogą nie obejmować wszystkich obszarów."
 }

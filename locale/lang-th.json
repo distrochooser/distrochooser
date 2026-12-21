@@ -390,5 +390,6 @@
     "rolling-update-interval-match": "การแจกจ่าย Linux ใช้วิธีการปล่อยเวอร์ชันแบบ rolling release",
     "nixos-unstable-rolling-option-description": "คุณสามารถใช้ช่อง 'unstable' ซึ่งให้การอัปเดต rolling release ที่ผ่านการทดสอบแล้ว",
     "opensuse_tumbleweed-description": "Tumbleweed เป็นเวอร์ชันของ openSUSE ที่ออกแบบมาสำหรับนักพัฒนาและเกม ใช้โหมดอัปเดตแบบ rolling release",
-    "opensuse_leap-description": "Leap คือตัวแปรของ openSUSE ที่ออกแบบมาสำหรับผู้ใช้ที่ชื่นชอบโหมดการปล่อยเวอร์ชันแบบคลาสสิก"
+    "opensuse_leap-description": "Leap คือตัวแปรของ openSUSE ที่ออกแบบมาสำหรับผู้ใช้ที่ชื่นชอบโหมดการปล่อยเวอร์ชันแบบคลาสสิก",
+    "metafilter-cell-value-source": "รายการข้อมูลอ้างอิงจากฐานข้อมูลของเรา และอาจไม่ได้ครอบคลุมทุกพื้นที่"
 }

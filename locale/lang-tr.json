@@ -388,5 +388,6 @@
     "rolling-update-interval-match": "Linux dağıtımı rolling release yaklaşımını kullanıyor",
     "nixos-unstable-rolling-option-description": "Test edilmiş, rolling release güncellemeleri sağlayan 'unstable' kanalını kullanabilirsin.",
     "opensuse_tumbleweed-description": "Tumbleweed, geliştiriciler ve oyunlar için tasarlanmış, rolling release güncelleme modunu kullanan bir openSUSE varyantıdır.",
-    "opensuse_leap-description": "Leap, klasik noktasal sürüm moduunu tercih eden kullanıcılar için tasarlanmış bir openSUSE varyantıdır."
+    "opensuse_leap-description": "Leap, klasik noktasal sürüm moduunu tercih eden kullanıcılar için tasarlanmış bir openSUSE varyantıdır.",
+    "metafilter-cell-value-source": "Girdiler veritabanımızdaki girişlere dayanmaktadır ve tüm alanları kapsamayabilir."
 }

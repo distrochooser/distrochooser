@@ -388,5 +388,6 @@
     "rolling-update-interval-match": "該Linux發行版採用滾動發布模式",
     "nixos-unstable-rolling-option-description": "你可以使用「unstable」頻道，它提供經過測試的滾動更新。",
     "opensuse_tumbleweed-description": "Tumbleweed 是一個 openSUSE 的分支，專為開發者和遊戲玩家設計，並採用滾動發布更新模式。",
-    "opensuse_leap-description": "Leap 是一個 openSUSE 的變體，專為喜歡經典點發布模式的使用者設計。"
+    "opensuse_leap-description": "Leap 是一個 openSUSE 的變體，專為喜歡經典點發布模式的使用者設計。",
+    "metafilter-cell-value-source": "條目是根據我們的資料庫條目，可能不涵蓋所有領域。"
 }
