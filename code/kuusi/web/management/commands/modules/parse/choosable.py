@@ -32,10 +32,7 @@ def create_choosables(
     for catalogue_id, element in haystack.items():
 
         new_choosable = Choosable(
-            catalogue_id=catalogue_id,
-            name=get_or_default("name", element),
-            fg_color=get_or_default("fg_color", element),
-            bg_color=get_or_default("bg_color", element),
+            catalogue_id=catalogue_id, name=get_or_default("name", element)
         )
 
         existing_choosables = Choosable.objects.filter(catalogue_id=catalogue_id)
@@ -63,6 +60,7 @@ def create_choosables(
                 meta_name=meta["meta_name"].upper(),
                 meta_value=meta["meta_value"],
                 meta_sources=sources_str,
+                variants=meta["meta_variants"] if "meta_variants" in meta else None,
             )
             new_choosable_meta.save()
 

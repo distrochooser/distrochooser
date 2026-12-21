@@ -24,6 +24,8 @@ from datetime import datetime
 from dateutil.relativedelta import relativedelta
 from django.core.cache import cache
 from kuusi.settings import LONG_CACHE_TIMEOUT
+from django.template.defaultfilters import slugify
+from copy import deepcopy
 
 from django.apps import apps
 
@@ -40,8 +42,16 @@ class Choosable(models.Model):
         null=False, blank=False, max_length=120
     )  # the name will be used for results lists mostly
     description = models.CharField(null=True, blank=True, default=None, max_length=120)
-    bg_color = models.CharField(max_length=10, default=None, null=True)
-    fg_color = models.CharField(max_length=10, default=None, null=True)
+
+    virtual_variant: str | None = None
+
+    @property
+    def fg_color(self) -> str:
+        return self.meta[ChoosableMeta.MetaName.FG_COLOR].meta_value
+
+    @property
+    def bg_color(self) -> str:
+        return self.meta[ChoosableMeta.MetaName.BG_COLOR].meta_value
 
     def __str__(self) -> str:
         return f"{self.name}"
@@ -65,20 +75,60 @@ class Choosable(models.Model):
     @property
     def meta(self) -> Dict[str, any]:
         cache_key = f"choosable-{self.pk}-metas"
-        cached = cache.get(cache_key)
+        cached = False
+        if not self.virtual_variant:
+            cached = cache.get(cache_key)
         if cached:
             return cached
 
-        meta_objects = ChoosableMeta.objects.filter(meta_choosable=self).order_by(
-            "meta_name"
-        )
+        meta_objects = ChoosableMeta.objects.filter(
+            meta_choosable__id=self.pk
+        ).order_by("meta_name")
         result = {}
 
         meta_object: ChoosableMeta
         for meta_object in meta_objects:
-            result[meta_object.meta_name.upper()] = meta_object
-        cache.set(cache_key, result, LONG_CACHE_TIMEOUT)
+            if self.virtual_variant:
+                if (
+                    not meta_object.variants
+                    or self.virtual_variant in meta_object.variants
+                ):
+                    result[meta_object.meta_name.upper()] = meta_object
+            else:
+                result[meta_object.meta_name.upper()] = meta_object
+        if not self.virtual_variant:
+            cache.set(cache_key, result, LONG_CACHE_TIMEOUT)
         return result
+
+    @property
+    def variants(self) -> Dict[str, str]:
+        """
+        Get the variants of this choosable.
+        """
+        meta_objects = ChoosableMeta.objects.filter(
+            meta_choosable=self, meta_name=ChoosableMeta.MetaName.VARIANT
+        ).order_by("meta_name")
+        variants = {}
+        for meta in meta_objects:
+            if meta.meta_name == ChoosableMeta.MetaName.VARIANT:
+                raw_variants = meta.meta_value.split(",")
+                for variant in raw_variants:
+                    catalogue_id = slugify(variant)
+                    variants[catalogue_id] = variant
+        return variants
+
+    def derive_variants(self) -> List[Choosable]:
+        """
+        Create a list of choosables to use as variant based on this Choosable
+        """
+        variants = []
+        for key, value in self.variants.items():
+            copy = deepcopy(self)
+            copy.name = f"{self.name} {value}"
+            copy.virtual_variant = key
+            copy.catalogue_id = f"{copy.catalogue_id}_{key}"
+            variants.append(copy)
+        return variants
 
     def as_toml(self):
         result = ""
@@ -96,6 +146,8 @@ class ChoosableMeta(models.Model):
         blank=True,
         related_name="choosablemeta_choosable",
     )
+    # See ADR-0044
+    variants = models.CharField(null=True, blank=True, default=None)
 
     # TODO: Properly fix upper <> lowercase issue
     # TODO: Move this out of the ChooosableMeta itself ot make it more generic
@@ -106,7 +158,15 @@ class ChoosableMeta(models.Model):
         WEBSITE = "WEBSITE", _("WEBSITE")
         LANGUAGES = "LANGUAGES", _("LANGUAGES")
         ARCHS = "ARCHS", _("ARCHS")
+
+        # The update interval values are either
+        # -1: no schedule
+        # 0: Rolling
+        # Positive number: fraction of a year => 0.5 -> 6 month
         MAJOR_UPDATE_INTERVAL = "MAJOR_UPDATE_INTERVAL", _("MAJOR_UPDATE_INTERVAL")
+        VARIANT = "VARIANT", _("VARIANT")
+        BG_COLOR = "BG_COLOR", _("BG_COLOR")
+        FG_COLOR = "FG_COLOR", _("FG_COLOR")
 
     @property
     def meta_type(self) -> str:

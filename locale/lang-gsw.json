@@ -386,5 +386,7 @@
     "archs-do-not-match": "Din benötigte CPU-Architekturene werde vo däre Linux-Distribusion nid unterstützt.",
     "red-and-green-vision-deficiency": "red-green color vision deficiency",
     "rolling-update-interval-match": "Die Linux-Distribution verwende en Rolling-Release-Ansatz",
-    "nixos-unstable-rolling-option-description": "Du kana 'unstable' chasch verwende, wo gtesteti, rolling release Updates git."
+    "nixos-unstable-rolling-option-description": "Du kana 'unstable' chasch verwende, wo gtesteti, rolling release Updates git.",
+    "opensuse_tumbleweed-description": "Tumbleweed ni toleo la openSUSE lililoundwa kwa ajili ya watengenezaji na michezo, na linatumia mfumo wa sasisho wa rolling release.",
+    "opensuse_leap-description": "Leap isch en openSUSE-Variante, wo für Benutzer gmacht worde isch, wo en klassische Punkt-Release-Modus bevorzuge."
 }

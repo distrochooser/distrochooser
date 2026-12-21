@@ -386,5 +386,7 @@
     "archs-do-not-match": "As arquiteturas de CPU que você precisa não são suportadas por esta Distribuição Linux.",
     "red-and-green-vision-deficiency": "deficiência de visão de cores vermelho-verde",
     "rolling-update-interval-match": "A distribuição Linux utiliza uma abordagem de lançamento contínuo",
-    "nixos-unstable-rolling-option-description": "Você pode usar o canal 'unstable', que fornece atualizações rolling release testadas."
+    "nixos-unstable-rolling-option-description": "Você pode usar o canal 'unstable', que fornece atualizações rolling release testadas.",
+    "opensuse_tumbleweed-description": "Tumbleweed é uma variante do openSUSE feita para desenvolvedores e jogos, e usa um modo de atualização rolling release.",
+    "opensuse_leap-description": "Leap é um variante do openSUSE projetado para usuários que preferem um modo de lançamento pontual clássico."
 }

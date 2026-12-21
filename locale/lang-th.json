@@ -388,5 +388,7 @@
     "archs-do-not-match": "สถาปัตยกรรม CPU ที่คุณต้องการไม่ได้รับการสนับสนุนจาก Linux Distribution นี้",
     "red-and-green-vision-deficiency": "ภาวะตาบอดสีแดง-เขียว",
     "rolling-update-interval-match": "การแจกจ่าย Linux ใช้วิธีการปล่อยเวอร์ชันแบบ rolling release",
-    "nixos-unstable-rolling-option-description": "คุณสามารถใช้ช่อง 'unstable' ซึ่งให้การอัปเดต rolling release ที่ผ่านการทดสอบแล้ว"
+    "nixos-unstable-rolling-option-description": "คุณสามารถใช้ช่อง 'unstable' ซึ่งให้การอัปเดต rolling release ที่ผ่านการทดสอบแล้ว",
+    "opensuse_tumbleweed-description": "Tumbleweed เป็นเวอร์ชันของ openSUSE ที่ออกแบบมาสำหรับนักพัฒนาและเกม ใช้โหมดอัปเดตแบบ rolling release",
+    "opensuse_leap-description": "Leap คือตัวแปรของ openSUSE ที่ออกแบบมาสำหรับผู้ใช้ที่ชื่นชอบโหมดการปล่อยเวอร์ชันแบบคลาสสิก"
 }

@@ -386,5 +386,7 @@
     "archs-do-not-match": "所需的CPU架構不受此Linux發行版支援。",
     "red-and-green-vision-deficiency": "紅綠色盲",
     "rolling-update-interval-match": "該Linux發行版採用滾動發布模式",
-    "nixos-unstable-rolling-option-description": "你可以使用「unstable」頻道，它提供經過測試的滾動更新。"
+    "nixos-unstable-rolling-option-description": "你可以使用「unstable」頻道，它提供經過測試的滾動更新。",
+    "opensuse_tumbleweed-description": "Tumbleweed 是一個 openSUSE 的分支，專為開發者和遊戲玩家設計，並採用滾動發布更新模式。",
+    "opensuse_leap-description": "Leap 是一個 openSUSE 的變體，專為喜歡經典點發布模式的使用者設計。"
 }

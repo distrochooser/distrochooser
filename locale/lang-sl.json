@@ -386,5 +386,7 @@
     "archs-do-not-match": "Zahtevane CPU arhitekture ali pa kompatibilne z Linux distribucijo.",
     "red-and-green-vision-deficiency": "pomanjkanje barvnega vidnega mišljenja",
     "rolling-update-interval-match": "Linux distribucija uporablja pristop rolling release\"\"",
-    "nixos-unstable-rolling-option-description": "Lahkoči uporabiti kanal 'unstable', ki ponuja preizkušene posodobitve rolling release."
+    "nixos-unstable-rolling-option-description": "Lahkoči uporabiti kanal 'unstable', ki ponuja preizkušene posodobitve rolling release.",
+    "opensuse_tumbleweed-description": "Tumbleweed je varianta openSUSE, namenjena za programerje in igranje, in uporablja način posodbevanje \"rolling release\".",
+    "opensuse_leap-description": "Leap je openSUSE varianta, zasnovana za uporabnike, ki preferirajo klasičen način izdajanja točk. "
 }

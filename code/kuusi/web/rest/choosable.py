@@ -32,6 +32,7 @@ CHOOSABLE_SERIALIZER_BASE_FIELDS = (
     "bg_color",
     "fg_color",
     "meta",
+    "variants",
     "catalogue_id",
     "clicks_this_month",
 )

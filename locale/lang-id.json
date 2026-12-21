@@ -386,5 +386,7 @@
     "archs-do-not-match": "Arsitektur CPU yang kamu butuhkan tidak didukung oleh Distribusi Linux ini.",
     "red-and-green-vision-deficiency": "defisiensi penglihatan warna merah-hijau",
     "rolling-update-interval-match": "Distribusi Linux menggunakan pendekatan rilis bergulir",
-    "nixos-unstable-rolling-option-description": "Kamu bisa menggunakan saluran 'unstable', yang menyediakan pembaruan rolling release yang teruji."
+    "nixos-unstable-rolling-option-description": "Kamu bisa menggunakan saluran 'unstable', yang menyediakan pembaruan rolling release yang teruji.",
+    "opensuse_tumbleweed-description": "Tumbleweed adalah varian openSUSE yang dirancang untuk pengembang dan gaming, dan menggunakan mode pembaruan rolling release.",
+    "opensuse_leap-description": "Leap adalah varian openSUSE yang dirancang untuk pengguna yang lebih suka mode rilis titik klasik."
 }

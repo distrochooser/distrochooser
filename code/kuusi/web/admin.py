@@ -287,6 +287,11 @@ class ClickAdmin(admin.ModelAdmin):
     )
 
 
+class ChoosableMetaAdmin(admin.ModelAdmin):
+    list_display = ("meta_choosable", "variants", "meta_name", "meta_value")
+    list_filter = ["meta_choosable", "meta_name"]
+
+
 class MetaFilterValueAdmin(admin.ModelAdmin):
     list_display = ("session", "key", "value")
 
@@ -319,7 +324,7 @@ class GlossaryAdmin(admin.ModelAdmin):
         (TimeFrameRow, TimeFrameRowAdmin),
         (Choosable, ChoosableAdmin),
         (GivenFeedback, GivenFeedbackAdmin),
-        (ChoosableMeta,),
+        (ChoosableMeta, ChoosableMetaAdmin),
         (Page, PageAdmin),
         (SessionResult, SessionResultAdmin),
         (HTMLWidget,),

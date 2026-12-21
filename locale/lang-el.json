@@ -386,5 +386,7 @@
     "archs-do-not-match": "Οι απαιτούμενες αρχιτεκτονικές CPU δεν υποστηρίζονται από την Linux Κατανομή.",
     "red-and-green-vision-deficiency": "Δυσλειτουργία όρασης χρώματος κόκκινο-πράσινο",
     "rolling-update-interval-match": "Η διανομή Linux χρησιμοποιεί μια προσέγγιση rolling release",
-    "nixos-unstable-rolling-option-description": "Μπορείς να χρησιμοποιήσεις το κανάλι 'unstable', το οποίο παρέχει δοκιμασμένες ενημερώσεις rolling release."
+    "nixos-unstable-rolling-option-description": "Μπορείς να χρησιμοποιήσεις το κανάλι 'unstable', το οποίο παρέχει δοκιμασμένες ενημερώσεις rolling release.",
+    "opensuse_tumbleweed-description": "Το Tumbleweed είναι μια παραλλαγή του openSUSE που σχεδιάστηκε για developers και gaming και χρησιμοποιεί λειτουργία αναβάθμισης rolling release.",
+    "opensuse_leap-description": "Το Leap είναι μια παραλλαγή του openSUSE σχεδιασμένη για χρήστες που προτιμούν έναν κλασικό τρόπο εκδόσεων σημειακής απελευθέρωσης."
 }

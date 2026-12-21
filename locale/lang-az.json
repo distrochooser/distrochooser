@@ -386,5 +386,7 @@
     "archs-do-not-match": "Tal Linux dağıtrosu tələb olunan CPU arxitekturalarını dəstəkləmir.",
     "red-and-green-vision-deficiency": "Qırmızı-yaşıl rəng görmə qüsuru",
     "rolling-update-interval-match": "Linux dağıtımı yuvarlanan sürüm yaklaşımını kullanıyor",
-    "nixos-unstable-rolling-option-description": "Siz unstable\" kanalından istifadə edə bilərsiniz"
+    "nixos-unstable-rolling-option-description": "Siz unstable\" kanalından istifadə edə bilərsiniz",
+    "opensuse_tumbleweed-description": "Tumbleweed, developerlər və oyunlar üçün nəzərdə tutulmuş, rolling release yeniləmə rejimi istifadə edən bir openSUSE variantıdır.",
+    "opensuse_leap-description": "Leap, klassik bir nokta sürüm modunu tercih eden kullanıcılar için tasarlanmış bir openSUSE varyantıdır."
 }

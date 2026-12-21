@@ -386,5 +386,7 @@
     "archs-do-not-match": "Các kiến trúc CPU yêu cầu của bạn không được hỗ trợ bởi bản phân phối Linux này.",
     "red-and-green-vision-deficiency": "thiếu hụt thị lực màu đỏ-xanh lá",
     "rolling-update-interval-match": "Bản phân phối Linux sử dụng phương pháp phát hành liên tục",
-    "nixos-unstable-rolling-option-description": "Bạn có thể sử dụng kênh 'unstable', nơi cung cấp các bản cập nhật rolling release đã được kiểm tra."
+    "nixos-unstable-rolling-option-description": "Bạn có thể sử dụng kênh 'unstable', nơi cung cấp các bản cập nhật rolling release đã được kiểm tra.",
+    "opensuse_tumbleweed-description": "Tumbleweed là một biến thể của openSUSE được thiết kế cho nhà phát triển và gaming, và nó sử dụng chế độ cập nhật rolling release.",
+    "opensuse_leap-description": "Leap là một biến thể của openSUSE được thiết kế cho những người dùng thích chế độ phát hành điểm truyền thống."
 }
