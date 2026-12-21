@@ -167,13 +167,15 @@ class MetaFilterWidgetElement:
             description = "rolling-update-interval-match"
         else:
             is_match = meta_value >= value
-            context_argument = get_interval_string(meta_value, session.language_code)
+            context_argument = (
+                f"~{get_interval_string(meta_value, session.language_code)}"
+            )
 
         if is_match:
             result = FacetteAssignment(
                 catalogue_id=meta_name,
                 description=description,
-                context_argument=f"~{context_argument}",
+                context_argument=context_argument,
                 assignment_type=FacetteAssignment.AssignmentType.POSITIVE,
                 sources=sources,
             )
