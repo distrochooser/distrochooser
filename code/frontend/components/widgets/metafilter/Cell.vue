@@ -42,6 +42,7 @@ along with this program.  If not, see <http://www.gnu.org/licenses/>.
                 <LanguageTranslation :translation-key="id" />
             </label>
             <select class="form-select" :id="id" v-on:change="updateValue($event, type)">
+                <option value="">-</option>
                 <option v-for="(value, key) in arg" :key="key" :value="key"
                     :selected="formValue.indexOf(key.toString()) !== -1">
                     {{ translateSelectValue(value) }}
@@ -113,23 +114,24 @@ const updateValue = async (e: Event, type: MetaFilterType) => {
     const oldId = store.metaValues.filter(m => m.key == key).map(m => m.id)
     if (type == MetaFilterType.select || type == MetaFilterType.singleSelect) {
         let value = (e.target as HTMLSelectElement).selectedOptions
-
         if (value.length == 0) {
             formValue.value = []
             store.removeMetaFilterArg(oldId)
         } else {
             let metaFilterValues = []
             for (let i = 0; i < value.length; i++) {
-                metaFilterValues.push(value[i].value)
+                const filterValue = value[i].value
+                if (filterValue) {
+                    metaFilterValues.push(filterValue)
+                }
             }
-            formValue.value = metaFilterValues
-            store.updateMetaFilterArgs(key, metaFilterValues, store.currentPage.id)
+            if (metaFilterValues.length > 0) {
+                formValue.value = metaFilterValues
+                store.updateMetaFilterArgs(key, metaFilterValues, store.currentPage.id)
+            } else {
+                store.removeMetaFilterArg(oldId)
+            }
         }
-    }
-    else if (type === MetaFilterType.range) {
-        let value = el.value
-        currentValue.value = value
-        store.updateMetaFilterArgs(key, value, store.currentPage.id)
     }
     else {
         let value = getValue(el, type)
