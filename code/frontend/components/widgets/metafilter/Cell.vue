@@ -30,9 +30,9 @@ along with this program.  If not, see <http://www.gnu.org/licenses/>.
                 <LanguageTranslation :translation-key="id" />
             </label>
             <select class="form-select" multiple="true" :id="id" v-on:change="updateValue($event, type)">
-                <option v-for="(value, key) in arg" :key="key" :value="key"
+                <option v-for="key in argKeys" :key="key" :value="key"
                     :selected="formValue.indexOf(key.toString()) !== -1">
-                    {{ value }}
+                    {{ arg[key] }}
                 </option>
             </select>
         </div>
@@ -43,14 +43,14 @@ along with this program.  If not, see <http://www.gnu.org/licenses/>.
             </label>
             <select class="form-select" :id="id" v-on:change="updateValue($event, type)">
                 <option value="">-</option>
-                <option v-for="(value, key) in arg" :key="key" :value="key"
+                <option v-for="key in argKeys" :key="key" :value="key"
                     :selected="formValue.indexOf(key.toString()) !== -1">
-                    {{ translateSelectValue(value) }}
+                    {{ translateSelectValue(arg[key]) }}
                 </option>
             </select>
         </div>
 
-        <div v-else class=" form-check">
+        <div v-else class="form-check">
             <label class="form-check-label" :for="id" :class="{ 'fw-bold': storedFormValue }">
                 <LanguageTranslation :translation-key="id" />
             </label>
@@ -86,6 +86,14 @@ const argName: ComputedRef<string> = computed(() => props.cellString.split('.')[
 const arg = computed(() => props.widget.options[argName.value])
 const formValue = useState<string[]>(props.cellString, () => [])
 const storedFormValue = computed(() => store.metaValues.find(m => m.key == id.value)?.value)
+
+const sortFunction = (a: string, b: string) => {
+    const areNumbers = !isNaN(parseFloat(a)) && !isNaN(parseFloat(b))
+    console.log(a, b)
+    return a.localeCompare(b)
+}
+
+const argKeys = computed(() => Object.keys(arg.value).sort(sortFunction))
 
 const getValue = (el: HTMLInputElement, type: MetaFilterType): string => {
     if (el === null) {

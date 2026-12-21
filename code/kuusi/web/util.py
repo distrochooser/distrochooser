@@ -120,6 +120,7 @@ def get_language_codes() -> List[str]:
     got.sort()
     return got
 
+
 def get_meta_tags(language_code: str) -> Dict[str, any]:
     cache_key = f"meta-tags-{language_code}"
     cached = cache.get(cache_key)
