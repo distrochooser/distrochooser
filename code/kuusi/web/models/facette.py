@@ -151,6 +151,9 @@ class FacetteAssignment(models.Model):
     # to keep this simple & stupid, no new entity will be introduced.
     sources = models.CharField(null=True, blank=True, default=None, max_length=5000)
 
+    # See ADR-0044
+    variants = models.CharField(null=True, blank=True, default=None)
+
     @property
     def facettes_str(self) -> str:
         got = ""

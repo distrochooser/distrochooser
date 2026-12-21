@@ -151,10 +151,20 @@ class MetaFilterWidgetElement:
         if meta_name not in obj.meta:
             # TODO: NEUTRAL MATCH
             return None
+
         value_parsed = loads(raw_value.replace("'", '"'))[0]
         value = float(value_parsed)
 
         meta_value = float(obj.meta[meta_name].meta_value)
+
+        if meta_value < 0:
+            return FacetteAssignment(
+                catalogue_id=meta_name,
+                description="no-fixed-schedule-description",
+                assignment_type=(FacetteAssignment.AssignmentType.NEGATIVE),
+                sources=[],
+            )
+
         sources = obj.meta[meta_name].meta_sources
         unit = get_translation("major_update_interval_unit", session.language_code)
 
