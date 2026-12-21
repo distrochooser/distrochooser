@@ -14,7 +14,8 @@
 # You should have received a copy of the GNU Affero General Public License
 # along with this program.  If not, see <http://www.gnu.org/licenses/>.
 
-# 
+# Release / Fixed point releases
+
 [[meta]]
 choosable="ubuntu"
 meta_name = "major_update_interval"
@@ -23,13 +24,132 @@ meta_sources = [
     "https://endoflife.date/ubuntu"
 ]
 
+# We derive the half a year cycle to all 
+# Ubuntu derivates also
+
+[[meta]]
+choosable="kubuntu"
+meta_name = "major_update_interval"
+meta_value = "0.5"
+meta_sources = [
+    "https://endoflife.date/ubuntu"
+]
+
+[[meta]]
+choosable="ubuntumate"
+meta_name = "major_update_interval"
+meta_value = "0.5"
+meta_sources = [
+    "https://endoflife.date/ubuntu"
+]
+
+[[meta]]
+choosable="lubuntu"
+meta_name = "major_update_interval"
+meta_value = "0.5"
+meta_sources = [
+    "https://endoflife.date/ubuntu"
+]
+
+[[meta]]
+choosable="xubuntu"
+meta_name = "major_update_interval"
+meta_value = "0.5"
+meta_sources = [
+    "https://endoflife.date/ubuntu"
+]
+
+# 
+[[meta]]
+choosable="elementaryos"
+meta_name = "major_update_interval"
+meta_value = "0.5"
+meta_sources = [
+    "https://github.com/elementary/os/wiki/Release-Upgrades"
+]
+
+
+[[meta]]
+choosable="linuxmint"
+meta_name = "major_update_interval"
+meta_value = "1"
+meta_sources = [
+    "https://blog.linuxmint.com/?p=5086"
+]
+
 [[meta]]
 choosable="debian"
 meta_name = "major_update_interval"
-meta_value = "3"
+meta_value = "2"
 meta_sources = [
     "https://endoflife.date/debian"
 ]
+
+[[meta]]
+choosable="devuan"
+meta_name = "major_update_interval"
+meta_value = "2"
+meta_sources = [
+    "https://www.devuan.org/os/releases"
+]
+
+[[meta]]
+choosable="mxlinux"
+meta_name = "major_update_interval"
+meta_value = "2"
+meta_sources = [
+    "https://mxlinux.org/release-cycle/"
+]
+
+# RHEL and Rocky are bound here together
+# We will map this based on the 
+# ast three ELS releases of RHEL
+
+[[meta]]
+choosable="rocky"
+meta_name = "major_update_interval"
+meta_value = "3"
+meta_sources = [
+    "https://docs.rockylinux.org/10/releases/#timeline-and-terminology"
+]
+
+[[meta]]
+choosable="rhel"
+meta_name = "major_update_interval"
+meta_value = "3"
+meta_sources = [
+    "https://endoflife.date/rhel"
+]
+
+# Rough estimate for parrot
+[[meta]]
+choosable="parrot"
+meta_name = "major_update_interval"
+meta_value = "0.25"
+meta_sources = [
+    "https://www.parrotsec.org/blog/"
+]
+
+[[meta]]
+choosable="deepin"
+meta_name = "major_update_interval"
+meta_value = "0.25"
+meta_sources = [
+    "https://en.wikipedia.org/wiki/Deepin#cite_note-m-deepinleaderinterview-24"
+]
+
+[[meta]]
+choosable="zorinos"
+meta_name = "major_update_interval"
+meta_value = "0.5"
+meta_sources = [
+    "https://help.zorin.com/docs/system-software/when-will-the-next-version-be-released/"
+]
+
+
+
+
+# Tails is super frequent -> TODO: Make Rolling?
 
 [[meta]]
 choosable="tails"
@@ -40,6 +160,16 @@ meta_sources = [
 ]
 
 
+# Rolling releases
+
+[[meta]]
+choosable="gentoo"
+meta_name = "major_update_interval"
+meta_value = "0"
+meta_sources = [
+    "https://en.wikipedia.org/wiki/Gentoo_Linux"
+]
+
 [[meta]]
 choosable="arch"
 meta_name = "major_update_interval"
@@ -48,12 +178,51 @@ meta_sources = [
     "https://wiki.archlinux.org/title/Arch_Linux"
 ]
 
+[[meta]]
+choosable="artix"
+meta_name = "major_update_interval"
+meta_value = "0"
+meta_sources = [
+    "https://artixlinux.org/"
+]
 
 [[meta]]
-choosable="parrot"
+choosable="cachyos"
 meta_name = "major_update_interval"
-meta_value = "0.25"
+meta_value = "0"
 meta_sources = [
-    "https://www.parrotsec.org/blog/"
+    "https://en.wikipedia.org/wiki/CachyOS"
+]
+
+[[meta]]
+choosable="void"
+meta_name = "major_update_interval"
+meta_value = "0"
+meta_sources = [
+    "https://docs.voidlinux.org/"
+]
+
+[[meta]]
+choosable="manjaro"
+meta_name = "major_update_interval"
+meta_value = "0"
+meta_sources = [
+    "https://wiki.manjaro.org/index.php?title=Special:MyLanguage/The_Rolling_Release_Development_Model"
+]
+
+[[meta]]
+choosable="solus"
+meta_name = "major_update_interval"
+meta_value = "0"
+meta_sources = [
+    "https://help.getsol.us/docs/packaging/procedures/release-processes/"
+]
+
+[[meta]]
+choosable="pclinuxos"
+meta_name = "major_update_interval"
+meta_value = "0"
+meta_sources = [
+    "https://en.wikipedia.org/wiki/PCLinuxOS"
 ]
 

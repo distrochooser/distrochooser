@@ -144,30 +144,6 @@ sources = [
     "Bazzite;https://docs.bazzite.gg/Installing_and_Managing_Software/rpm-ostree/?h=rpm+os#using-rpm-ostree"
 ]
 
-
-
-
-[assignment.updates-fast-facette-prefer-fast]
-facettes = ["prefer-fast"]
-choosables = [
-    "arch",
-    "solus",
-    "manjaro",
-    "pclinuxos",
-    "Fedora",
-    "Gentoo",
-    "CruxLinux",
-    "void",
-    "artix",
-    "bazzite",
-    "nobara",
-    "cachyos"
-]
-how = "positive"
-
-
-
-
 [assignment.stable-updates-facette-prefer-stable]
 facettes = ["prefer-stable"]
 choosables = [
@@ -197,11 +173,6 @@ how = "positive"
 
 
 
-
-[assignment.debian-updates-slow-facette-prefer-fast]
-facettes = ["prefer-fast"]
-choosables = ["debian"]
-how = "negative"
 
 
 

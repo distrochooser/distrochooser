@@ -20,7 +20,7 @@
 [[meta]]
 choosable="nixos"
 meta_name = "major_update_interval"
-meta_value = "6"
+meta_value = "0.5"
 meta_sources = [
     "https://wiki.nixos.org/wiki/Channel_branches"
 ]
@@ -32,5 +32,5 @@ choosables = [
 ]
 how = "positive"
 sources = [
-    "nixos;https://wiki.nixos.org/wiki/Channel_branches#The_official_channels",
+    "nixos;https://wiki.nixos.org/wiki/Channel_branches#The_official_channels"
 ]
