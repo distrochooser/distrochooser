@@ -393,5 +393,8 @@
     "void-ai-usage-description": "Bidrag till Void Linux måste vara mänskligt skapade. Utvecklare anser att användning av AI för översättning är acceptabelt enligt policyn.",
     "asahi-ai-usage-description": "Asahi Linux förbjuder användning av AI i 'materiella bidrag'.",
     "ubuntu-ai-usage-description": "Utvecklarna planerar att integrera AI-funktioner i produkten. Dessutom listas AI-verktyg i deras bidragsgivardokumentation.",
-    "popos-ai-usage-description": "Pop!_OS:s bidragspolicy förbjuder bidrag baserade på LLM."
+    "popos-ai-usage-description": "Pop!_OS:s bidragspolicy förbjuder bidrag baserade på LLM.",
+    "installs-non-free-packages-default-description": "Installerar icke-fria komponenter som standard",
+    "nonfree-option-installer-level-description": "Du kan välja att installera icke-fri mjukvara (t.ex. grafikkortsdrivrutiner) under den initiala installationen.",
+    "nonfree-option-runtime-level-description": "Du kan välja att installera icke-fri programvara (t.ex. grafikkortdrivrutiner) efter den initiala installationen."
 }

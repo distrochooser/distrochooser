@@ -393,5 +393,8 @@
     "void-ai-usage-description": "Les contributions à Void Linux doivent être faites par des humains. L'utilisation de l'IA pour la traduction est considérée comme acceptable dans la politique par les développeurs.",
     "asahi-ai-usage-description": "Asahi Linux interdit l'utilisation de l'IA dans les 'contributions matérielles'.",
     "ubuntu-ai-usage-description": "Les développeurs prévoient d'intégrer des fonctionnalités d'IA au produit. De plus, il y a des outils d'IA répertoriés dans leur documentation des contributeurs.",
-    "popos-ai-usage-description": "La politique de contribution de Pop!_OS interdit les contributions basées sur les LLM."
+    "popos-ai-usage-description": "La politique de contribution de Pop!_OS interdit les contributions basées sur les LLM.",
+    "installs-non-free-packages-default-description": "Installe des composants non libres par défaut",
+    "nonfree-option-installer-level-description": "L'utilisateur peut choisir d'installer des logiciels non libres (par exemple, des pilotes de carte graphique) lors de l'installation initiale.",
+    "nonfree-option-runtime-level-description": "Tu peux choisir d'installer des logiciels non libres (par exemple, les pilotes graphiques) après l'installation de base."
 }

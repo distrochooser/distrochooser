@@ -393,5 +393,8 @@
     "void-ai-usage-description": "Void Linux'a yapılan katkılar insan yapımı olmalıdır. Geliştiriciler, politikada çeviri için yapay zeka kullanımını kabul edilebilir görüyor.",
     "asahi-ai-usage-description": "Asahi Linux, 'maddi katkılarda' yapay zeka kullanımını yasaklar.",
     "ubuntu-ai-usage-description": "Geliştiriciler ürüne yapay zeka (AI) özelliklerini entegre etmeyi planlıyor. Ayrıca, katkıda bulunanların belgelerinde AI araçları listelenmiştir.",
-    "popos-ai-usage-description": "Pop!_OS'un katkı politikası LLM tabanlı katkıları yasaklar."
+    "popos-ai-usage-description": "Pop!_OS'un katkı politikası LLM tabanlı katkıları yasaklar.",
+    "installs-non-free-packages-default-description": "Varsayılan olarak ücretsiz olmayan bileşenler kurar",
+    "nonfree-option-installer-level-description": "Kullanıcı, ilk kurulum sırasında serbest olmayan yazılımı (örneğin grafik kartı sürücüleri) yüklemeyi seçebilir.",
+    "nonfree-option-runtime-level-description": "İlk kurulumdan sonra ücretsiz olmayan yazılımı (örneğin grafik kartı sürücüleri) kurmayı seçebilirsin."
 }

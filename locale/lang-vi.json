@@ -393,5 +393,8 @@
     "void-ai-usage-description": "Các đóng góp cho Void Linux cần được tạo bởi con người. Các nhà phát triển coi việc sử dụng AI để dịch thuật là chấp nhận được trong chính sách.",
     "asahi-ai-usage-description": "Asahi Linux cấm sử dụng AI trong 'các đóng góp vật chất'.",
     "ubuntu-ai-usage-description": "Các nhà phát triển có kế hoạch tích hợp các tính năng AI vào sản phẩm. Ngoài ra, có các công cụ AI được liệt kê trong tài liệu của người đóng góp.",
-    "popos-ai-usage-description": "Chính sách đóng góp của Pop!_OS cấm các đóng góp dựa trên LLM."
+    "popos-ai-usage-description": "Chính sách đóng góp của Pop!_OS cấm các đóng góp dựa trên LLM.",
+    "installs-non-free-packages-default-description": "Cài đặt các thành phần không miễn phí theo mặc định",
+    "nonfree-option-installer-level-description": "Người dùng có thể chọn cài đặt phần mềm không miễn phí (ví dụ: trình điều khiển card đồ họa) trong quá trình cài đặt ban đầu.",
+    "nonfree-option-runtime-level-description": "Người dùng có thể chọn cài đặt phần mềm không miễn phí (ví dụ: trình điều khiển card đồ họa) sau khi thiết lập ban đầu."
 }

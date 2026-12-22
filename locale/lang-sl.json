@@ -393,5 +393,8 @@
     "void-ai-usage-description": "Pričasti v Void Linux morajo biti človek. Razvojniki sprejemajo uporabo umetne inteligence za prevod v politiki.",
     "asahi-ai-usage-description": "Asahi Linux zabraňa uporabe umetne inteligence pri 'materialnih prispevkih'.",
     "ubuntu-ai-usage-description": "Razvojniki namerajo integrirati funkcije umetne inteligence (AI) v produkt. Prav tako je v dokumentaciji prispevalcev navedena orodja AI.",
-    "popos-ai-usage-description": "Politika prispeva Pop!_OS zabraňa prispevkov"
+    "popos-ai-usage-description": "Politika prispeva Pop!_OS zabraňa prispevkov",
+    "installs-non-free-packages-default-description": "Strečirovuje nebrezno komponente po podlagi",
+    "nonfree-option-installer-level-description": "Uporabnik lahko med začetno namestitvijo izbere, ali želi namestiti ne-breznoberno programsko opremo (npr. gonilnike za grafična kartica).",
+    "nonfree-option-runtime-level-description": "Lahko izbrati namestiti ne-brezno opremo (npr. upravljalnike grafične kartice) po začetni nastavitvi."
 }

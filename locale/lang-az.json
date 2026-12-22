@@ -393,5 +393,8 @@
     "void-ai-usage-description": "Əlavələr Void Linux üçün insana xas olmalıdır. Tərcümə üçün süni zəka istifadəsi tərəfindən hazırlanmış qaydada qəbul edilir.",
     "asahi-ai-usage-description": "Asahi Linux-da 'maddi töhfələrlə' süni intellektin istifadə edilməsi qadağandır.",
     "ubuntu-ai-usage-description": "Dəvopermərlər məhsulə süni intellekt (AI) funksiyaları inteqrasiya etməyi planlaşdırırlar. Həmçinin, kontribyutor sənədlərində göstərilən AI alətləri mövcuddur.",
-    "popos-ai-usage-description": "Pop!_OS-inə töhfə etmə siyasəti LLM əsaslı töhfələri qadağan edir."
+    "popos-ai-usage-description": "Pop!_OS-inə töhfə etmə siyasəti LLM əsaslı töhfələri qadağan edir.",
+    "installs-non-free-packages-default-description": "Standart olara azad olmayan komponentlər quraşdırır",
+    "nonfree-option-installer-level-description": "İstifadəçi ilkin quraşdırma zamanı pulsuz olmayan proqram təminatını (məsələn, qrafik kart sürücüləri) quraşdırmaq üçün seçə bilər.",
+    "nonfree-option-runtime-level-description": "İstifadəçi ilkin qurulmadan sonra (məsələn, qrafik kart sürücüləri) azad olmayan proqram təminatını qura bilər."
 }

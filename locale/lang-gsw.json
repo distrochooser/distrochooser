@@ -393,5 +393,8 @@
     "void-ai-usage-description": "Bitzträge für Void Linux müend vom Mänsch gmacht wärde. D'Entwickler finded KI-Nutzig für Übersetzig i de Policy ok.",
     "asahi-ai-usage-description": "Asahi Linux verbietet d'Verwändig vo AI bi 'materielle Biiträg'.",
     "ubuntu-ai-usage-description": "D'Entwiikler plane, KI-Features i's Produkt z'integriere. Auuserdem stönd KI-Tools i'dr Contributor-Dokumentation.",
-    "popos-ai-usage-description": "Di Bidragspolize vo Pop!_OS verbietet LLM-basierti Biidrag."
+    "popos-ai-usage-description": "Di Bidragspolize vo Pop!_OS verbietet LLM-basierti Biidrag.",
+    "installs-non-free-packages-default-description": "Installiert mit Standardkomponente, wo nit-frei isch",
+    "nonfree-option-installer-level-description": "Du chasch bi de ersti iistelligi freii Software (z.B. Grafikkartetreiber) installiere.",
+    "nonfree-option-runtime-level-description": "Du chasch nach dr Initialiigs-Iirichtig no nöd-frei Software (z.B. Grafikkartedriver) installiere."
 }

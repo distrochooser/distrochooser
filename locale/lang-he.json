@@ -393,5 +393,8 @@
     "void-ai-usage-description": "התרומות ל-Void Linux צריכות להיות עשויות על ידי אדם. המפתחים רואים בכך קבלה את השימוש ב-AI לתרגום בהתאם למדיניות.",
     "asahi-ai-usage-description": "Asahi Linux אוסרת שימוש בבינה מלאכותית ב'תרומות חומריות'.",
     "ubuntu-ai-usage-description": "המפתחים מתכננים לשלב תכונות AI במוצר. בנוסף, מופיעים כלים של AI במסמכי התרומה שלהם.",
-    "popos-ai-usage-description": "מדיניות התרומה של Pop!_OS אוסרת תרומות מבוססות LLM."
+    "popos-ai-usage-description": "מדיניות התרומה של Pop!_OS אוסרת תרומות מבוססות LLM.",
+    "installs-non-free-packages-default-description": "מתקין רכיבים שאינם חופשיים כברירת מחדל",
+    "nonfree-option-installer-level-description": "המשתמש יכול לבחור להתקין תוכנות שאינן חופשיות (כגון דרייברים לכרטיס מסך) במהלך ההתקנה הראשונית.",
+    "nonfree-option-runtime-level-description": "אתה יכול לבחור להתקין תוכנה שאינה חופשית (לדוגמה: מנהלי התקנים של כרטיס מסך) לאחר ההגדרה הראשונית."
 }

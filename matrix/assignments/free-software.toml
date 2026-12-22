@@ -14,55 +14,113 @@
 # You should have received a copy of the GNU Affero General Public License
 # along with this program.  If not, see <http://www.gnu.org/licenses/>.
 
-[assignment.free-software-unfree-per-default-facette-license-open-source]
+# Open Source desired, but not available ->
+# Non-Free either packaged and/ or installed per default
+
+# Generic match for nonfree stuff installed, e. g. microcode/ firmware
+# deepin: https://bbs.deepin.org.cn/en/post/128094 old, therefore might be outdated
+[assignment.installs-non-free-packages-default]
 facettes = ["license-open-source"]
 choosables = [
     "ubuntu",
-    "mint",
-    "manjaro",
-    "pclinuxos",
-    "elementaryos",
-    "Xubuntu",
-    "Lubuntu",
-    "UbuntuMATE",
+    "lubuntu",
+    "kubuntu",
+    "xubuntu",
+    "ubuntumate",
     "popos",
     "bazzite",
     "nobara",
-    "cachyos"
+    "deepin",
+    "parrot",
+    "qubesos"
 ]
-how = "blocking"
+how = "negative"
+sources = [
+    "popos;https://system76.com/download-pop/",
+    "bazzite;https://bazzite.gg/",
+    "nobara;https://nobaraproject.org/",
+    "parrot;https://www.parrotsec.org/docs/mirrors/mirrors-list/#content-of-etcaptsourceslistdparrotlist",
+    "qubesos;https://doc.qubes-os.org/en/latest/introduction/faq.html#is-qubes-os-free-and-open-source-software"
+]
 
-[assignment.free-userselection-facette-license-open-source]
-facettes = ["license-open-source"]
-choosables = ["debian", "devuan", "arch", "rocky", "Gentoo", "artix", "parrot"]
-how = "positive"
-
-[assignment.enforces-free-facette-license-open-source]
-facettes = ["license-open-source"]
-choosables = ["Fedora"]
-how = "positive"
-
-[assignment.free-software-unfree-per-default-facette-proprietary-okay-when-working]
+[assignment.installs-non-free-packages-default-mirror]
+description = "installs-non-free-packages-default"
 facettes = ["proprietary-okay-when-working"]
 choosables = [
     "ubuntu",
-    "mint",
-    "manjaro",
-    "pclinuxos",
-    "ZorinOS",
-    "elementaryos",
-    "Xubuntu",
-    "Lubuntu",
-    "UbuntuMATE",
+    "lubuntu",
     "kubuntu",
+    "xubuntu",
+    "ubuntumate",
     "popos",
-    "deepin",
     "bazzite",
     "nobara",
-    "cachyos",
-    "mxlinux",
+    "deepin",
+    "parrot",
+    "qubesos"
 ]
 how = "positive"
 sources = [
-    "mxlinux;https://mxlinux.org/about-us/"
+    "popos;https://system76.com/download-pop/",
+    "bazzite;https://bazzite.gg/",
+    "nobara;https://nobaraproject.org/",
+    "parrot;https://www.parrotsec.org/docs/mirrors/mirrors-list/#content-of-etcaptsourceslistdparrotlist",
+    "qubesos;https://doc.qubes-os.org/en/latest/introduction/faq.html#is-qubes-os-free-and-open-source-software"
 ]
+
+# Open Source based on user choice OR   Non free is okay, if working
+# Basically Opt-in into proprietary drivers: Installer level
+# Basically Opt-in into proprietary drivers: Runtime level
+# AS these are "positive" from both views, its mapped as a common positive.
+
+[assignment.nonfree-option-installer-level]
+facettes = ["license-open-source", "proprietary-okay-when-working"]
+choosables = [
+    "mxlinux",
+    "manjaro",
+    "zorinos"
+]
+how = "positive"
+sources = [
+    "mint;https://linuxmint-installation-guide.readthedocs.io/en/latest/drivers.html",
+    "mint;https://linuxmint-installation-guide.readthedocs.io/en/latest/codecs.html",
+    "manjaro;https://wiki.manjaro.org/index.php?title=Manjaro_Settings_Manager",
+    "mxlinux;https://mxlinux.org/wiki/antix/help-amd-ati-and-nvidia-installers/",
+    "zorinos;https://help.zorin.com/docs/hardware/activate-nvidia-drivers/",
+]
+
+[assignment.nonfree-option-runtime-level]
+facettes = ["license-open-source", "proprietary-okay-when-working"]
+choosables = [
+    "mint",
+    "manjaro",
+    "mxlinux",
+    "zorinos"
+]
+how = "positive"
+sources = [
+    "mint;https://linuxmint-installation-guide.readthedocs.io/en/latest/drivers.html",
+    "mint;https://linuxmint-installation-guide.readthedocs.io/en/latest/codecs.html",
+    "manjaro;https://wiki.manjaro.org/index.php?title=Manjaro_Settings_Manager",
+    "mxlinux;https://mxlinux.org/wiki/antix/help-amd-ati-and-nvidia-installers/",
+    "zorinos;https://help.zorin.com/docs/hardware/activate-nvidia-drivers/"
+]
+
+# Distros requiring "manual" actions
+
+# Distros with a separate repo which contains non-free software
+
+# Debian main vs. non-free
+# Fedora free vs. RPMFusion
+# Arch free vs AUR
+# Artif free vs. AUR 
+# RHEL free +x
+# Rocky free +x
+# suse manual https://en.opensuse.org/SDB:NVIDIA_drivers
+
+# elementary requires manual install
+# cachy requires manual install 
+# asahi?
+# Solus https://en.wikipedia.org/wiki/Solus_(operating_system)#Software_availability
+
+

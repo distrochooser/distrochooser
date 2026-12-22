@@ -393,5 +393,8 @@
     "void-ai-usage-description": "對 Void Linux 的貢獻必須由人類完成。開發者在政策中認為使用人工智慧進行翻譯是可以接受的。",
     "asahi-ai-usage-description": "Asahi Linux 禁止在「物質貢獻」中使用人工智能。",
     "ubuntu-ai-usage-description": "開發人員計劃將AI功能整合到產品中。此外，還列出了其貢獻者文件中的AI工具。",
-    "popos-ai-usage-description": "Pop!_OS 的貢獻政策禁止基於 LLM 的貢獻。"
+    "popos-ai-usage-description": "Pop!_OS 的貢獻政策禁止基於 LLM 的貢獻。",
+    "installs-non-free-packages-default-description": "預設安裝非自由組件",
+    "nonfree-option-installer-level-description": "用戶可以在初始設定時選擇安裝非自由軟件（例如顯卡驅動程序）。",
+    "nonfree-option-runtime-level-description": "您可以在初始設定後選擇安裝非自由軟體（例如顯示卡驅動程式）。"
 }

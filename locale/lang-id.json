@@ -393,5 +393,8 @@
     "void-ai-usage-description": "Kontribusi untuk Void Linux harus buatan manusia. Penggunaan AI untuk terjemahan dianggap dapat diterima dalam kebijakan oleh pengembang.",
     "asahi-ai-usage-description": "Asahi Linux melarang penggunaan AI dalam 'kontribusi material'.",
     "ubuntu-ai-usage-description": "Para pengembang berencana mengintegrasikan fitur AI ke dalam produk. Ada juga alat AI yang terdaftar dalam dokumentasi kontributor mereka.",
-    "popos-ai-usage-description": "Kebijakan kontribusi Pop!_OS melarang kontribusi berbasis LLM."
+    "popos-ai-usage-description": "Kebijakan kontribusi Pop!_OS melarang kontribusi berbasis LLM.",
+    "installs-non-free-packages-default-description": "Menginstal komponen non-bebas secara default",
+    "nonfree-option-installer-level-description": "Pengguna bisa memilih untuk menginstal perangkat lunak non-free (misalnya, driver kartu grafis) selama penyiapan awal.",
+    "nonfree-option-runtime-level-description": "Pengguna dapat memilih untuk menginstal perangkat lunak non-bebas (misalnya driver kartu grafis) setelah pengaturan awal."
 }

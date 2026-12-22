@@ -393,5 +393,8 @@
     "void-ai-usage-description": "Wkład w Void Linux musi być wykonany przez człowieka. Użycie sztucznej inteligencji do tłumaczenia jest uznawane za akceptowalne w polityce przez deweloperów.",
     "asahi-ai-usage-description": "Asahi Linux zabrania używania AI w 'materialnych wkładach'.",
     "ubuntu-ai-usage-description": "Deweloperzy planują zintegrować funkcje AI w produkcie. Ponadto narzędzia AI wymienione są w ich dokumentacji dla kontrybutorów.",
-    "popos-ai-usage-description": "Polityka wkładu Pop!_OS zabrania wkładów opartych na LLM."
+    "popos-ai-usage-description": "Polityka wkładu Pop!_OS zabrania wkładów opartych na LLM.",
+    "installs-non-free-packages-default-description": "Domyślnie instaluje komponenty nie-wolne",
+    "nonfree-option-installer-level-description": "Użytkownik może wybrać zainstalowanie oprogramowania niewolnego (np. sterowników karty graficznej) podczas początkowej konfiguracji.",
+    "nonfree-option-runtime-level-description": "Możesz wybrać instalację nieotwartego oprogramowania (np. sterowników karty graficznej) po początkowej konfiguracji."
 }
