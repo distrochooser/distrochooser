@@ -19,6 +19,12 @@
 # this will be interpreted as a blocking issue which
 # cannot be overruled by other assignments
 
+# This mappings point to _direct_ AI usage.
+# Meaning, if Distribution A decides, not to use AI, it is a positive match
+# But there will be no inheritied mappings here, like when Distribution B uses parts of A
+
+# Choosables where AI is somehow part of the process
+
 [assignment.has-ai-policy]
 facettes = ["no-ai"]
 choosables = [
@@ -31,16 +37,15 @@ sources = [
     "deepin;https://www.theregister.com/2026/01/23/deepin_25010/",
 ]
 
-[assignment.has-no-ai-policy]
+[assignment.ubuntu-ai-usage]
 facettes = ["no-ai"]
 choosables = [
-    "gentoo",
-    "elementaryos"
+    "ubuntu"
 ]
-how = "positive"
+how = "blocking"
 sources = [
-    "gentoo;https://wiki.gentoo.org/wiki/Project:Council/AI_policy",
-    "elementaryos;https://docs.elementary.io/contributor-guide/development/generative-ai-policy"
+    "ubuntu;https://ubuntu.com/os/docs/latest/contributing/ai-tools-in-this-project/",
+    "ubuntu;https://discourse.ubuntu.com/t/the-future-of-ai-in-ubuntu/81130"
 ]
 
 # The debian project decided on a resolution for responsible AI usage.
@@ -56,6 +61,20 @@ choosables = [
 how = "negative"
 sources = [
     "debian;https://www.debian.org/vote/2026/vote_002"
+]
+
+# Choosables forbidding AI usage
+
+[assignment.has-no-ai-policy]
+facettes = ["no-ai"]
+choosables = [
+    "gentoo",
+    "elementaryos"
+]
+how = "positive"
+sources = [
+    "gentoo;https://wiki.gentoo.org/wiki/Project:Council/AI_policy",
+    "elementaryos;https://docs.elementary.io/contributor-guide/development/generative-ai-policy"
 ]
 
 # Void has a AI policy stating "All contributions are expected to be made by humans."
@@ -80,15 +99,5 @@ sources = [
     "asahi;https://asahilinux.org/llm-policy/"
 ]
 
-[assignment.ubuntu-ai-usage]
-facettes = ["no-ai"]
-choosables = [
-    "ubuntu"
-]
-how = "negative"
-sources = [
-    "ubuntu;https://ubuntu.com/os/docs/latest/contributing/ai-tools-in-this-project/",
-    "ubuntu;https://discourse.ubuntu.com/t/the-future-of-ai-in-ubuntu/81130"
-]
 
 
