@@ -76,7 +76,7 @@ export default defineNuxtConfig({
   runtimeConfig: {
     public: {
       basePath: apiBasePath(),
-      botsEmail: "bots@distrochooser.de"
+      botsEmail: "stopscrapinggithub@distrochooser.de"
     }
   },
   vite: {
