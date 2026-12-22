@@ -24,6 +24,7 @@ from django.core.cache import cache
 from django.db.models.manager import BaseManager
 from web.util import get_interval_string, get_translation
 from datetime import timedelta
+from django.core.validators import MaxValueValidator, MinValueValidator
 
 
 class MetaFilterWidgetElement:
@@ -313,6 +314,11 @@ class MetaFilterValue(models.Model):
         null=True,
         related_name="meta_filter_value_page",
     )
+    weight = models.IntegerField(
+        default=0, validators=[MaxValueValidator(2), MinValueValidator(-2)]
+    )
+    # See ADR-0035
+    negative_handling_active = models.BooleanField(default=False)
 
     def __str__(self) -> str:
         return f"{self.key}: {self.value}"

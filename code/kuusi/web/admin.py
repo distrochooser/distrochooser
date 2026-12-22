@@ -293,7 +293,7 @@ class ChoosableMetaAdmin(admin.ModelAdmin):
 
 
 class MetaFilterValueAdmin(admin.ModelAdmin):
-    list_display = ("session", "key", "value")
+    list_display = ("session", "key", "value", "weight", "negative_handling_active")
 
 
 class GivenFeedbackAdmin(admin.ModelAdmin):
