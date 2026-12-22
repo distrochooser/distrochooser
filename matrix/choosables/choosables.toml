@@ -1370,8 +1370,16 @@ meta_value = "en"
 
 [choosable.slackware]
 name = "Slackware"
-bg_color = "white"
-fg_color = "black"
+
+[[meta]]
+choosable="slackware"
+meta_name = "bg_color"
+meta_value = "white"
+
+[[meta]]
+choosable="slackware"
+meta_name = "fg_color"
+meta_value = "black"
 
 # http://www.slackware.com/info/
 [[meta]]
