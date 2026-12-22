@@ -57,3 +57,15 @@ how = "negative"
 sources = [
     "Debian;https://www.debian.org/vote/2026/vote_002"
 ]
+
+# Void has a AI policy stating "All contributions are expected to be made by humans."
+# Even as they allow translation by AI, I will map this as a positive "no AI" hit.
+[assignment.void-ai-usage]
+facettes = ["no-ai"]
+choosables = [
+    "void"
+]
+how = "positive"
+sources = [
+    "void;https://github.com/void-linux/.github/blob/master/CONTRIBUTING.md#ai-usage"
+]

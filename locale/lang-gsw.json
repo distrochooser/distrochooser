@@ -389,5 +389,6 @@
     "nixos-unstable-rolling-option-description": "Du kana 'unstable' chasch verwende, wo gtesteti, rolling release Updates git.",
     "opensuse_tumbleweed-description": "Tumbleweed ni toleo la openSUSE lililoundwa kwa ajili ya watengenezaji na michezo, na linatumia mfumo wa sasisho wa rolling release.",
     "opensuse_leap-description": "Leap isch en openSUSE-Variante, wo für Benutzer gmacht worde isch, wo en klassische Punkt-Release-Modus bevorzuge.",
-    "metafilter-cell-value-source": "Die Iiträge sind uf eusere Databän iiigbaseiert und decket nid unbedingt alli Bereich ab."
+    "metafilter-cell-value-source": "Die Iiträge sind uf eusere Databän iiigbaseiert und decket nid unbedingt alli Bereich ab.",
+    "void-ai-usage-description": "Bitzträge für Void Linux müend vom Mänsch gmacht wärde. D'Entwickler finded KI-Nutzig für Übersetzig i de Policy ok."
 }

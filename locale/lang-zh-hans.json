@@ -389,5 +389,6 @@
     "nixos-unstable-rolling-option-description": "你可以使用“unstable”频道，它提供经过测试的滚动更新。",
     "opensuse_tumbleweed-description": "Tumbleweed 是一个 openSUSE 的分支，专为开发者和游戏玩家设计，并采用滚动发布更新模式。",
     "opensuse_leap-description": "Leap 是一个 openSUSE 的变体，专为喜欢经典点发布模式的用户设计。",
-    "metafilter-cell-value-source": "条目基于我们的数据库条目，可能不涵盖所有领域。"
+    "metafilter-cell-value-source": "条目基于我们的数据库条目，可能不涵盖所有领域。",
+    "void-ai-usage-description": "对 Void Linux 的贡献必须由人类完成。开发者在政策中认为使用人工智能进行翻译是可以接受的。"
 }

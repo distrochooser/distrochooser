@@ -389,5 +389,6 @@
     "nixos-unstable-rolling-option-description": "Możesz używać kanału 'unstable', który dostarcza przetestowane aktualizacje rolling release.",
     "opensuse_tumbleweed-description": "Tumbleweed to wariant openSUSE zaprojektowany dla programistów i gier, który wykorzystuje tryb aktualizacji rolling release.",
     "opensuse_leap-description": "Leap to wariant openSUSE zaprojektowany dla użytkowników, którzy wolą klasyczny tryb wydawniczy (point release).",
-    "metafilter-cell-value-source": "Wpisy opierają się na danych w naszej bazie i mogą nie obejmować wszystkich obszarów."
+    "metafilter-cell-value-source": "Wpisy opierają się na danych w naszej bazie i mogą nie obejmować wszystkich obszarów.",
+    "void-ai-usage-description": "Wkład w Void Linux musi być wykonany przez człowieka. Użycie sztucznej inteligencji do tłumaczenia jest uznawane za akceptowalne w polityce przez deweloperów."
 }
