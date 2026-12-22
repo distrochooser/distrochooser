@@ -26,3 +26,4 @@ pycountry==26.2.16
 tqdm==4.70.1
 user-agents==2.2.0
 ijson==3.6.0
+tld==0.13.2

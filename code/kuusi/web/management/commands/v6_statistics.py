@@ -50,15 +50,24 @@ class Command(BaseCommand):
         parser.add_argument("--csv", action="store_true", default=False)
         parser.add_argument("--crawler_csv", action="store_true", default=False)
         parser.add_argument("--os_csv", action="store_true", default=False)
+
+        # Backlinks options
         parser.add_argument("--backlinks_csv", action="store_true", default=False)
         parser.add_argument(
             "--unique_backlinks_csv", action="store_true", default=False
         )
+        parser.add_argument("--base_url", type=str, nargs="?")
+
         parser.add_argument("--lang_csv", action="store_true", default=False)
         parser.add_argument("--browser_csv", action="store_true", default=False)
+
         parser.add_argument("--only_ack", action="store_true", default=False)
         parser.add_argument("--omit_threshold", action="store_true", default=False)
+
+        # days only
         parser.add_argument("--days", action="store_true", default=False)
+
+        parser.add_argument("--only_referrer", action="store_true", default=False)
 
     def generate_csv(self):
         frames = TimeFrame.objects.filter(
@@ -83,6 +92,7 @@ class Command(BaseCommand):
         row_type: TimeFrame.TimeFrameType,
         only_ack: bool = False,
         threshold: bool = True,
+        base_url: str = "distrochooser.de",
     ) -> str:
         frames = TimeFrame.objects.filter(
             time_frame_type=TimeFrame.TimeFrameType.MONTH
@@ -125,7 +135,7 @@ class Command(BaseCommand):
 
                         if "android-app://" in key:
                             key = "Android apps"
-                        elif "distrochooser.de" in key:
+                        elif base_url in key:
                             key = "Self refer"  # TODO: make a configuration
                         else:
                             if not key.startswith("http"):
@@ -214,10 +224,13 @@ class Command(BaseCommand):
     def generate_os_csv(self, only_ack: bool):
         print(self.row_key_csv(TimeFrameRow.TimeFrameRowType.OS, only_ack))
 
-    def generate_backlinks_csv(self, only_ack: bool, threshold: bool):
+    def generate_backlinks_csv(self, only_ack: bool, threshold: bool, base_url: str):
         print(
             self.row_key_csv(
-                TimeFrameRow.TimeFrameRowType.REFERRER, only_ack, not threshold
+                TimeFrameRow.TimeFrameRowType.REFERRER,
+                only_ack,
+                not threshold,
+                base_url,
             )
         )
 
@@ -236,25 +249,44 @@ class Command(BaseCommand):
 
         print(content)
 
-    def generate_days(self):
+    def generate_days(self, only_ack: bool, only_referrer: bool, base_url: string):
         sessions = Session.objects.all().order_by("started")
         packages = {}
         for session in tqdm(sessions):
-            year = session.started.year
-            if year not in packages:
-                packages[year] = {}
-                for i in range(1, 367):
-                    packages[year][i] = 0
+            ack_requirement = only_ack and session.is_ack or not only_ack
+            referrer_requirement = (
+                not only_referrer
+                or only_referrer
+                and session.referrer
+                and base_url not in session.referrer
+            )
+            if ack_requirement and referrer_requirement:
+                year = session.started.year
+                month = session.started.month
+                day = session.started.day
 
-            day_number = session.started.date().timetuple().tm_yday
-            packages[year][day_number] += 1
+                if year not in packages:
+                    packages[year] = {}
+                    for i in range(1, 13):
+                        packages[year][i] = {}
+
+                if day not in packages[year][month]:
+                    packages[year][month][day] = []
+
+                if (
+                    not referrer_requirement
+                    or referrer_requirement
+                    and session.referrer not in packages[year][month][day]
+                ):
+                    packages[year][month][day].append(session.referrer)
 
         content = ""
-        for year, days in packages.items():
-            content += f"{year};"
-            for day in days:
-                content += f"{days[day]};"
-            content += "\n"
+        for year, months in packages.items():
+            for month, days in months.items():
+                content += f"{year};"
+                for day in days:
+                    content += f"{len(days[day])};"
+                content += "\n"
         print(content)
 
     def update_public_stats(self):
@@ -271,7 +303,9 @@ class Command(BaseCommand):
             self.generate_crawler_csv(options["omit_threshold"])
             return
         if options["days"]:
-            self.generate_days()
+            self.generate_days(
+                options["only_ack"], options["only_referrer"], options["base_url"]
+            )
             return
 
         if options["os_csv"]:
@@ -281,7 +315,9 @@ class Command(BaseCommand):
             self.generate_lang_csv(options["only_ack"])
             return
         if options["backlinks_csv"]:
-            self.generate_backlinks_csv(options["only_ack"], options["omit_threshold"])
+            self.generate_backlinks_csv(
+                options["only_ack"], options["omit_threshold"], options["base_url"]
+            )
             return
         if options["unique_backlinks_csv"]:
             self.generate_unique_backlinks_csv(options["only_ack"])
