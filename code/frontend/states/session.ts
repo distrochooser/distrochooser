@@ -122,13 +122,16 @@ export const useSessionStore = defineStore('websiteStore', {
             })
             this.getMetaValues()
         },
-        async updateMetaFilterArgs(key: string, value: any, page) {
+        async updateMetaFilterArgs(key: string, value: any[], page, isImportant: boolean, negativeHandlingActive: boolean) {
+            let valueString = value.join(",")
             await this.sessionApi.sessionMetafiltervalueCreate({
                 sessionPk: this.session.resultId,
                 metaFilterValue: {
                     key: key,
-                    value: value,
-                    page: page
+                    value: valueString,
+                    page: page,
+                    weight: isImportant ? 2 : 0,
+                    negativeHandlingActive: negativeHandlingActive
                 }
             })
             this.getMetaValues()
