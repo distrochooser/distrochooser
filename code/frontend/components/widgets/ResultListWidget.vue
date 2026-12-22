@@ -84,6 +84,8 @@ const store = useSessionStore();
 
 const orderedChoosables = computed(() => props.widget.choosables.sort(
   (a, b) => b.rank - a.rank
+).filter(
+  c => store.mustHaveAnyMatch ? c.assignments.length > 0 : true /* TODO: Might become an UI element, but currently it is just a silent filter */
 ).filter(c => store.mustHavePositiveMatch ? c.assignments.filter(a => a.assignmentType === AssignmentTypeEnum.Positive).length > 0 : true))
 
 const filterHidesChoosables = computed(() => store.mustHavePositiveMatch && props.widget.choosables.length !== orderedChoosables.value.length)

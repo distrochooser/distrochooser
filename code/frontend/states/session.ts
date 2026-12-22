@@ -43,6 +43,7 @@ interface SessionState {
     givenFeedback: String;
     isGivenFeedbackBug: boolean;
     isDarkMode: boolean;
+    mustHaveAnyMatch: boolean;
     mustHavePositiveMatch: boolean;
     showImportanceOptions: boolean;
     darkModeControlledByUser: boolean;
@@ -77,6 +78,7 @@ export const useSessionStore = defineStore('websiteStore', {
         givenFeedback: null,
         isGivenFeedbackBug: false,
         isDarkMode: false,
+        mustHaveAnyMatch: true,
         mustHavePositiveMatch: true,
         darkModeControlledByUser: false,
         previousVersionResultId: null,
