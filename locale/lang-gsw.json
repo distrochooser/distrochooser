@@ -391,5 +391,6 @@
     "opensuse_leap-description": "Leap isch en openSUSE-Variante, wo für Benutzer gmacht worde isch, wo en klassische Punkt-Release-Modus bevorzuge.",
     "metafilter-cell-value-source": "Die Iiträge sind uf eusere Databän iiigbaseiert und decket nid unbedingt alli Bereich ab.",
     "void-ai-usage-description": "Bitzträge für Void Linux müend vom Mänsch gmacht wärde. D'Entwickler finded KI-Nutzig für Übersetzig i de Policy ok.",
-    "asahi-ai-usage-description": "Asahi Linux verbietet d'Verwändig vo AI bi 'materielle Biiträg'."
+    "asahi-ai-usage-description": "Asahi Linux verbietet d'Verwändig vo AI bi 'materielle Biiträg'.",
+    "ubuntu-ai-usage-description": "D'Entwiikler plane, KI-Features i's Produkt z'integriere. Auuserdem stönd KI-Tools i'dr Contributor-Dokumentation."
 }

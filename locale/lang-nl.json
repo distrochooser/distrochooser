@@ -391,5 +391,6 @@
     "opensuse_leap-description": "Leap is een openSUSE-variant ontworpen voor gebruikers die de voorkeur geven aan een klassieke point-release-modus.",
     "metafilter-cell-value-source": "De vermeldingen zijn gebaseerd op onze database en dekken mogelijk niet alle gebieden.",
     "void-ai-usage-description": "Bijdragen aan Void Linux moeten door mensen worden gemaakt. Ontwikkelaars beschouwen het gebruik van AI voor vertaling als geaccepteerd in het beleid.",
-    "asahi-ai-usage-description": "Asahi Linux verbiedt het gebruik van AI bij 'materiële bijdragen'."
+    "asahi-ai-usage-description": "Asahi Linux verbiedt het gebruik van AI bij 'materiële bijdragen'.",
+    "ubuntu-ai-usage-description": "De ontwikkelaars plannen AI-functies in het product te integreren. Ook staan AI-tools vermeld in hun bijdragersdocumentatie."
 }

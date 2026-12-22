@@ -22,24 +22,24 @@
 [assignment.has-ai-policy]
 facettes = ["no-ai"]
 choosables = [
-    "Fedora",
-    "Deepin"
+    "fedora",
+    "deepin"
 ]
 how = "blocking"
 sources = [
-    "Fedora;https://docs.fedoraproject.org/en-US/council/policy/ai-contribution-policy/",
-    "Deepin;https://www.theregister.com/2026/01/23/deepin_25010/",
+    "fedora;https://docs.fedoraproject.org/en-US/council/policy/ai-contribution-policy/",
+    "deepin;https://www.theregister.com/2026/01/23/deepin_25010/",
 ]
 
 [assignment.has-no-ai-policy]
 facettes = ["no-ai"]
 choosables = [
-    "Gentoo",
+    "gentoo",
     "elementaryos"
 ]
 how = "positive"
 sources = [
-    "Gentoo;https://wiki.gentoo.org/wiki/Project:Council/AI_policy",
+    "gentoo;https://wiki.gentoo.org/wiki/Project:Council/AI_policy",
     "elementaryos;https://docs.elementary.io/contributor-guide/development/generative-ai-policy"
 ]
 
@@ -51,11 +51,11 @@ sources = [
 [assignment.debian-ai-usage]
 facettes = ["no-ai"]
 choosables = [
-    "Debian"
+    "debian"
 ]
 how = "negative"
 sources = [
-    "Debian;https://www.debian.org/vote/2026/vote_002"
+    "debian;https://www.debian.org/vote/2026/vote_002"
 ]
 
 # Void has a AI policy stating "All contributions are expected to be made by humans."
@@ -79,4 +79,16 @@ how = "positive"
 sources = [
     "asahi;https://asahilinux.org/llm-policy/"
 ]
+
+[assignment.ubuntu-ai-usage]
+facettes = ["no-ai"]
+choosables = [
+    "ubuntu"
+]
+how = "negative"
+sources = [
+    "ubuntu;https://ubuntu.com/os/docs/latest/contributing/ai-tools-in-this-project/",
+    "ubuntu;https://discourse.ubuntu.com/t/the-future-of-ai-in-ubuntu/81130"
+]
+
 

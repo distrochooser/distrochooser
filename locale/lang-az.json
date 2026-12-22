@@ -391,5 +391,6 @@
     "opensuse_leap-description": "Leap, klassik bir nokta sürüm modunu tercih eden kullanıcılar için tasarlanmış bir openSUSE varyantıdır.",
     "metafilter-cell-value-source": "Qeydlər bazamızdakı məlumatlara əsaslanır və bütün sahələri əhatə etməyə bilər.",
     "void-ai-usage-description": "Əlavələr Void Linux üçün insana xas olmalıdır. Tərcümə üçün süni zəka istifadəsi tərəfindən hazırlanmış qaydada qəbul edilir.",
-    "asahi-ai-usage-description": "Asahi Linux-da 'maddi töhfələrlə' süni intellektin istifadə edilməsi qadağandır."
+    "asahi-ai-usage-description": "Asahi Linux-da 'maddi töhfələrlə' süni intellektin istifadə edilməsi qadağandır.",
+    "ubuntu-ai-usage-description": "Dəvopermərlər məhsulə süni intellekt (AI) funksiyaları inteqrasiya etməyi planlaşdırırlar. Həmçinin, kontribyutor sənədlərində göstərilən AI alətləri mövcuddur."
 }

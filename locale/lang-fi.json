@@ -391,5 +391,6 @@
     "opensuse_leap-description": "Leap on openSUSE-variantti, joka on suunniteltu käyttäjille, jotka suosivat klassista point-release-tilaa.",
     "metafilter-cell-value-source": "Tietueet perustuvat tietokantameihin eivätkä välttämättä kataa kaikkia alueita.",
     "void-ai-usage-description": "Void Linuxiin panokset on oltava ihmisten tekemiä. Kehittäjät pitävät kääntämisessä tekoälyn käyttöä hyväksyttävänä politiikassa.",
-    "asahi-ai-usage-description": "Asahi Linux kieltää tekoälyn käytön 'materiaalisissa panoksissa'."
+    "asahi-ai-usage-description": "Asahi Linux kieltää tekoälyn käytön 'materiaalisissa panoksissa'.",
+    "ubuntu-ai-usage-description": "Kehittäjät aikoo integroida tekoälyominaisuuksia tuotteeseen. Myös lisättyä AI-työkaluja on heidän yhteisödokumentaatiossaan."
 }
