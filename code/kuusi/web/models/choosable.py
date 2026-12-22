@@ -26,7 +26,7 @@ from django.core.cache import cache
 from kuusi.settings import LONG_CACHE_TIMEOUT
 from django.template.defaultfilters import slugify
 from copy import deepcopy
-
+from django.utils import timezone
 from django.apps import apps
 
 
@@ -62,7 +62,7 @@ class Choosable(models.Model):
 
     @property
     def clicks_this_month(self) -> int:
-        now = datetime.now()
+        now = timezone.now()
         start_date = now.replace(day=1, hour=0, minute=0, second=0, year=now.year)
 
         clicks = (
