@@ -59,6 +59,10 @@ choosables = [
     "deepin",
     "bazzite",
     "nobara",
-    "cachyos"
+    "cachyos",
+    "mxlinux",
 ]
 how = "positive"
+sources = [
+    "mxlinux;https://mxlinux.org/about-us/"
+]
