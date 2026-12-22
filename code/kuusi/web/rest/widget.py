@@ -18,7 +18,7 @@ along with this program.  If not, see <http://www.gnu.org/licenses/>.
 
 from collections import OrderedDict
 from json import loads
-from typing import Any, Dict, List
+from typing import Any, Dict, List, Tuple
 import pycountry
 from django.core.cache import cache
 from django.utils import timezone
@@ -285,7 +285,7 @@ class RankedChoosableSerializer(ChoosableSerializer):
             else 999999999
         )
 
-    def get_negative_handling_active(self, obj: Choosable) -> list[int]:
+    def get_negative_handling_active(self, obj: Choosable) -> list[str]:
         return (
             self.context["negative_handling_active"][obj.catalogue_id]
             if obj.catalogue_id in self.context["score_map"]
@@ -430,27 +430,41 @@ class ResultListWidgetSerializer(WidgetSerializer):
                                     copied_assignment
                                 )
                                 negative_handling_active[choosable.catalogue_id].append(
-                                    copied_assignment.pk
+                                    copied_assignment.catalogue_id
                                 )
                             else:
                                 assignments_results[choosable.catalogue_id].append(
                                     assignment
                                 )
 
-                            assignments_weight_map[assignment.pk] = (
+                            assignments_weight_map[assignment.catalogue_id] = (
                                 selection_weight_value
                             )
 
             # Step 2: Get Assignments from given Meta filters
             if has_meta_values:
                 for meta_filter_widget in meta_filter_widgets:
-                    meta_results = meta_filter_widget.get_assignments_for_meta_values(
-                        stored_meta_filter_values,
-                        choosable,
-                        assignments_results,
-                        session,
+                    meta_results, meta_negative_handling_active = (
+                        meta_filter_widget.get_assignments_for_meta_values(
+                            stored_meta_filter_values,
+                            choosable,
+                            assignments_results,
+                            session,
+                        )
                     )
                     if meta_results is not None:
+                        # make sure that these virtual assignments also feature weight and negative handling
+                        weight = WEIGHT_MAP[meta_results.weight]
+                        assignments_weight_map[meta_results.catalogue_id] = weight
+
+                        if meta_negative_handling_active:
+                            negative_handling_active[choosable.catalogue_id].append(
+                                meta_results.catalogue_id
+                            )
+
+                        # The assignment is already maede blocking by get_assignments_for_meta_values earlier
+                        # As that function has the MetaFilterValue present
+
                         assignments_results[choosable.catalogue_id].append(meta_results)
 
             # Step 3: Calculate final scores
