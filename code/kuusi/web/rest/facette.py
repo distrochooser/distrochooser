@@ -332,8 +332,11 @@ class FacetteAssignmentSerializer(serializers.ModelSerializer):
 
     def get_weight(self, obj: FacetteAssignment) -> int:
         weight_value = None
-        if "weight_map" in self.context and obj.pk in self.context["weight_map"]:
-            weight_value = self.context["weight_map"][obj.pk]
+        if (
+            "weight_map" in self.context
+            and obj.catalogue_id in self.context["weight_map"]
+        ):
+            weight_value = self.context["weight_map"][obj.catalogue_id]
         # If ta given assignment does not feature a weight map, return just
         if weight_value is None:
             weight_value = 1
