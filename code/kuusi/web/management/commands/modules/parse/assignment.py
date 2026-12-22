@@ -39,7 +39,11 @@ def create_assignments(
             sources_str = sources_str.strip(",")
         new_assignment = FacetteAssignment(
             catalogue_id=element,
-            description=f"{element}-description",
+            description=(
+                f"{element}-description"
+                if "description" not in data
+                else data["description"] + "-description"
+            ),
             assignment_type=data["how"].upper(),
             sources=sources_str,
         )
