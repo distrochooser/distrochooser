@@ -900,6 +900,17 @@ meta_value = "en"
 
 
 
+# Xubuntu has a Council
+# According to the docs, Xubuntu is trademarked by Canonical Ltd.
+# Therefore we map it here like ubuntu
+[[meta]]
+choosable="ubuntu"
+meta_name = "operational_center"
+meta_value = "gb"
+meta_source = [
+    "https://docs.xubuntu.org/contributor/C/"
+]
+
 [choosable.lubuntu]
 name = "Lubuntu"
 
