@@ -392,5 +392,6 @@
     "metafilter-cell-value-source": "Die Einträge basieren auf unserer Datenbank und decken vielleicht nicht alle Bereiche ab.",
     "void-ai-usage-description": "Beiträge für Void Linux müssen von Menschen erstellt werden. Die Nutzung von KI für Übersetzungen wird von den Entwicklern in der Richtlinie akzeptiert.",
     "asahi-ai-usage-description": "Bei Asahi Linux ist die Nutzung von KI in 'materiellen Beiträgen' verboten.",
-    "ubuntu-ai-usage-description": "Die Entwickler planen, KI-Funktionen in das Produkt zu integrieren. Außerdem sind KI-Tools in ihrer Mitwirkenden-Dokumentation aufgeführt."
+    "ubuntu-ai-usage-description": "Die Entwickler planen, KI-Funktionen in das Produkt zu integrieren. Außerdem sind KI-Tools in ihrer Mitwirkenden-Dokumentation aufgeführt.",
+    "popos-ai-usage-description": "Die Beitragsrichtlinie von Pop!_OS verbietet LLM-basierte Beiträge."
 }

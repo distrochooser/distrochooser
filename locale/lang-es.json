@@ -392,5 +392,6 @@
     "metafilter-cell-value-source": "Los registros se basan en nuestra base de datos y quizás no cubran todas las áreas.",
     "void-ai-usage-description": "Las contribuciones a Void Linux deben ser hechas por humanos. Los desarrolladores consideran aceptable el uso de IA para traducción en la política.",
     "asahi-ai-usage-description": "Asahi Linux prohíbe el uso de IA en 'contribuciones materiales'.",
-    "ubuntu-ai-usage-description": "Los desarrolladores planean integrar funciones de IA en el producto. También hay herramientas de IA enumeradas en su documentación de colaboradores."
+    "ubuntu-ai-usage-description": "Los desarrolladores planean integrar funciones de IA en el producto. También hay herramientas de IA enumeradas en su documentación de colaboradores.",
+    "popos-ai-usage-description": "La política de contribución de Pop!_OS prohíbe las contribuciones basadas en LLM."
 }

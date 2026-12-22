@@ -99,5 +99,14 @@ sources = [
     "asahi;https://asahilinux.org/llm-policy/"
 ]
 
+[assignment.popos-ai-usage]
+facettes = ["no-ai"]
+choosables = [
+    "popos"
+]
+how = "positive"
+sources = [
+    "popos;https://github.com/pop-os/pop/blob/master/CONTRIBUTING.md#ai-contributions"
+]
 
 

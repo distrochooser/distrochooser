@@ -392,5 +392,6 @@
     "metafilter-cell-value-source": "条目基于我们的数据库条目，可能不涵盖所有领域。",
     "void-ai-usage-description": "对 Void Linux 的贡献必须由人类完成。开发者在政策中认为使用人工智能进行翻译是可以接受的。",
     "asahi-ai-usage-description": "Asahi Linux 禁止在“物质贡献”中使用人工智能。",
-    "ubuntu-ai-usage-description": "开发人员计划将AI功能集成到产品中。此外，还列出了其贡献者文档中的AI工具。"
+    "ubuntu-ai-usage-description": "开发人员计划将AI功能集成到产品中。此外，还列出了其贡献者文档中的AI工具。",
+    "popos-ai-usage-description": "Pop!_OS 的贡献政策禁止基于 LLM 的贡献。"
 }

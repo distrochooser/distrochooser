@@ -392,5 +392,6 @@
     "metafilter-cell-value-source": "Tietueet perustuvat tietokantameihin eivätkä välttämättä kataa kaikkia alueita.",
     "void-ai-usage-description": "Void Linuxiin panokset on oltava ihmisten tekemiä. Kehittäjät pitävät kääntämisessä tekoälyn käyttöä hyväksyttävänä politiikassa.",
     "asahi-ai-usage-description": "Asahi Linux kieltää tekoälyn käytön 'materiaalisissa panoksissa'.",
-    "ubuntu-ai-usage-description": "Kehittäjät aikoo integroida tekoälyominaisuuksia tuotteeseen. Myös lisättyä AI-työkaluja on heidän yhteisödokumentaatiossaan."
+    "ubuntu-ai-usage-description": "Kehittäjät aikoo integroida tekoälyominaisuuksia tuotteeseen. Myös lisättyä AI-työkaluja on heidän yhteisödokumentaatiossaan.",
+    "popos-ai-usage-description": "Pop!_OS:n osallistumispoliittika kieltää LLM-pohjaiset panokset."
 }

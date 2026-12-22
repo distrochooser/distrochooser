@@ -392,5 +392,6 @@
     "metafilter-cell-value-source": "Girdiler veritabanımızdaki girişlere dayanmaktadır ve tüm alanları kapsamayabilir.",
     "void-ai-usage-description": "Void Linux'a yapılan katkılar insan yapımı olmalıdır. Geliştiriciler, politikada çeviri için yapay zeka kullanımını kabul edilebilir görüyor.",
     "asahi-ai-usage-description": "Asahi Linux, 'maddi katkılarda' yapay zeka kullanımını yasaklar.",
-    "ubuntu-ai-usage-description": "Geliştiriciler ürüne yapay zeka (AI) özelliklerini entegre etmeyi planlıyor. Ayrıca, katkıda bulunanların belgelerinde AI araçları listelenmiştir."
+    "ubuntu-ai-usage-description": "Geliştiriciler ürüne yapay zeka (AI) özelliklerini entegre etmeyi planlıyor. Ayrıca, katkıda bulunanların belgelerinde AI araçları listelenmiştir.",
+    "popos-ai-usage-description": "Pop!_OS'un katkı politikası LLM tabanlı katkıları yasaklar."
 }

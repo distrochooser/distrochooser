@@ -394,5 +394,6 @@
     "metafilter-cell-value-source": "Entries are based on our database and may not cover all areas.",
     "void-ai-usage-description": "Contributions to Void Linux need to be made by humans. Developers consider AI usage for translation acceptable in the policy.",
     "asahi-ai-usage-description": "Asahi Linux forbids usage of AI in 'material contributions'.",
-    "ubuntu-ai-usage-description": "The developers plan to integrate AI features into the product. Also, AI tools listed in their contributor documentation."
+    "ubuntu-ai-usage-description": "The developers plan to integrate AI features into the product. Also, AI tools listed in their contributor documentation.",
+    "popos-ai-usage-description": "The contributing policy of Pop!_OS forbids LLM based contributions."
 }

@@ -392,5 +392,6 @@
     "metafilter-cell-value-source": "Vnos temeljičijo na naših baznih podatkih in morda ne pokrivajo vseh področij.",
     "void-ai-usage-description": "Pričasti v Void Linux morajo biti človek. Razvojniki sprejemajo uporabo umetne inteligence za prevod v politiki.",
     "asahi-ai-usage-description": "Asahi Linux zabraňa uporabe umetne inteligence pri 'materialnih prispevkih'.",
-    "ubuntu-ai-usage-description": "Razvojniki namerajo integrirati funkcije umetne inteligence (AI) v produkt. Prav tako je v dokumentaciji prispevalcev navedena orodja AI."
+    "ubuntu-ai-usage-description": "Razvojniki namerajo integrirati funkcije umetne inteligence (AI) v produkt. Prav tako je v dokumentaciji prispevalcev navedena orodja AI.",
+    "popos-ai-usage-description": "Politika prispeva Pop!_OS zabraňa prispevkov"
 }
