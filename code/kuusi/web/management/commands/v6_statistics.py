@@ -25,6 +25,7 @@ from web.models import (
     Choosable,
     Click,
     SessionResult,
+    MetaFilterValue,
 )
 from termcolor import colored
 from tqdm import tqdm
@@ -125,7 +126,7 @@ class Command(BaseCommand):
                         if "android-app://" in key:
                             key = "Android apps"
                         elif "distrochooser.de" in key:
-                            key = "Self refer"
+                            key = "Self refer"  # TODO: make a configuration
                         else:
                             if not key.startswith("http"):
                                 key = f"http://{key}"
@@ -438,6 +439,7 @@ class Command(BaseCommand):
             day_results = {}
             duration_sum = 0
             facettes_count_sum = 0
+            meta_filter_values_count_sum = 0
             list_length_sum = 0
             list_length_positive_sum = 0
             results_per_session_sum = 0
@@ -454,6 +456,9 @@ class Command(BaseCommand):
                     facettes_count_sum += session_results.aggregate(
                         facettes_count=Sum("facettes_count", default=0)
                     )["facettes_count"]
+                    meta_filter_values_count_sum += MetaFilterValue.objects.filter(
+                        session=s
+                    ).count()
                     list_length_sum += session_results.aggregate(
                         list_length=Sum("list_length", default=0)
                     )["list_length"]
@@ -597,6 +602,17 @@ class Command(BaseCommand):
                 row_key=None,
                 row_value_with_ack=(
                     facettes_count_sum / results_per_session_sum
+                    if results_per_session_sum > 0
+                    else 0
+                ),
+                row_value_no_ack=0,
+            ).save()
+            TimeFrameRow(
+                time_frame=frame,
+                row_type=TimeFrameRow.TimeFrameRowType.META_FILTER_VALUES,
+                row_key=None,
+                row_value_with_ack=(
+                    meta_filter_values_count_sum / results_per_session_sum
                     if results_per_session_sum > 0
                     else 0
                 ),

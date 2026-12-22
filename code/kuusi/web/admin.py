@@ -179,6 +179,7 @@ class TimeFrameAdmin(admin.ModelAdmin):
         "daily",
         "duration",
         "facette_count",
+        "meta_filter_value_count",
         "list_length",
         "list_length_positive",
         "top_result_day",

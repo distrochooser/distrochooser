@@ -635,6 +635,18 @@ class TimeFrame(models.Model):
         return self._get_output_value("raw_facette_count", "facette_count")
 
     @property
+    def raw_meta_filter_value_count(self) -> float:
+        return self._get_raw_value(
+            TimeFrameRow.TimeFrameRowType.META_FILTER_VALUES, True
+        )
+
+    @property
+    def meta_filter_value_count(self) -> str:
+        return self._get_output_value(
+            "raw_meta_filter_value_count", "raw_meta_filter_value_count"
+        )
+
+    @property
     def raw_list_length(self) -> float:
         return self._get_raw_value(TimeFrameRow.TimeFrameRowType.LIST_LENGTH, True)
 
@@ -823,6 +835,7 @@ class TimeFrameRow(models.Model):
         LIST_LENGTH = "LIST_LENGTH", "LIST_LENGTH"
         LIST_LENGTH_POS = "LIST_LENGTH_POS", "LIST_LENGTH_POS"
         FACETTE_COUNT = "FACETTE_COUNT", "FACETTE_COUNT"
+        META_FILTER_VALUES = "META_FILTER_VALUES", "META_FILTER_VALUES"
 
         def transform(
             row_type: TimeFrameRowType.choices, value: str
