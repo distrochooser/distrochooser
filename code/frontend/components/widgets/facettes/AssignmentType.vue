@@ -29,7 +29,8 @@ along with this program.  If not, see <http://www.gnu.org/licenses/>.
         </span>
     </span>
 
-    <span :class="{ 'badge text-bg-primary bg ms-1 ': true }" v-if="hasNegativeHandlingActive">
+    <span :class="{ 'badge text-bg-primary bg': true }"
+        v-if="hasNegativeHandlingActive && assignment.assignmentType == AssignmentTypeEnum.Blocking">
         <Icon name="ion:stop-circle" class="me-1 align-middle"></Icon>
         <span class="align-middle">
             <LanguageTranslation translation-key="has_negative_handling_active" />
@@ -37,7 +38,7 @@ along with this program.  If not, see <http://www.gnu.org/licenses/>.
     </span>
 </template>
 <script setup lang="ts">
-import { type AssignmentTypeEnum, type FacetteAssignment } from '../../../sdk';
+import { AssignmentTypeEnum, type FacetteAssignment } from '../../../sdk';
 import { useSessionStore } from '../../../states/session';
 
 

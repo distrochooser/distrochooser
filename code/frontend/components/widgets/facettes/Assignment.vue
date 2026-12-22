@@ -44,7 +44,7 @@ along with this program.  If not, see <http://www.gnu.org/licenses/>.
 
             <div class="mt-1" v-if="props.displayWeigth || negativeHandlingActive.indexOf(assignment.id) !== -1">
               <AssignmentType :assignment="assignment" :display-weigth="props.displayWeigth"
-                :has-negative-handling-active="negativeHandlingActive.indexOf(assignment.id) !== -1" />
+                :has-negative-handling-active="negativeHandlingActive.indexOf(assignment.catalogueId) !== -1" />
             </div>
           </div>
         </div>
@@ -112,18 +112,18 @@ import NewAssignmentChoosable from "./NewAssignmentChoosable.vue";
 import { computed, ref } from "vue";
 import AssignmentSources from "./AssignmentSources.vue";
 
-interface AsssignmentProps {
+interface AssignmentProps {
   assignment: FacetteAssignment;
   queryChoosables: Boolean;
   facette: Facette;
   choosable?: Choosable;
   displayWeigth: boolean;
-  negativeHandlingActive: number[];
+  negativeHandlingActive: string[];
 }
 
 const store = useSessionStore();
 
-const props = defineProps<AsssignmentProps>();
+const props = defineProps<AssignmentProps>();
 
 const sources = computed(() => {
   console.log(props.assignment.sources)

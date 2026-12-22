@@ -22,7 +22,8 @@ along with this program.  If not, see <http://www.gnu.org/licenses/>.
         <LanguageTranslation :translation-key="props.facette.description" :no-clicks="true" />
     </label>
     <div>
-        <Importance v-if="store.showImportanceOptions && isSelected" :facette="props.facette" />
+        <ImportanceButtons v-if="store.showImportanceOptions && isSelected" :initial-state="initialWeight"
+            :register-weight-change="registerWeightChange" />
         <BehaviourAlert v-if="behaviours.length > 0" :behaviours="behaviours" />
     </div>
 
@@ -34,9 +35,9 @@ import { useState } from 'nuxt/app';
 import type { Facette, FacetteBehaviour } from '../../../sdk';
 import { useSessionStore } from '../../../states/session';
 import { computed } from 'vue';
-import Importance from "../facettes/Importance.vue"
 import BehaviourAlert from "../facettes/BehaviourAlert.vue"
 import AssignmentButton from './AssignmentButton.vue';
+import ImportanceButtons from '../importance/ImportanceButtons.vue';
 
 interface FacetteLabelProps {
     facette: Facette;
@@ -74,4 +75,28 @@ const behaviours = computed<FacetteBehaviour[]>((b) =>
             fb.affectedSubjects.filter((ao) => ao.id == props.facette.id).length > 0
     )
 );
+
+const initialWeight = () => {
+    const matches = store.facetteSelections.find(s => s.facette == props.facette.id)
+    if (!matches) {
+        return null
+    }
+    return {
+        negativeHandlingActive: matches.negativeHandlingActive,
+        weight: matches.weight
+    }
+}
+
+const registerWeightChange = async (isImportant: boolean, hasNegativeHandlingActive: boolean) => {
+    await store.updateFacetteSelections(
+        store.currentPage.id,
+        props.facette.id,
+        isImportant ? 2 : 0,
+        hasNegativeHandlingActive,
+        true,
+        "this"
+    );
+};
+
+
 </script>

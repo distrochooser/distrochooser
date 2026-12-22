@@ -37,14 +37,17 @@ along with this program.  If not, see <http://www.gnu.org/licenses/>.
             <span class="align-middle ms-1">
                 <LanguageTranslation translation-key="metafilter-cell-value-source" />
             </span>
+            <ImportanceButtons v-if="formValue.length > 0" :initial-state="initialWeight"
+                :register-weight-change="registerWeightChange" />
         </div>
     </div>
 </template>
 <script lang="ts" setup>
 import { useState } from 'nuxt/app';
 import { useSessionStore } from '../../../states/session';
-import { computed, useTemplateRef, type ComputedRef } from 'vue';
+import { computed, ref, type ComputedRef } from 'vue';
 import type { MetaFilterWidget } from '../../../sdk';
+import ImportanceButtons from '../importance/ImportanceButtons.vue';
 
 interface MetaFilterCellProps {
     cellString: string;
@@ -78,7 +81,7 @@ const getValue = (el: HTMLInputElement, type: MetaFilterType): string => {
     if (el === null) {
         return null
     }
-    return type == MetaFilterType.number || MetaFilterType.range ? el.value : "" + el.checked;
+    return type == MetaFilterType.number ? el.value : "" + el.checked;
 }
 const store = useSessionStore();
 
@@ -93,7 +96,6 @@ const translateSelectValue = (key: string) => {
     return `${value}  ${translation}`
 }
 
-
 const updateValue = async (e: Event, type: MetaFilterType) => {
     const el = (e.target as HTMLInputElement)
 
@@ -103,7 +105,7 @@ const updateValue = async (e: Event, type: MetaFilterType) => {
         let value = (e.target as HTMLSelectElement).selectedOptions
         if (value.length == 0) {
             formValue.value = []
-            store.removeMetaFilterArg(oldId)
+            removeMetaValue(oldId)
         } else {
             let metaFilterValues = []
             for (let i = 0; i < value.length; i++) {
@@ -114,9 +116,9 @@ const updateValue = async (e: Event, type: MetaFilterType) => {
             }
             if (metaFilterValues.length > 0) {
                 formValue.value = metaFilterValues
-                store.updateMetaFilterArgs(key, metaFilterValues, store.currentPage.id)
+                store.updateMetaFilterArgs(key, metaFilterValues, store.currentPage.id, localImportance.value, localNegativeHandlingActive.value)
             } else {
-                store.removeMetaFilterArg(oldId)
+                removeMetaValue(oldId)
             }
         }
     }
@@ -137,15 +139,51 @@ const updateValue = async (e: Event, type: MetaFilterType) => {
          * Otherwise, get rid of it entirely
          */
         if (value.length == 0) {
-            console.log(oldId)
-            await store.removeMetaFilterArg(oldId)
+            removeMetaValue(oldId)
             formValue.value = []
         } else {
-            await store.updateMetaFilterArgs(key, value, store.currentPage.id)
+            await store.updateMetaFilterArgs(key, [value], store.currentPage.id, localImportance.value, localNegativeHandlingActive.value)
             formValue.value = [value]
         }
     }
 }
+
+
+const localImportance = ref(false)
+const localNegativeHandlingActive = ref(false)
+
+const initialWeight = () => {
+    const matches = store.metaValues.find(s => s.key == id.value)
+    if (!matches) {
+        return null
+    }
+    return {
+        negativeHandlingActive: matches.negativeHandlingActive,
+        weight: matches.weight
+    }
+}
+
+const removeMetaValue = (oldId: number[]) => {
+    localImportance.value = false
+    localNegativeHandlingActive.value = false
+    store.removeMetaFilterArg(oldId)
+    formValue.value = []
+}
+
+
+const registerWeightChange = async (isImportant: boolean, hasNegativeHandlingActive: boolean) => {
+    const currentValue = store.metaValues.find(s => s.key == id.value)
+    if (!currentValue) {
+        console.debug("Bailing out from weight change")
+        return;
+    }
+    localImportance.value = isImportant
+    localNegativeHandlingActive.value = hasNegativeHandlingActive
+
+    await store.removeMetaFilterArg(currentValue.id)
+    await store.updateMetaFilterArgs(currentValue.key, formValue.value, store.currentPage.id, isImportant, hasNegativeHandlingActive)
+};
+
 
 
 </script>

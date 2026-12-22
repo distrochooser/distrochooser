@@ -19,7 +19,7 @@ along with this program.  If not, see <http://www.gnu.org/licenses/>.
     <div class="importance-options mt-1">
         <span class="d-block mb-1" v-on:click="() => {
             isImportant = !isImportant;
-            registerWeightChange()
+            registerWeightChange(isImportant, hasNegativeHandlingActive)
         }">
             <Icon :title="showedTooltip" class="align-middle weight-ribbon" :class="{ 'marked-important': isImportant }"
                 :name="showedIcon">
@@ -30,7 +30,7 @@ along with this program.  If not, see <http://www.gnu.org/licenses/>.
         </span>
         <span class="d-block" v-on:click="() => {
             hasNegativeHandlingActive = !hasNegativeHandlingActive;
-            registerWeightChange()
+            registerWeightChange(isImportant, hasNegativeHandlingActive)
         }">
             <Icon :title="showedTooltipNegativeHandling" class="align-middle negative-handling"
                 :class="{ 'negative-handling-active': hasNegativeHandlingActive }" :name="showedIconNegativeHandling" />
@@ -47,9 +47,14 @@ import { computed, onMounted, ref } from 'vue';
 import type { Facette } from '../../../sdk/models/Facette';
 import { useSessionStore } from '../../../states/session';
 
+interface SomethingWeighted {
+    weight: number;
+    negativeHandlingActive: boolean;
+}
 
 interface ImportanceProps {
-    facette: Facette;
+    initialState: () => SomethingWeighted | null;
+    registerWeightChange: (importanceValue: boolean, hasNegativeHandlingActive: boolean) => {};
 }
 
 const props = defineProps<ImportanceProps>();
@@ -59,10 +64,10 @@ const isImportant = ref(false)
 const hasNegativeHandlingActive = ref(false)
 
 onMounted(() => {
-    const matches = store.facetteSelections.find(s => s.facette == props.facette.id)
+    const initial = props.initialState()
 
-    hasNegativeHandlingActive.value = matches !== undefined ? matches.negativeHandlingActive : false
-    isImportant.value = matches !== undefined ? matches.weight > 0 : false
+    hasNegativeHandlingActive.value = initial ? initial.negativeHandlingActive : false
+    isImportant.value = initial ? initial.weight > 0 : false
 })
 
 const showedIcon = computed(() => isImportant.value ? 'ion:ribbon' : 'ion:ribbon-outline');
@@ -74,16 +79,6 @@ const showedIconNegativeHandling = computed(() => hasNegativeHandlingActive.valu
 const showedTooltipNegativeHandling = computed(() => hasNegativeHandlingActive.value ? store.__i("negative_handling_active") : store.__i("negative_handling"))
 
 
-const registerWeightChange = async () => {
-    await store.updateFacetteSelections(
-        store.currentPage.id,
-        props.facette.id,
-        isImportant.value ? 2 : 0,
-        hasNegativeHandlingActive.value,
-        true,
-        "this"
-    );
-};
 
 </script>
 <style lang="scss" scoped>
