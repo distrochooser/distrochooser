@@ -54,7 +54,7 @@ class MetaFilterWidgetElement:
     def apply_cell_func(
         self,
         obj: Choosable,
-        value: Any,
+        value: List[any],
         collected_assignments: Dict[int, List[FacetteAssignment]],
         session: Session,
     ) -> FacetteAssignment | None:
@@ -64,7 +64,7 @@ class MetaFilterWidgetElement:
         return None
 
     def filter_must_match_language(
-        self, obj: Choosable, value: Any, collected_assignments, session: Session
+        self, obj: Choosable, value: List[str], collected_assignments, session: Session
     ) -> FacetteAssignment | None:
         if "LANGUAGES" not in obj.meta:
             return None
@@ -73,7 +73,7 @@ class MetaFilterWidgetElement:
             and session.language_code in obj.meta["LANGUAGES"].meta_value
         )
         result = FacetteAssignment(
-            catalogue_id=f"{self.cell_name}",
+            catalogue_id=f"{self.cell_name}_{obj.catalogue_id}",
             description=f"{self.cell_name}-{'matches' if matches else 'does-not-match'}",
             assignment_type=(
                 FacetteAssignment.AssignmentType.POSITIVE
@@ -84,13 +84,13 @@ class MetaFilterWidgetElement:
         return result
 
     def filter_number_gt(
-        self, obj: Choosable, value: Any, collected_assignments, session
+        self, obj: Choosable, value: List[string], collected_assignments, session
     ) -> FacetteAssignment | None:
         if "AGE" not in obj.meta:
             return None
-        matches = int(obj.meta["AGE"].years_since) >= int(value)
+        matches = int(obj.meta["AGE"].years_since) >= int(value[0])
         result = FacetteAssignment(
-            catalogue_id=f"{self.cell_name}",
+            catalogue_id=f"{self.cell_name}_{obj.catalogue_id}",
             description=(
                 "metafilter-filter-number-gt-matches"
                 if matches
@@ -105,7 +105,12 @@ class MetaFilterWidgetElement:
         return result
 
     def filter_by_meta(
-        self, obj: Choosable, value: Any, collected_assignments, session, meta_name: str
+        self,
+        obj: Choosable,
+        values: List[string],
+        collected_assignments,
+        session,
+        meta_name: str,
     ):
         """
         Serves as a common base for filter_archs and filter_countries
@@ -114,17 +119,15 @@ class MetaFilterWidgetElement:
         """
         if meta_name.upper() not in obj.meta:
             return None
-        # Python dislikes the '' possibly serialized here
-        value_parsed = loads(value.replace("'", '"'))
         matched_value_str = ""
-        for arch in value_parsed:
+        for arch in values:
             arch_string = str(arch)
             if arch_string in obj.meta[meta_name.upper()].as_list:
                 matched_value_str += "," + arch_string
         matched_value_str = matched_value_str.strip(",")
         if matched_value_str != "":
             result = FacetteAssignment(
-                catalogue_id=matched_value_str,
+                catalogue_id=matched_value_str + f"_{obj.catalogue_id}",
                 description=f"{meta_name.lower()}-matches",
                 assignment_type=FacetteAssignment.AssignmentType.POSITIVE,
             )
@@ -132,7 +135,7 @@ class MetaFilterWidgetElement:
 
         # as the choosable has a set of meta values, but none matched -> create a negative hit
         result = FacetteAssignment(
-            catalogue_id=meta_name,
+            catalogue_id=meta_name + f"_{obj.catalogue_id}",
             description=f"{meta_name.lower()}-does-not-match",
             assignment_type=FacetteAssignment.AssignmentType.NEGATIVE,
         )
@@ -146,21 +149,20 @@ class MetaFilterWidgetElement:
         )
 
     def filter_by_update_interval(
-        self, obj: Choosable, raw_value: str, collected_assignments, session
+        self, obj: Choosable, values: list[string], collected_assignments, session
     ):
         meta_name = "major_update_interval".upper()
         if meta_name not in obj.meta:
             # TODO: NEUTRAL MATCH
             return None
 
-        value_parsed = loads(raw_value.replace("'", '"'))[0]
-        value = float(value_parsed)
+        value = float(values[0])
 
         meta_value = float(obj.meta[meta_name].meta_value)
 
         if meta_value < 0:
             return FacetteAssignment(
-                catalogue_id=meta_name,
+                catalogue_id=meta_name + f"_{obj.catalogue_id}",
                 description="no-fixed-schedule-description",
                 assignment_type=(FacetteAssignment.AssignmentType.NEGATIVE),
                 sources=[],
@@ -185,7 +187,7 @@ class MetaFilterWidgetElement:
             is_match = meta_value >= value
 
         result = FacetteAssignment(
-            catalogue_id=meta_name,
+            catalogue_id=meta_name + f"_{obj.catalogue_id}",
             description=description,
             context_argument=context_argument,
             assignment_type=(
@@ -273,26 +275,40 @@ class MetaFilterWidget(Widget):
         choosable: Choosable,
         collected_assignments: Dict[int, List[FacetteAssignment]],
         session: Session,
-    ) -> FacetteAssignment | None:
+    ) -> Tuple[FacetteAssignment | None, bool]:
         """
         Get a FacetteAssignment caused by a given choosable by a given meta
         """
         structure = self.parsed_structure
         if not structure:
-            return None
-
+            return None, False
+        stored_value: MetaFilterValue
         for stored_value in meta_filter_values:
             cell_obj = structure.get_cell_from_structure(stored_value.key)
 
             if cell_obj:
+                values = []
                 stored_value_value = stored_value.value
-                result = cell_obj.apply_cell_func(
-                    choosable, stored_value_value, collected_assignments, session
+                if "[" in stored_value_value:
+                    values = loads(stored_value_value.replace("'", '"'))
+                else:
+                    values = stored_value_value.split(",")
+                result: FacetteAssignment | null = cell_obj.apply_cell_func(
+                    choosable, values, collected_assignments, session
                 )
 
                 if result:
-                    return result
-        return None
+                    result.weight = stored_value.weight
+                    if (
+                        result.assignment_type
+                        == FacetteAssignment.AssignmentType.NEGATIVE
+                        and stored_value.negative_handling_active
+                    ):
+                        result.assignment_type = (
+                            FacetteAssignment.AssignmentType.BLOCKING
+                        )
+                    return result, stored_value.negative_handling_active
+        return None, False
 
 
 class MetaFilterValue(models.Model):
