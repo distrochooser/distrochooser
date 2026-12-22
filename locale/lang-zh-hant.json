@@ -390,5 +390,6 @@
     "opensuse_tumbleweed-description": "Tumbleweed 是一個 openSUSE 的分支，專為開發者和遊戲玩家設計，並採用滾動發布更新模式。",
     "opensuse_leap-description": "Leap 是一個 openSUSE 的變體，專為喜歡經典點發布模式的使用者設計。",
     "metafilter-cell-value-source": "條目是根據我們的資料庫條目，可能不涵蓋所有領域。",
-    "void-ai-usage-description": "對 Void Linux 的貢獻必須由人類完成。開發者在政策中認為使用人工智慧進行翻譯是可以接受的。"
+    "void-ai-usage-description": "對 Void Linux 的貢獻必須由人類完成。開發者在政策中認為使用人工智慧進行翻譯是可以接受的。",
+    "asahi-ai-usage-description": "Asahi Linux 禁止在「物質貢獻」中使用人工智能。"
 }

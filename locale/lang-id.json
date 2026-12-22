@@ -390,5 +390,6 @@
     "opensuse_tumbleweed-description": "Tumbleweed adalah varian openSUSE yang dirancang untuk pengembang dan gaming, dan menggunakan mode pembaruan rolling release.",
     "opensuse_leap-description": "Leap adalah varian openSUSE yang dirancang untuk pengguna yang lebih suka mode rilis titik klasik.",
     "metafilter-cell-value-source": "Entri didasarkan pada entri database kami dan mungkin tidak mencakup semua area.",
-    "void-ai-usage-description": "Kontribusi untuk Void Linux harus buatan manusia. Penggunaan AI untuk terjemahan dianggap dapat diterima dalam kebijakan oleh pengembang."
+    "void-ai-usage-description": "Kontribusi untuk Void Linux harus buatan manusia. Penggunaan AI untuk terjemahan dianggap dapat diterima dalam kebijakan oleh pengembang.",
+    "asahi-ai-usage-description": "Asahi Linux melarang penggunaan AI dalam 'kontribusi material'."
 }

@@ -390,5 +390,6 @@
     "opensuse_tumbleweed-description": "Tumbleweed הוא וריאנט של openSUSE שתוכנן למפתחים ולמשחקים, והוא משתמש במוד מ־\"rolling release\" של עדכונים.",
     "opensuse_leap-description": "Leap הוא וריאנט של openSUSE שתוכנן עבור משתמשים המעדיפים מודל שחרור נקודתי קלאסי.",
     "metafilter-cell-value-source": "הרשומות מבוססות על הרשומות במאגר הנתונים שלנו ואולי לא מכסות את כל התחומים.",
-    "void-ai-usage-description": "התרומות ל-Void Linux צריכות להיות עשויות על ידי אדם. המפתחים רואים בכך קבלה את השימוש ב-AI לתרגום בהתאם למדיניות."
+    "void-ai-usage-description": "התרומות ל-Void Linux צריכות להיות עשויות על ידי אדם. המפתחים רואים בכך קבלה את השימוש ב-AI לתרגום בהתאם למדיניות.",
+    "asahi-ai-usage-description": "Asahi Linux אוסרת שימוש בבינה מלאכותית ב'תרומות חומריות'."
 }

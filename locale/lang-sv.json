@@ -390,5 +390,6 @@
     "opensuse_tumbleweed-description": "Tumbleweed är en openSUSE-variant designad för utvecklare och gaming, och den använder ett rolling release-uppdateringsläge.",
     "opensuse_leap-description": "Leap är en openSUSE-variant som är utformad för användare som föredrar ett klassiskt point-release-läge.",
     "metafilter-cell-value-source": "Posterna är baserade på vår databas och kanske täcker inte alla områden.",
-    "void-ai-usage-description": "Bidrag till Void Linux måste vara mänskligt skapade. Utvecklare anser att användning av AI för översättning är acceptabelt enligt policyn."
+    "void-ai-usage-description": "Bidrag till Void Linux måste vara mänskligt skapade. Utvecklare anser att användning av AI för översättning är acceptabelt enligt policyn.",
+    "asahi-ai-usage-description": "Asahi Linux förbjuder användning av AI i 'materiella bidrag'."
 }

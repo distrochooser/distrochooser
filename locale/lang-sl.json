@@ -390,5 +390,6 @@
     "opensuse_tumbleweed-description": "Tumbleweed je varianta openSUSE, namenjena za programerje in igranje, in uporablja način posodbevanje \"rolling release\".",
     "opensuse_leap-description": "Leap je openSUSE varianta, zasnovana za uporabnike, ki preferirajo klasičen način izdajanja točk. ",
     "metafilter-cell-value-source": "Vnos temeljičijo na naših baznih podatkih in morda ne pokrivajo vseh področij.",
-    "void-ai-usage-description": "Pričasti v Void Linux morajo biti človek. Razvojniki sprejemajo uporabo umetne inteligence za prevod v politiki."
+    "void-ai-usage-description": "Pričasti v Void Linux morajo biti človek. Razvojniki sprejemajo uporabo umetne inteligence za prevod v politiki.",
+    "asahi-ai-usage-description": "Asahi Linux zabraňa uporabe umetne inteligence pri 'materialnih prispevkih'."
 }

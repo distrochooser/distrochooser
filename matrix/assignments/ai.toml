@@ -69,3 +69,14 @@ how = "positive"
 sources = [
     "void;https://github.com/void-linux/.github/blob/master/CONTRIBUTING.md#ai-usage"
 ]
+
+[assignment.asahi-ai-usage]
+facettes = ["no-ai"]
+choosables = [
+    "asahi"
+]
+how = "positive"
+sources = [
+    "asahi;https://asahilinux.org/llm-policy/"
+]
+
