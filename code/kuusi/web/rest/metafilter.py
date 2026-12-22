@@ -28,13 +28,13 @@ from web.models import MetaFilterValue, Session, Page
 class MetaFilterValueSerializer(serializers.ModelSerializer):
     class Meta:
         model = MetaFilterValue
-        fields = ("id", "key", "value", "page")
+        fields = ("id", "key", "value", "page", "weight", "negative_handling_active")
 
 
 class CreateMetaFilterValueSerializer(serializers.ModelSerializer):
     class Meta:
         model = MetaFilterValue
-        fields = ("key", "value", "page")
+        fields = ("key", "value", "page", "weight", "negative_handling_active")
 
 
 class MetaFilterValueViewSet(ListModelMixin, GenericViewSet, DestroyModelMixin):
@@ -105,19 +105,16 @@ class MetaFilterValueViewSet(ListModelMixin, GenericViewSet, DestroyModelMixin):
         if session is None:
             return Response(status=status.HTTP_404_NOT_FOUND)
 
-        key = request.data["key"]
-        value = request.data["value"]
-        page = request.data["page"]
-
-        if key is None or value is None or page is None:
+        raw_data = request.data
+        got = CreateMetaFilterValueSerializer(data=raw_data)
+        if not got.is_valid():
             return Response(status=status.HTTP_406_NOT_ACCEPTABLE)
-
-        page_obj = Page.objects.get(pk=page)
+        got.validated_data["session"] = session
+        key = got.validated_data["key"]
         MetaFilterValue.objects.filter(session=session).filter(key=key).delete()
-        obj = MetaFilterValue(key=key, session=session, value=value, page=page_obj)
-        obj.save()
+        data = got.save()
         serializer = MetaFilterValueSerializer(
-            obj,
+            data,
         )
         serializer.context["session_pk"] = session_pk
         return Response(serializer.data)
