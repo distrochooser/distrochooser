@@ -21,8 +21,9 @@ along with this program.  If not, see <http://www.gnu.org/licenses/>.
     <span v-for="(value, key) in computedValueWithGlossary" :key="key">
       <span v-if="value.type == 'text'">{{ value.content }}</span>
       <span v-else>
-        <span class="glossary-entry" :title="sessionStore.__i(value.definition)">{{ sessionStore.__i(value.key)
-        }}</span>
+        <span class="glossary-entry" :title="sessionStore.__i(value.definition)">
+          {{ sessionStore.__i(value.key)
+          }}</span>
       </span>
     </span>
     <span class="fs-6 top-0 start-100 translate-middle badge rounded-pill bg-warning translation-tooltip"
@@ -111,8 +112,9 @@ watch(computedValue, value => {
 }
 
 .glossary-entry {
-  border-bottom: 1px dotted $primary;
-  text-decoration: none;
+  cursor: help;
+  text-decoration: underline;
+  font-style: italic;
   cursor: help;
 
   span {
