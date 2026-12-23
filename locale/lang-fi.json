@@ -406,5 +406,5 @@
     "package_manager": "Paketinhallinnoija ohjelmistojen asentamiseen",
     "free-software-first-choice-description": "Käyttää ilmaista ohjelmistoa ensisijaisena valintana.",
     "free-software-first-choice-nonfree-manual-description": "Vaatii manuaalisia vaiheita vapaiden ulkopuolisten ohjelmistojen käyttöön.",
-    "solus-ai-usage": "Soluksen AI-politiikka sallii näiden työkalujen käytön, mutta se vaatii läpinäkyvyyden siitä, miten ne on käytetty sen tekijöiden toimesta."
+    "solus-ai-usage-description": "Soluksen AI-politiikka sallii näiden työkalujen käytön, mutta se vaatii läpinäkyvyyden siitä, miten ne on käytetty sen tekijöiden toimesta."
 }

@@ -48,6 +48,19 @@ sources = [
     "ubuntu;https://discourse.ubuntu.com/t/the-future-of-ai-in-ubuntu/81130"
 ]
 
+
+
+[assignment.solus-ai-usage]
+facettes = ["no-ai"]
+choosables = [
+    "solus"
+]
+how = "blocking"
+sources = [
+    "solus;https://help.getsol.us/docs/packaging/ai-policy/"
+]
+
+
 # The debian project decided on a resolution for responsible AI usage.
 # As the facette "no-ai" explicitly asks for "there is no AI",
 # This will result in a negative match as the project resolution
@@ -108,14 +121,3 @@ how = "positive"
 sources = [
     "popos;https://github.com/pop-os/pop/blob/master/CONTRIBUTING.md#ai-contributions"
 ]
-
-[assignment.solus-ai-usage]
-facettes = ["no-ai"]
-choosables = [
-    "solus"
-]
-how = "negative"
-sources = [
-    "solus;https://help.getsol.us/docs/packaging/ai-policy/"
-]
-

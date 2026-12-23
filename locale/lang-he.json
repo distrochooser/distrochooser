@@ -406,5 +406,5 @@
     "package_manager": "מנהל חבילות להתקנת תוכנה",
     "free-software-first-choice-description": "משתמש בתוכנה חינמית כבחירה ראשונה.",
     "free-software-first-choice-nonfree-manual-description": "דורש צעדים ידניים כדי להשתמש בתוכנה לא חופשית.",
-    "solus-ai-usage": "מדיניות ה-AI של Solus מאפשרת שימוש בכלים האלה, אך דורשת שקיפות לגבי השימוש בהם על ידי התורמים."
+    "solus-ai-usage-description": "מדיניות ה-AI של Solus מאפשרת שימוש בכלים האלה, אך דורשת שקיפות לגבי השימוש בהם על ידי התורמים."
 }

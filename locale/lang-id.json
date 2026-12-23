@@ -406,5 +406,5 @@
     "package_manager": "Pengelola paket untuk menginstal perangkat lunak",
     "free-software-first-choice-description": "Menggunakan perangkat lunak bebas sebagai pilihan utama.",
     "free-software-first-choice-nonfree-manual-description": "Membutuhkan langkah manual untuk menggunakan perangkat lunak non-bebas.",
-    "solus-ai-usage": "Kebijakan AI Solus mengizinkan penggunaan alat-alat ini, tetapi memerlukan transparansi tentang penggunaannya oleh para kontributor."
+    "solus-ai-usage-description": "Kebijakan AI Solus mengizinkan penggunaan alat-alat ini, tetapi memerlukan transparansi tentang penggunaannya oleh para kontributor."
 }

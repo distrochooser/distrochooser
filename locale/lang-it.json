@@ -406,5 +406,5 @@
     "package_manager": "Gestore di pacchetti per installare software",
     "free-software-first-choice-description": "Utilizza software libero come prima scelta.",
     "free-software-first-choice-nonfree-manual-description": "Richiede passaggi manuali per usare software non libero.",
-    "solus-ai-usage": "La politica AI di Solus consente l'uso di questi strumenti, ma richiede trasparenza sul loro utilizzo da parte dei contributori."
+    "solus-ai-usage-description": "La politica AI di Solus consente l'uso di questi strumenti, ma richiede trasparenza sul loro utilizzo da parte dei contributori."
 }

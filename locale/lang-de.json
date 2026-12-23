@@ -406,5 +406,5 @@
     "package_manager": "Paketmanager zur Installation von Software",
     "free-software-first-choice-description": "Nutzt freie Software als erste Wahl.",
     "free-software-first-choice-nonfree-manual-description": "Erfordert manuelle Schritte zur Nutzung nicht-freier Software.",
-    "solus-ai-usage": "Die KI-Richtlinie von Solus erlaubt die Nutzung dieser Tools, verlangt aber Transparenz darüber, wie sie von den Mitwirkenden verwendet werden."
+    "solus-ai-usage-description": "Die KI-Richtlinie von Solus erlaubt die Nutzung dieser Tools, verlangt aber Transparenz darüber, wie sie von den Mitwirkenden verwendet werden."
 }

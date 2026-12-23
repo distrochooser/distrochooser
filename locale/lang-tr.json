@@ -406,5 +406,5 @@
     "package_manager": "Yazılım yüklemek için paket yöneticisi",
     "free-software-first-choice-description": "Serbest yazılımı ilk tercih olarak kullanır.",
     "free-software-first-choice-nonfree-manual-description": "Serbest olmayan yazılımı kullanmak için manuel adımlar gerektirir.",
-    "solus-ai-usage": "Solus'un AI politikası bu araçların kullanımına izin verir, ancak katkıda bulunanlar tarafından kullanımına dair şeffaflık gerektirir."
+    "solus-ai-usage-description": "Solus'un AI politikası bu araçların kullanımına izin verir, ancak katkıda bulunanlar tarafından kullanımına dair şeffaflık gerektirir."
 }
