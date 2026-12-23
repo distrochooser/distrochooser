@@ -184,8 +184,7 @@ choosable="parrot"
 meta_name = "package_manager"
 meta_value = "apt"
 
-
 [[meta]]
-choosable="parrot"
+choosable="slackware"
 meta_name = "package_manager"
 meta_value = "pkgtools,slackpkg"
