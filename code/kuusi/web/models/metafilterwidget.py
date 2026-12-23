@@ -176,7 +176,7 @@ class MetaFilterWidgetElement:
         is_rolling = f"{meta_value:.2f}" == f"0.00"
         description = meta_name if not is_rolling else "rolling-update-interval-match"
         context_argument = (
-            f"~{get_interval_string(meta_value, session.language_code)}"
+            f"~{get_interval_string(meta_value, session.language_code, False)}"
             if not is_rolling
             else None
         )
