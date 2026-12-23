@@ -405,5 +405,6 @@
     "package_manager-does-not-match": "(A direct technical translation is necessary without glossary context)",
     "package_manager": "Software-Installations-Paketmanager",
     "free-software-first-choice-description": "Uses free software as a first choice.",
-    "free-software-first-choice-nonfree-manual-description": "(Not translated due to ambiguous context)"
+    "free-software-first-choice-nonfree-manual-description": "(Not translated due to ambiguous context)",
+    "solus-ai-usage": "Solus' AI-Policy erlaubt d'Bnutzig vo de Tools, verlangt aber Transparenz, wie d'Mitwirkende si bruched."
 }

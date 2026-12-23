@@ -405,5 +405,6 @@
     "package_manager-does-not-match": "Ne ustreza z zahtevanim upravljalcem paketov.",
     "package_manager": "Paketni upravitelj za namestitev programske opreme",
     "free-software-first-choice-description": "Uporablja brezplačno opremo kot prvi izbirok.",
-    "free-software-first-choice-nonfree-manual-description": "Za uporabo ne-brezno programski opreme je potreben ročni postopek."
+    "free-software-first-choice-nonfree-manual-description": "Za uporabo ne-brezno programski opreme je potreben ročni postopek.",
+    "solus-ai-usage": "AI politika Solusa dovoljuje uporabo teh orodij, vendar zahteva preglednost glede njihove uporabe s strani prispevalcev."
 }

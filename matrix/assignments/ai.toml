@@ -109,4 +109,13 @@ sources = [
     "popos;https://github.com/pop-os/pop/blob/master/CONTRIBUTING.md#ai-contributions"
 ]
 
+[assignment.solus-ai-usage]
+facettes = ["no-ai"]
+choosables = [
+    "solus"
+]
+how = "negative"
+sources = [
+    "solus;https://help.getsol.us/docs/packaging/ai-policy/
+]
 

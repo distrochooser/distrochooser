@@ -405,5 +405,6 @@
     "package_manager-does-not-match": "与您所需的包管理器不匹配。",
     "package_manager": "用于安装软件的包管理器",
     "free-software-first-choice-description": "将免费软件作为首选使用。",
-    "free-software-first-choice-nonfree-manual-description": "使用非自由软件需要手动步骤。"
+    "free-software-first-choice-nonfree-manual-description": "使用非自由软件需要手动步骤。",
+    "solus-ai-usage": "Solus 的 AI 政策允许使用这些工具，但要求对贡献者如何使用它们保持透明度。"
 }

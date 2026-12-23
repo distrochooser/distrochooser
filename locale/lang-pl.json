@@ -405,5 +405,6 @@
     "package_manager-does-not-match": "Nie pasuje do wymaganego menedżera pakietów.",
     "package_manager": "Menedżer pakietów do instalowania oprogramowania",
     "free-software-first-choice-description": "Używa darmowego oprogramowania jako pierwszego wyboru.",
-    "free-software-first-choice-nonfree-manual-description": "Wymaga ręcznych kroków do używania oprogramowania nie-wolnego."
+    "free-software-first-choice-nonfree-manual-description": "Wymaga ręcznych kroków do używania oprogramowania nie-wolnego.",
+    "solus-ai-usage": "Polityka AI Solus zezwala na używanie tych narzędzi, ale wymaga przejrzystości co do ich wykorzystania przez twórców."
 }

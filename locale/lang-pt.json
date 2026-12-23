@@ -405,5 +405,6 @@
     "package_manager-does-not-match": "Não corresponde ao gerenciador de pacotes que você precisa.",
     "package_manager": "Gerenciador de pacotes para instalar software",
     "free-software-first-choice-description": "Usa software livre como primeira escolha.",
-    "free-software-first-choice-nonfree-manual-description": "Requer passos manuais para usar software não livre."
+    "free-software-first-choice-nonfree-manual-description": "Requer passos manuais para usar software não livre.",
+    "solus-ai-usage": "A política de IA do Solus permite o uso dessas ferramentas, mas exige transparência sobre o seu uso pelos colaboradores."
 }

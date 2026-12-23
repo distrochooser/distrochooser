@@ -405,5 +405,6 @@
     "package_manager-does-not-match": "Tidak cocok dengan manajer paket yang kamu butuhkan.",
     "package_manager": "Pengelola paket untuk menginstal perangkat lunak",
     "free-software-first-choice-description": "Menggunakan perangkat lunak bebas sebagai pilihan utama.",
-    "free-software-first-choice-nonfree-manual-description": "Membutuhkan langkah manual untuk menggunakan perangkat lunak non-bebas."
+    "free-software-first-choice-nonfree-manual-description": "Membutuhkan langkah manual untuk menggunakan perangkat lunak non-bebas.",
+    "solus-ai-usage": "Kebijakan AI Solus mengizinkan penggunaan alat-alat ini, tetapi memerlukan transparansi tentang penggunaannya oleh para kontributor."
 }

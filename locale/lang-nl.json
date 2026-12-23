@@ -405,5 +405,6 @@
     "package_manager-does-not-match": "Komt niet overeen met je vereiste pakketbeheerder.",
     "package_manager": "Pakketbeheerder om software te installeren",
     "free-software-first-choice-description": "Gebruikt vrije software als eerste keuze.",
-    "free-software-first-choice-nonfree-manual-description": "Vereist handmatige stappen om niet-vrije software te gebruiken."
+    "free-software-first-choice-nonfree-manual-description": "Vereist handmatige stappen om niet-vrije software te gebruiken.",
+    "solus-ai-usage": "Het AI-beleid van Solus staat het gebruik van deze tools toe, maar vereist transparantie over hun gebruik door de bijdragers."
 }

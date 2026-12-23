@@ -405,5 +405,6 @@
     "package_manager-does-not-match": "Tələb olunan paket menecerinizlə uyğun gəlmir.",
     "package_manager": "Proqram təminatını quraşdırmaq üçün paket meneceri",
     "free-software-first-choice-description": "İstifadə üçün pulsuz proqram təminatını ilk seçimlə olaraq istifadə edir.",
-    "free-software-first-choice-nonfree-manual-description": "Tələb edir əl ilə addımlar non-free proqram təminatından istifadə üçün."
+    "free-software-first-choice-nonfree-manual-description": "Tələb edir əl ilə addımlar non-free proqram təminatından istifadə üçün.",
+    "solus-ai-usage": "Solus-un AI siyasəti bu alətlərdən istifadəyə icazə verir, lakin töhfəverilənlər tərəfindən onların istifadəsi haqqında şəffaflıq tələb edir."
 }

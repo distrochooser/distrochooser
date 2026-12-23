@@ -405,5 +405,6 @@
     "package_manager-does-not-match": "必要なパッケージマネージャーと一致しません。",
     "package_manager": "ソフトウェアをインストールするためのパッケージマネージャー",
     "free-software-first-choice-description": "フリーソフトウェアを第一の選択肢として使用します。",
-    "free-software-first-choice-nonfree-manual-description": "非自由なソフトウェアを使用するには手動の手順が必要です。"
+    "free-software-first-choice-nonfree-manual-description": "非自由なソフトウェアを使用するには手動の手順が必要です。",
+    "solus-ai-usage": "SolusのAIポリシーはこれらのツールを使用することを許可していますが、貢献者による利用方法について透明性を求めています。"
 }

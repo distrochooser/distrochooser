@@ -405,5 +405,6 @@
     "package_manager-does-not-match": "Δεν ταιριάζει με τον απαιτούμενο διαχειριστή πακέτων σου.",
     "package_manager": "Διαχειριστής πακέτων για την εγκατάσταση λογισμικού",
     "free-software-first-choice-description": "Χρησιμοποιεί δωρεάν λογισμικό ως πρώτη επιλογή.",
-    "free-software-first-choice-nonfree-manual-description": "Απαιτεί χειροκίνητα βήματα για τη χρήση μη ελεύθερου λογισμικού."
+    "free-software-first-choice-nonfree-manual-description": "Απαιτεί χειροκίνητα βήματα για τη χρήση μη ελεύθερου λογισμικού.",
+    "solus-ai-usage": "Η πολιτική AI του Solus επιτρέπει τη χρήση αυτών των εργαλείων, αλλά απαιτεί διαφάνεια σχετικά με τη χρήση τους από τους συνεισφέροντες."
 }
