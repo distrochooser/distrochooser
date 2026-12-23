@@ -20,17 +20,22 @@ along with this program.  If not, see <http://www.gnu.org/licenses/>.
         <label :for="id" class="form-label" :class="{ 'fw-bold': formValue }">
             <LanguageTranslation :translation-key="id" />
         </label>
-        <div class="input-group">
-            <select v-if="type == 'select' || type === 'singleSelect'" class="form-select"
-                :multiple="type !== 'singleSelect'" :id="id" v-on:change="updateValue($event, type)">
+        <div class="input-group" v-if="type == 'select' || type === 'singleSelect'">
+            <select class="form-select" :multiple="type !== 'singleSelect'" :id="id"
+                v-on:change="updateValue($event, type)">
                 <option value="" v-if="type === 'singleSelect'">-</option>
                 <option v-for="key in argKeys" :key="key" :value="key"
                     :selected="formValue.indexOf(key.toString()) !== -1">
                     {{ translateSelectValue(arg[key]) }}
                 </option>
             </select>
-            <input v-else :value="formValue.length > 0 ? formValue[0] : ''" class="form-control" :type="type" :id="id"
-                v-on:change="updateValue($event, type)">
+        </div>
+        <div class="form-check" :class="{ 'fw-bold': formValue.length > 0 }" v-else>
+            <input :value="formValue.length > 0 ? formValue[0] : ''" class="form-check-input" :type="type" :id="id"
+                v-on:change="updateValue($event, type)" :checked="formValue.length > 0">
+            <label class="form-check-label" :for="id">
+                <LanguageTranslation :translation-key="id" />
+            </label>
         </div>
         <div class="form-text" v-if="type.indexOf('elect') !== -1">
             <Icon name="ion:funnel" class="align-middle" />
@@ -76,11 +81,15 @@ onMounted(() => {
     id.value = parts[1]
     argName.value = parts[3]
     arg.value = props.widget.options[argName.value]
-    argKeys.value = Object.keys(arg.value).sort(sortFunction)
+    argKeys.value = arg.value ? Object.keys(arg.value).sort(sortFunction) : []
 
     const raw = store.metaValues.find(m => m.key == id.value)?.value
     if (raw) {
-        formValue.value = raw.split(",")
+        if (type.value == MetaFilterType.select || type.value == MetaFilterType.singleSelect) {
+            formValue.value = raw.split(",")
+        } else {
+            formValue.value = [raw]
+        }
     }
 })
 
@@ -163,6 +172,7 @@ const updateValue = async (e: Event, type: MetaFilterType) => {
             const boolValue = value == "true";
             if (!boolValue) {
                 store.removeMetaFilterArg(oldId)
+                formValue.value = []
                 return
             }
         }
