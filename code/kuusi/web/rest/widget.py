@@ -78,6 +78,7 @@ WIDGET_SERIALIZER_BASE_FIELDS = (
     "width",
     "pages",
     "widget_type",
+    "not_in_versions",
 )
 
 

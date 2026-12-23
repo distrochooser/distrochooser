@@ -32,6 +32,7 @@ from web.models import (
     FacetteRadioSelectionWidget,
     OldVersionWidget,
     ResultListFilterConfigWidget,
+    SessionVersion,
 )
 from logging import getLogger
 
@@ -77,6 +78,15 @@ def create_widgets(
                     col=get_or_default("col", properties),
                     width=get_or_default("width", properties),
                 )
+
+                new_widget.save()
+                not_in_versions = get_or_default("not_in_versions", properties)
+                if len(not_in_versions) > 0:
+                    description: str
+                    for description in not_in_versions:
+                        new_widget.not_in_versions.add(
+                            SessionVersion.objects.get(catalogue_id=description)
+                        )
 
                 new_widget.save()
                 pages = properties["pages"]
