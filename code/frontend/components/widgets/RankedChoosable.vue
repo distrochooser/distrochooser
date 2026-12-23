@@ -21,14 +21,11 @@ along with this program.  If not, see <http://www.gnu.org/licenses/>.
     <div class="col">
       <div class="card mb-4">
         <div class="card-body choosable-body" :style="styling">
-
           <div class="card-text">
             <div class="row">
               <div class="col-8">
                 <span class="choosable-position badge align-middle" :style="invertedStyling">
-                  {{
-                    isTieWithPrevious ? "=" : "" }}{{
-                    props.choosable.position }}.
+                  {{ position }}
                 </span>
                 <span class="ms-1 d-block-inline align-middle ">
                   <b>{{ props.choosable.name }}</b>
@@ -131,6 +128,19 @@ const isTieWithPrevious = computed(() => {
   }
   const previous = props.all[index - 1]
   return previous.rank === props.choosable.rank
+})
+
+const position = computed(() => {
+  // the position is calculated client sided, as some choosables might not be in the list depending on the  view settings
+  const prefix = isTieWithPrevious.value ? "=" : ""
+  let rankMap = []
+  props.all.forEach(c => {
+    if (rankMap.indexOf(c.rank) === -1) {
+      rankMap.push(c.rank)
+    }
+  })
+  const position = rankMap.indexOf(props.choosable.rank) + 1
+  return `${prefix}${position}.`
 })
 
 const onComparisonClose = () => {

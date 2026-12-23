@@ -268,7 +268,6 @@ class FeedbackWidgetSerializer(WidgetSerializer):
 
 class RankedChoosableSerializer(ChoosableSerializer):
     rank = serializers.SerializerMethodField()
-    position = serializers.SerializerMethodField()
     assignments = serializers.SerializerMethodField()
     negative_handling_active = serializers.SerializerMethodField()
 
@@ -277,7 +276,6 @@ class RankedChoosableSerializer(ChoosableSerializer):
         fields = CHOOSABLE_SERIALIZER_BASE_FIELDS + (
             "rank",
             "assignments",
-            "position",
             "negative_handling_active",
         )
 
@@ -293,13 +291,6 @@ class RankedChoosableSerializer(ChoosableSerializer):
             self.context["negative_handling_active"][obj.catalogue_id]
             if obj.catalogue_id in self.context["score_map"]
             else []
-        )
-
-    def get_position(self, obj: Choosable) -> int:
-        return (
-            self.context["position_map"][obj.catalogue_id]
-            if obj.catalogue_id in self.context["position_map"]
-            else 999999999
         )
 
     def get_description(self, obj: Choosable) -> str:
@@ -329,12 +320,6 @@ class ResultListWidgetSerializer(WidgetSerializer):
         model = ResultListWidget
         fields = WIDGET_SERIALIZER_BASE_FIELDS + ("choosables",)
 
-    def get_position(self, score_map: Dict, choosable_id: str) -> number:
-        own_score = score_map[choosable_id]["SCORE"]
-        scores = list(set(map(lambda s: s["SCORE"], score_map.values())))
-        scores.sort(reverse=True)
-        return scores.index(own_score) + 1
-
     @extend_schema_field(field=RankedChoosableSerializer(many=True))
     def get_choosables(self, obj: ResultListWidget) -> ReturnList | Any | ReturnDict:
         session: Session = self.context["session"]
@@ -349,7 +334,6 @@ class ResultListWidgetSerializer(WidgetSerializer):
         assignments_weight_map = {}
         stored_meta_filter_values = MetaFilterValue.objects.filter(session=session)
         score_map = {}
-        position_map = {}
         negative_handling_active = {}
 
         selected_facettes = selections.values_list("facette", flat=True)
@@ -487,14 +471,11 @@ class ResultListWidgetSerializer(WidgetSerializer):
                 choosable_count_with_at_least_one_assignment += 1
             if choosable_scores[FacetteAssignment.AssignmentType.POSITIVE] > 0:
                 choosable_count_with_at_least_one_positive_assignment += 1
-        for key, value in score_map.items():
-            position_map[key] = self.get_position(score_map, key)
 
         # Fill up the serialization context
         serializer = RankedChoosableSerializer(results, many=True)
         serializer.context["session"] = session
         serializer.context["score_map"] = score_map
-        serializer.context["position_map"] = position_map
         serializer.context["assignments"] = assignments_results
         serializer.context["weight_map"] = assignments_weight_map
         serializer.context["negative_handling_active"] = negative_handling_active
