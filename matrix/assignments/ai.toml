@@ -116,6 +116,6 @@ choosables = [
 ]
 how = "negative"
 sources = [
-    "solus;https://help.getsol.us/docs/packaging/ai-policy/
+    "solus;https://help.getsol.us/docs/packaging/ai-policy/"
 ]
 
