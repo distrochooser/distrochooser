@@ -19,29 +19,13 @@ along with this program.  If not, see <http://www.gnu.org/licenses/>.
     <div class="alert alert-info alert-dismissible text-center"
         v-if="sessionStore.session && sessionStore.session.banner">
         <Icon class="icon me-1 align-middle" name="ion:megaphone-sharp"></Icon>
-        <span v-for="(part, key) in parts" :key="key">
-            <span v-if="part.type == 'text'">
-                {{ part.content }}
-            </span>
-            <a v-else :href="part.content">
-                {{ part.content }}
-            </a>
+        <span>
+            {{ sessionStore.__i(sessionStore.session.banner) }}
         </span>
     </div>
 </template>
 <script lang="ts" setup>
-import { computed } from 'vue';
 import { useSessionStore } from '../states/session';
-import { getTextParts } from '../util/texts';
 
 let sessionStore = useSessionStore();
-const parts = computed(() => {
-    if (!sessionStore.session || !sessionStore.session.banner) {
-        return []
-    }
-    const pattern = /https\:\/\/[^\s]+/gm
-    const actualText = sessionStore.__i(sessionStore.session.banner)
-
-    return getTextParts(actualText, pattern)
-});
 </script>
