@@ -30,6 +30,11 @@ meta_name = "package_manager"
 meta_value = "apt"
 
 [[meta]]
+choosable="mxlinux"
+meta_name = "package_manager"
+meta_value = "apt"
+
+[[meta]]
 choosable="devuan"
 meta_name = "package_manager"
 meta_value = "apt"

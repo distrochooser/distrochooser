@@ -253,7 +253,6 @@ icon = "ion:settings-outline"
 [widget.selection.administration-page-widget-name]
 topic = "administration"
 pages = ["administration-page"]
-not_in_versions = ["simplified"]
 
 [widget.metafilter.package_manager-selection]
 structure = [
