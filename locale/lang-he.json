@@ -403,5 +403,7 @@
     "zorinos-description": "‏Zorin OS היא הפצה שמתמקדת במתחילים ומספקת ממשק דמוי Windows",
     "package_manager-matches": "תואם למנהל החבילות שאתה רוצה",
     "package_manager-does-not-match": "לא תואם למנהל החבילות הנדרש שלך.",
-    "package_manager": "מנהל חבילות להתקנת תוכנה"
+    "package_manager": "מנהל חבילות להתקנת תוכנה",
+    "free-software-first-choice-description": "משתמש בתוכנה חינמית כבחירה ראשונה.",
+    "free-software-first-choice-nonfree-manual-description": "דורש צעדים ידניים כדי להשתמש בתוכנה לא חופשית."
 }

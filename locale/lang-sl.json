@@ -403,5 +403,7 @@
     "zorinos-description": "Zorin OS je distribucija Linuxa, osredotočena na začetnike, z uporabniškim vmesnikom, podobnim sistemu Windows",
     "package_manager-matches": "Ugađa tvojem želenoemu menedžerju paketov",
     "package_manager-does-not-match": "Ne ustreza z zahtevanim upravljalcem paketov.",
-    "package_manager": "Paketni upravitelj za namestitev programske opreme"
+    "package_manager": "Paketni upravitelj za namestitev programske opreme",
+    "free-software-first-choice-description": "Uporablja brezplačno opremo kot prvi izbirok.",
+    "free-software-first-choice-nonfree-manual-description": "Za uporabo ne-brezno programski opreme je potreben ročni postopek."
 }

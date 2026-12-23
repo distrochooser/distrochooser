@@ -403,5 +403,7 @@
     "zorinos-description": "Zorin OS, Windows benzeri bir kullanıcı arayüzü ile başlangıç odaklı bir dağıtımdır",
     "package_manager-matches": "İstediğin paket yöneticisiyle eşleşir",
     "package_manager-does-not-match": "Gereksinim duyduğunuz paket yöneticisiyle eşleşmiyor.",
-    "package_manager": "Yazılım yüklemek için paket yöneticisi"
+    "package_manager": "Yazılım yüklemek için paket yöneticisi",
+    "free-software-first-choice-description": "Serbest yazılımı ilk tercih olarak kullanır.",
+    "free-software-first-choice-nonfree-manual-description": "Serbest olmayan yazılımı kullanmak için manuel adımlar gerektirir."
 }

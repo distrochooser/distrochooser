@@ -403,5 +403,7 @@
     "zorinos-description": "Zorin OS 是一款面向初学者的 Linux 发行版，拥有类似 Windows 的用户界面$",
     "package_manager-matches": "匹配你想要的包管理器",
     "package_manager-does-not-match": "与您所需的包管理器不匹配。",
-    "package_manager": "用于安装软件的包管理器"
+    "package_manager": "用于安装软件的包管理器",
+    "free-software-first-choice-description": "将免费软件作为首选使用。",
+    "free-software-first-choice-nonfree-manual-description": "使用非自由软件需要手动步骤。"
 }

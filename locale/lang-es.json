@@ -403,5 +403,7 @@
     "zorinos-description": "Zorin OS es una distribución enfocada para principiantes con una interfaz de usuario similar a Windows",
     "package_manager-matches": "Coincide con tu gestor de paquetes deseado",
     "package_manager-does-not-match": "No coincide con el gestor de paquetes que necesitas.",
-    "package_manager": "Gestor de paquetes para instalar software"
+    "package_manager": "Gestor de paquetes para instalar software",
+    "free-software-first-choice-description": "Usa software libre como primera opción.",
+    "free-software-first-choice-nonfree-manual-description": "Requiere pasos manuales para usar software no libre."
 }

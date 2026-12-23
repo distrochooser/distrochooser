@@ -110,9 +110,35 @@ sources = [
 
 # Distros with a separate repo which contains non-free software
 
-# Debian main vs. non-free
-# Fedora free vs. RPMFusion
-# Arch free vs AUR
+[assignment.free-software-first-choice]
+facettes = ["license-open-source"]
+choosables = [
+    "debian",
+    "fedora",
+    "arch"
+]
+how = "positive"
+sources = [
+    "debian;https://wiki.debian.org/DebianSoftware#Non-Free_Software_.28e.g._Adobe.27s_Flash.29",
+    "fedora;https://en.wikipedia.org/wiki/Fedora_Linux#Software",
+    "arch;https://manual.archlinux.page/package-guidelines/non-free/"
+]
+
+[assignment.free-software-first-choice-nonfree-manual]
+facettes = ["proprietary-okay-when-working"]
+choosables = [
+    "debian",
+    "fedora",
+    "arch"
+]
+how = "neutral"
+sources = [
+    "debian;https://wiki.debian.org/DebianSoftware#Non-Free_Software_.28e.g._Adobe.27s_Flash.29",
+    "fedora;https://en.wikipedia.org/wiki/Fedora_Linux#Software",
+    "arch;https://manual.archlinux.page/package-guidelines/non-free/"
+]
+
+
 # Artif free vs. AUR 
 # RHEL free +x
 # Rocky free +x

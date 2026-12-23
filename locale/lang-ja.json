@@ -403,5 +403,7 @@
     "zorinos-description": "Zorin OS は、Windows ライクなユーザーインターフェースを備えた、初心者向けのディストリビューションです。",
     "package_manager-matches": "希望のパッケージマネージャーに合っています",
     "package_manager-does-not-match": "必要なパッケージマネージャーと一致しません。",
-    "package_manager": "ソフトウェアをインストールするためのパッケージマネージャー"
+    "package_manager": "ソフトウェアをインストールするためのパッケージマネージャー",
+    "free-software-first-choice-description": "フリーソフトウェアを第一の選択肢として使用します。",
+    "free-software-first-choice-nonfree-manual-description": "非自由なソフトウェアを使用するには手動の手順が必要です。"
 }

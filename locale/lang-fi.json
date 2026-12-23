@@ -403,5 +403,7 @@
     "zorinos-description": "Zorin OS on aloittelijoille suunnattu jakelu jossa on Windows tyyppinen käyttöliittymä",
     "package_manager-matches": "Vastaa haluamaasi pakettienhallintaa",
     "package_manager-does-not-match": "Ei sovi vaaditun paketinhallinnan kanssa.",
-    "package_manager": "Paketinhallinnoija ohjelmistojen asentamiseen"
+    "package_manager": "Paketinhallinnoija ohjelmistojen asentamiseen",
+    "free-software-first-choice-description": "Käyttää ilmaista ohjelmistoa ensisijaisena valintana.",
+    "free-software-first-choice-nonfree-manual-description": "Vaatii manuaalisia vaiheita vapaiden ulkopuolisten ohjelmistojen käyttöön."
 }

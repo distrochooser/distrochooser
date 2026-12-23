@@ -403,5 +403,7 @@
     "zorinos-description": "ZorinOS ist eine benutzerfreundliche Distribution mit an Windows erinnernder Oberfläche",
     "package_manager-matches": "Passt zu deinem gewünschten Paketmanager",
     "package_manager-does-not-match": "Passt nicht zu deinem benötigten Paketmanager.",
-    "package_manager": "Paketmanager zur Installation von Software"
+    "package_manager": "Paketmanager zur Installation von Software",
+    "free-software-first-choice-description": "Nutzt freie Software als erste Wahl.",
+    "free-software-first-choice-nonfree-manual-description": "Erfordert manuelle Schritte zur Nutzung nicht-freier Software."
 }

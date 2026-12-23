@@ -403,5 +403,7 @@
     "zorinos-description": "Το Zorin OS είναι μια διανομή που εστιάζει σε αρχάριους που μοιάζει με τα Windows",
     "package_manager-matches": "Ταιριάζει με τον επιθυμητό διαχειριστή πακέτων σου",
     "package_manager-does-not-match": "Δεν ταιριάζει με τον απαιτούμενο διαχειριστή πακέτων σου.",
-    "package_manager": "Διαχειριστής πακέτων για την εγκατάσταση λογισμικού"
+    "package_manager": "Διαχειριστής πακέτων για την εγκατάσταση λογισμικού",
+    "free-software-first-choice-description": "Χρησιμοποιεί δωρεάν λογισμικό ως πρώτη επιλογή.",
+    "free-software-first-choice-nonfree-manual-description": "Απαιτεί χειροκίνητα βήματα για τη χρήση μη ελεύθερου λογισμικού."
 }

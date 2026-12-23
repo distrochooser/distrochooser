@@ -403,5 +403,7 @@
     "zorinos-description": "Zorin OS là bản phân phối tập trung cho người mới bắt đầu với giao diện người dùng giống Windows",
     "package_manager-matches": "Phù hợp với trình quản lý gói bạn mong muốn",
     "package_manager-does-not-match": "Không khớp với trình quản lý gói yêu cầu của bạn.",
-    "package_manager": "Trình quản lý gói để cài đặt phần mềm"
+    "package_manager": "Trình quản lý gói để cài đặt phần mềm",
+    "free-software-first-choice-description": "Sử dụng phần mềm miễn phí là lựa chọn hàng đầu.",
+    "free-software-first-choice-nonfree-manual-description": "Yêu cầu các bước thủ công để sử dụng phần mềm không tự do."
 }

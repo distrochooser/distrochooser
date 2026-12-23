@@ -403,5 +403,7 @@
     "zorinos-description": "ZorinOS isch e benutzerfründlechi Distribution mitere Oberflechi wo a Windows erinneret",
     "package_manager-matches": "Stimmt mit dim gwünschte Paketmanager",
     "package_manager-does-not-match": "(A direct technical translation is necessary without glossary context)",
-    "package_manager": "Software-Installations-Paketmanager"
+    "package_manager": "Software-Installations-Paketmanager",
+    "free-software-first-choice-description": "Uses free software as a first choice.",
+    "free-software-first-choice-nonfree-manual-description": "(Not translated due to ambiguous context)"
 }

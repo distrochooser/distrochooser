@@ -403,5 +403,7 @@
     "zorinos-description": "Zorin OS, Windows-a bənzər istifadəçi interfeysi ilə yeni başlayanlar mərkəzli paylanmadır",
     "package_manager-matches": "Uyğun paket menecerinizlə uyğun gəlir",
     "package_manager-does-not-match": "Tələb olunan paket menecerinizlə uyğun gəlmir.",
-    "package_manager": "Proqram təminatını quraşdırmaq üçün paket meneceri"
+    "package_manager": "Proqram təminatını quraşdırmaq üçün paket meneceri",
+    "free-software-first-choice-description": "İstifadə üçün pulsuz proqram təminatını ilk seçimlə olaraq istifadə edir.",
+    "free-software-first-choice-nonfree-manual-description": "Tələb edir əl ilə addımlar non-free proqram təminatından istifadə üçün."
 }
