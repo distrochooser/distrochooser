@@ -30,12 +30,20 @@ along with this program.  If not, see <http://www.gnu.org/licenses/>.
                 </option>
             </select>
         </div>
-        <div class="form-check" :class="{ 'fw-bold': formValue.length > 0 }" v-else>
+        <div class="form-check" :class="{ 'fw-bold': formValue.length > 0 }"
+            v-else-if="type === MetaFilterType.checkbox || type === MetaFilterType.radio">
             <input :value="formValue.length > 0 ? formValue[0] : ''" class="form-check-input" :type="type" :id="id"
                 v-on:change="updateValue($event, type)" :checked="formValue.length > 0">
             <label class="form-check-label" :for="id">
                 <LanguageTranslation :translation-key="id" />
             </label>
+        </div>
+
+        <div class="mb-3" :class="{ 'fw-bold': formValue.length > 0 }" v-else>
+            <div class="input-group">
+                <input type="number" class="form-control" :id="id" :value="formValue.length > 0 ? formValue[0] : ''"
+                    v-on:change="updateValue($event, type)">
+            </div>
         </div>
         <div class="form-text" v-if="type.indexOf('elect') !== -1">
             <Icon name="ion:funnel" class="align-middle" />
