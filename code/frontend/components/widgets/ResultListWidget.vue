@@ -46,7 +46,7 @@ along with this program.  If not, see <http://www.gnu.org/licenses/>.
         </div>
       </div>
     </div>
-    <div class="alert alert-warning" v-if="filterHidesChoosables">
+    <div class="alert alert-warning" v-if="filterHidesChoosables && areThereEvenChoosables">
       <Icon name="ion:funnel-sharp" class="me-1 align-middle" />
       <LanguageTranslation translation-key="filter_hides_choosables" />.
       <a href="#" @click.prevent="store.mustHavePositiveMatch = false" class="ms-1 d-block mt-1">
@@ -87,6 +87,8 @@ const orderedChoosables = computed(() => props.widget.choosables.sort(
 ).filter(
   c => store.mustHaveAnyMatch ? c.assignments.length > 0 : true /* TODO: Might become an UI element, but currently it is just a silent filter */
 ).filter(c => store.mustHavePositiveMatch ? c.assignments.filter(a => a.assignmentType === AssignmentTypeEnum.Positive).length > 0 : true))
+
+const areThereEvenChoosables = computed(() => props.widget.choosables.filter(c => store.mustHaveAnyMatch ? c.assignments.length > 0 : true).length > 0)
 
 const filterHidesChoosables = computed(() => store.mustHavePositiveMatch && props.widget.choosables.length !== orderedChoosables.value.length)
 
