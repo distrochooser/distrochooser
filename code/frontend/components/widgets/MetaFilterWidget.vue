@@ -18,7 +18,7 @@ along with this program.  If not, see <http://www.gnu.org/licenses/>.
 <template>
     <div class="row mt-2" v-for="(row, row_key) in props.widget.structure" :key="row_key">
         <div class="col" v-for="(cell, col_key) in row" :key="col_key">
-            <Cell :cell-string="cell" :widget="widget" />
+            <Cell :cell-string="cell" :widget="widget" :key="cell" />
         </div>
     </div>
 </template>

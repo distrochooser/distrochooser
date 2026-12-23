@@ -17,10 +17,9 @@ along with this program.  If not, see <http://www.gnu.org/licenses/>.
 -->
 <template>
     <div class="mb-1">
-        <label :for="id" class="form-label" :class="{ 'fw-bold': storedFormValue }">
+        <label :for="id" class="form-label" :class="{ 'fw-bold': formValue }">
             <LanguageTranslation :translation-key="id" />
         </label>
-
         <div class="input-group">
             <select v-if="type == 'select' || type === 'singleSelect'" class="form-select"
                 :multiple="type !== 'singleSelect'" :id="id" v-on:change="updateValue($event, type)">
@@ -44,9 +43,8 @@ along with this program.  If not, see <http://www.gnu.org/licenses/>.
     </div>
 </template>
 <script lang="ts" setup>
-import { useState } from 'nuxt/app';
 import { useSessionStore } from '../../../states/session';
-import { computed, ref, type ComputedRef } from 'vue';
+import { onMounted, ref } from 'vue';
 import type { MetaFilterWidget } from '../../../sdk';
 import ImportanceButtons from '../importance/ImportanceButtons.vue';
 
@@ -65,18 +63,32 @@ enum MetaFilterType {
 
 const props = defineProps<MetaFilterCellProps>();
 
-const type: ComputedRef<MetaFilterType> = computed<MetaFilterType>(() => MetaFilterType[props.cellString.split('.')[0]])
-const id: ComputedRef<string> = computed(() => props.cellString.split('.')[1])
-const argName: ComputedRef<string> = computed(() => props.cellString.split('.')[3])
-const arg = computed(() => props.widget.options[argName.value])
-const formValue = useState<string[]>(props.cellString, () => [])
-const storedFormValue = computed(() => store.metaValues.find(m => m.key == id.value)?.value)
+const type = ref<MetaFilterType>(MetaFilterType.number)
+const id = ref<string>("")
+const argName = ref<string>("")
+const arg = ref({})
+const formValue = ref<string[]>([])
+const argKeys = ref<string[]>([])
+onMounted(() => {
+    // set up properties
+    const parts = props.cellString.split('.')
+    type.value = MetaFilterType[parts[0]]
+    id.value = parts[1]
+    argName.value = parts[3]
+    arg.value = props.widget.options[argName.value]
+    argKeys.value = Object.keys(arg.value).sort(sortFunction)
+
+    const raw = store.metaValues.find(m => m.key == id.value)?.value
+    if (raw) {
+        formValue.value = raw.split(",")
+    }
+})
+
 
 const sortFunction = (a: string, b: string) => {
     return a.localeCompare(b)
 }
 
-const argKeys = computed(() => Object.keys(arg.value).sort(sortFunction))
 
 const getValue = (el: HTMLInputElement, type: MetaFilterType): string => {
     if (el === null) {
