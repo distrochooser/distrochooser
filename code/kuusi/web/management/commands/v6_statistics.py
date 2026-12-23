@@ -138,7 +138,7 @@ class Command(BaseCommand):
                         if "android-app://" in key:
                             key = "Android apps"
                         elif base_url in key:
-                            key = "Self refer"  # TODO: make a configuration
+                            key = "Self refer"
                         else:
                             if not key.startswith("http"):
                                 key = f"http://{key}"
