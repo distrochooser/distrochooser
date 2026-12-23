@@ -309,7 +309,7 @@ class FacetteAssignmentAdmin(admin.ModelAdmin):
 
 
 class GlossaryAdmin(admin.ModelAdmin):
-    list_display = ("key", "value", "links")
+    list_display = ("key", "definition", "links")
 
 
 [

@@ -23,5 +23,5 @@ from web.models import Choosable, Session
 
 class Glossary(models.Model):
     key = models.CharField(null=False, blank=False)
-    value = models.CharField(null=False, blank=False)
+    definition = models.TextField(null=False, blank=False)
     links = models.CharField(null=True, blank=True, default=None)

@@ -14,8 +14,14 @@
 # You should have received a copy of the GNU Affero General Public License
 # along with this program.  If not, see <http://www.gnu.org/licenses/>.
 
-#[glossary.example]
-#value="glossary-example"
-#links=[
-#    "http://example.com"
-#]
+[glossary.glossary-rolling-release]
+definition="glossary-rolling-release-definition"
+links=[
+    "https://de.wikipedia.org/wiki/Rolling_Release"
+]
+
+[glossary.glossary-point-release]
+definition="glossary-point-release-definition"
+links=[
+    "https://en.wikipedia.org/wiki/Patch_release"
+]

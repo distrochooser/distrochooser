@@ -20,12 +20,10 @@ along with this program.  If not, see <http://www.gnu.org/licenses/>.
     :class="{ 'needs-translation': sessionStore.isTranslating && isUntranslated, 'hover-translation': sessionStore.isTranslating }">
     <span v-for="(value, key) in computedValueWithGlossary" :key="key">
       <span v-if="value.type == 'text'">{{ value.content }}</span>
-      <span href="#" @click="showGlossaryEntry(value.content)" v-else>
-        <span class="glossary-entry" :title="sessionStore.__i(value.replacement)">{{ value.content
-          }}</span>
+      <span v-else>
+        <span class="glossary-entry" :title="sessionStore.__i(value.definition)">{{ sessionStore.__i(value.key)
+        }}</span>
       </span>
-      <GlossaryCard v-if="shownGlossaryEntries.indexOf(value.content) !== -1" :glossary-entry="value"
-        :on-close="(key) => hideGlossaryEntry(key)" />
     </span>
     <span class="fs-6 top-0 start-100 translate-middle badge rounded-pill bg-warning translation-tooltip"
       v-if="sessionStore.isTranslating && proposals.length > 0">
@@ -42,8 +40,7 @@ along with this program.  If not, see <http://www.gnu.org/licenses/>.
 import { computed, ref, watch } from 'vue';
 import { useSessionStore } from '../states/session';
 import TranslationEditor from './TranslationEditor.vue';
-import { getTextParts } from '../util/texts.ts';
-import GlossaryCard from './GlossaryCard.vue';
+import { getTextPartsWithGlossary, type TextPart } from '../util/texts.ts';
 
 interface TranslationProps {
   translationKey: string;
@@ -54,47 +51,13 @@ const sessionStore = useSessionStore();
 const props = defineProps<TranslationProps>();
 const computedValue = computed(() => sessionStore.__i(props.translationKey))
 
-const shownGlossaryEntries = ref<string[]>([])
 
-const showGlossaryEntry = (key: string) => {
-  if (props.noClicks) {
-    return;
-  }
-  shownGlossaryEntries.value.push(key)
-}
-const hideGlossaryEntry = (key: string) => {
-  shownGlossaryEntries.value = shownGlossaryEntries.value.filter(v => v !== key)
-}
-
-const computedValueWithGlossary = computed(() => {
-  let parts = getTextParts(computedValue.value, null)
+const computedValueWithGlossary = computed((): TextPart[] => {
+  let parts = getTextPartsWithGlossary(computedValue.value, null, [])
   if (sessionStore.session.glossary.length == 0) {
     return parts
   }
-  let finalParts = []
-  parts.forEach(part => {
-    if (part.type == "text") {
-      for (const entry of sessionStore.session.glossary) {
-        if (part.content.toLowerCase().indexOf(entry.key.toLowerCase()) !== -1) {
-          const newParts = getTextParts(part.content, new RegExp(entry.key, "g"))
-          if (newParts.length > 0) {
-            finalParts.push(...newParts.map(v => {
-              if (v.type === "match") {
-                v.replacement = entry.value
-              }
-              return v
-            }))
-          } else {
-            finalParts.push(part)
-          }
-        } else {
-          finalParts.push(part)
-        }
-      }
-    }
-  })
-
-  return finalParts
+  return getTextPartsWithGlossary(computedValue.value, new RegExp(/glossary:[a-z\-]+/, "gm"), sessionStore.session.glossary)
 })
 
 const isAdded = computed(() => sessionStore.languageFeedback.filter(l => l.session == sessionStore.session.id && l.languageKey == props.translationKey).length != 0)

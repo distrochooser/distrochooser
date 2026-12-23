@@ -1,3 +1,5 @@
+import type { Glossary } from "../sdk";
+
 /*
 distrochooser
 Copyright (C) 2014-2026 Christoph Müller <distrochooser@chmr.eu>
@@ -16,14 +18,15 @@ You should have received a copy of the GNU Affero General Public License
 along with this program.  If not, see <http://www.gnu.org/licenses/>.
 */
 export interface TextPart {
+    key?: string;
+    definition?: string;
     type: "text" | "match",
     content: string;
-    replacement?: string
 }
-export const getTextParts = (actualText: string, pattern: RegExp | null) => {
+export const getTextPartsWithGlossary = (actualText: string, pattern: RegExp | null, replacements: Glossary[]): TextPart[] => {
     let result: TextPart[] = []
 
-    if (!pattern) {
+    if (!pattern || actualText.indexOf("glossary:") === -1) {
         return [
             {
                 type: "text",
@@ -34,22 +37,35 @@ export const getTextParts = (actualText: string, pattern: RegExp | null) => {
 
     const matches = [...actualText.matchAll(pattern)];
     let rawText = actualText
-    matches.forEach((l) => rawText = rawText.replace(l.toString(), "#"))
-    const rawParts = rawText.split("#")
-    rawParts.forEach((value) => {
-        if (value) {
-            const nextMatch = matches[result.length]
-            result.push({
-                "type": "text",
-                "content": value
-            })
-            if (nextMatch) {
-                result.push({
-                    "type": "match",
-                    "content": nextMatch.toString()
-                })
-            }
-        }
+    matches.forEach(match => {
+        const matchText = match[0]
+        const index = rawText.indexOf(matchText)
+        const textBefore = rawText.substring(0, index)
+        let textAfter = rawText.substring(index)
+
+        const key = matchText.replace("glossary:", "")
+
+        result.push({
+            "type": "text",
+            "content": textBefore,
+        })
+        result.push({
+            "type": "match",
+            "key": key,
+            "content": matchText,
+            "definition": replacements.find(r => r.key == key).definition
+        })
+
+        textAfter = textAfter.replace(matchText, "")
+
+        rawText = textAfter
     })
+    if (rawText.length > 0) {
+
+        result.push({
+            "type": "text",
+            "content": rawText
+        })
+    }
     return result
 }

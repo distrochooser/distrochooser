@@ -34,7 +34,7 @@ def create_glossary(_: Callable, haystack: Dict) -> List[Glossary]:
 
         links_str = ",".join(properties["links"])
         links_str = links_str.strip(",")
-        entry = Glossary(key=key, value=properties["value"], links=links_str)
+        entry = Glossary(key=key, definition=properties["definition"], links=links_str)
         entry.save()
 
         results.append(entry)

@@ -293,7 +293,7 @@ not_in_versions = ["simplified"]
 [page.updates-page]
 index=18
 next_page = "result-page"
-hide_help = true
+hide_help = false
 not_in_versions = ["simplified"]
 icon = "ion:md-cloud-download"
 
