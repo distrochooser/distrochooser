@@ -115,13 +115,19 @@ facettes = ["license-open-source"]
 choosables = [
     "debian",
     "fedora",
-    "arch"
+    "arch",
+    "opensuse",
+    "solus",
+    "elementary"
 ]
 how = "positive"
 sources = [
     "debian;https://wiki.debian.org/DebianSoftware#Non-Free_Software_.28e.g._Adobe.27s_Flash.29",
     "fedora;https://en.wikipedia.org/wiki/Fedora_Linux#Software",
-    "arch;https://manual.archlinux.page/package-guidelines/non-free/"
+    "arch;https://manual.archlinux.page/package-guidelines/non-free/",
+    "opensuse;https://en.opensuse.org/Category:Non-OSS",
+    "solus;https://help.getsol.us/docs/packaging/procedures/package-inclusion/", # TODO: Maybe move into own with different severity
+    "elementary;https://elementary.io/open-source"
 ]
 
 [assignment.free-software-first-choice-nonfree-manual]
@@ -129,24 +135,20 @@ facettes = ["proprietary-okay-when-working"]
 choosables = [
     "debian",
     "fedora",
-    "arch"
+    "arch",
+    "opensuse"
 ]
 how = "neutral"
 sources = [
     "debian;https://wiki.debian.org/DebianSoftware#Non-Free_Software_.28e.g._Adobe.27s_Flash.29",
     "fedora;https://en.wikipedia.org/wiki/Fedora_Linux#Software",
-    "arch;https://manual.archlinux.page/package-guidelines/non-free/"
+    "arch;https://manual.archlinux.page/package-guidelines/non-free/",
+    "opensuse;https://en.opensuse.org/Package_repositories"
 ]
 
 
-# Artif free vs. AUR 
-# RHEL free +x
-# Rocky free +x
-# suse manual https://en.opensuse.org/SDB:NVIDIA_drivers
-
-# elementary requires manual install
-# cachy requires manual install 
-# asahi?
-# Solus https://en.wikipedia.org/wiki/Solus_(operating_system)#Software_availability
-
-
+# TODO: Artix free vs. AUR  -> no mapping, as I cannot find anything citeable here
+# TODO: RHEL free +x
+# TODO: Rocky free +x
+# TODO: Asahi 
+# TODO: CachyOS
