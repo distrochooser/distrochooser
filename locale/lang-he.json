@@ -400,5 +400,8 @@
     "years_old": "שנים",
     "zorin-pro-description": "ישנה גרסה 'Zorin Pro' עם תצוגות ממשק משתמש נוספות ותמיכה טכנית.",
     "zorinos-census-description": "אם לא יוסר או יימחק במהלך ההתקנה, הכלי 'zorin-os-census' ישלח פינג לשרתי היצרן למטרות סטטיסטיות.",
-    "zorinos-description": "‏Zorin OS היא הפצה שמתמקדת במתחילים ומספקת ממשק דמוי Windows"
+    "zorinos-description": "‏Zorin OS היא הפצה שמתמקדת במתחילים ומספקת ממשק דמוי Windows",
+    "package_manager-matches": "תואם למנהל החבילות שאתה רוצה",
+    "package_manager-does-not-match": "לא תואם למנהל החבילות הנדרש שלך.",
+    "package_manager": "מנהל חבילות להתקנת תוכנה"
 }

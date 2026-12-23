@@ -185,6 +185,7 @@ class ChoosableMeta(models.Model):
         VARIANT = "VARIANT", _("VARIANT")
         BG_COLOR = "BG_COLOR", _("BG_COLOR")
         FG_COLOR = "FG_COLOR", _("FG_COLOR")
+        PACKAGE_MANAGER = "PACKAGE_MANAGER", _("PACKAGE_MANAGER")
 
     @property
     def meta_type(self) -> str:

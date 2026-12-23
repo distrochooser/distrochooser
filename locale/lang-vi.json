@@ -400,5 +400,8 @@
     "years_old": "tuổi",
     "zorin-pro-description": "Có một phiên bản 'Zorin Pro' với các bố cục giao diện người dùng bổ sung và hỗ trợ kỹ thuật.",
     "zorinos-census-description": "Nếu không gỡ cài đặt hoặc loại trừ trong quá trình cài đặt, công cụ 'zorin-os-census' sẽ ping các máy chủ của nhà sản xuất cho các mục đích thống kê.",
-    "zorinos-description": "Zorin OS là bản phân phối tập trung cho người mới bắt đầu với giao diện người dùng giống Windows"
+    "zorinos-description": "Zorin OS là bản phân phối tập trung cho người mới bắt đầu với giao diện người dùng giống Windows",
+    "package_manager-matches": "Phù hợp với trình quản lý gói bạn mong muốn",
+    "package_manager-does-not-match": "Không khớp với trình quản lý gói yêu cầu của bạn.",
+    "package_manager": "Trình quản lý gói để cài đặt phần mềm"
 }

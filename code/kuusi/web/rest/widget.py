@@ -211,11 +211,13 @@ class MetaFilterWidgetSerializer(WidgetSerializer):
             "archs": ChoosableMeta.MetaName.ARCHS,
             "countries": ChoosableMeta.MetaName.OPERATIONAL_CENTER,
             "major_update_interval": ChoosableMeta.MetaName.MAJOR_UPDATE_INTERVAL,
+            "package_manager": ChoosableMeta.MetaName.PACKAGE_MANAGER,
         }
         option_values = {
             "archs": self._get_option_values,
             "countries": self._get_option_values,
             "major_update_interval": self._get_interval_values,
+            "package_manager": self._get_option_values,
         }
 
         option_names = {"countries": self._translate_countries}

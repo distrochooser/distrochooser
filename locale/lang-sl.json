@@ -400,5 +400,8 @@
     "years_old": "let",
     "zorin-pro-description": "Obstaja variant 'Zorin Pro' z dodatnimi zasloni interfejsa in tehnično podporo.",
     "zorinos-census-description": "Če storitev 'zorin-os-census' ne odstranite ali izključite med namestitvijo, bo orodje 'zorin-os-census' pošiljal ping na serverje proizvajalca za statistične namene.",
-    "zorinos-description": "Zorin OS je distribucija Linuxa, osredotočena na začetnike, z uporabniškim vmesnikom, podobnim sistemu Windows"
+    "zorinos-description": "Zorin OS je distribucija Linuxa, osredotočena na začetnike, z uporabniškim vmesnikom, podobnim sistemu Windows",
+    "package_manager-matches": "Ugađa tvojem želenoemu menedžerju paketov",
+    "package_manager-does-not-match": "Ne ustreza z zahtevanim upravljalcem paketov.",
+    "package_manager": "Paketni upravitelj za namestitev programske opreme"
 }

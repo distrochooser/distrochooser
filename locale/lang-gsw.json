@@ -400,5 +400,8 @@
     "years_old": "Johr alt",
     "zorin-pro-description": "Eita he'n ebe'n 'Zorin Pro' mit widderegei UI-Louts und Tech-Support.",
     "zorinos-census-description": "Wänn 'zorin-os-census' nöd deinstalliert oder bim Installiere usgschlosse wird, sendet ds Tool 'zorin-os-census' für Statistikzueg zu de Hersteller-Server. ",
-    "zorinos-description": "ZorinOS isch e benutzerfründlechi Distribution mitere Oberflechi wo a Windows erinneret"
+    "zorinos-description": "ZorinOS isch e benutzerfründlechi Distribution mitere Oberflechi wo a Windows erinneret",
+    "package_manager-matches": "Stimmt mit dim gwünschte Paketmanager",
+    "package_manager-does-not-match": "(A direct technical translation is necessary without glossary context)",
+    "package_manager": "Software-Installations-Paketmanager"
 }

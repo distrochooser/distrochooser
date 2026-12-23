@@ -400,5 +400,8 @@
     "years_old": "歳",
     "zorin-pro-description": "「Zorin Pro」というバリアントがあり、追加のユーザーインターフェースレイアウトと技術サポートが付属しています。",
     "zorinos-census-description": "インストール時にアンインストールまたは除外されない限り、ツール「zorin-os-census」は統計目的でメーカーのサーバーにpingを送信します。",
-    "zorinos-description": "Zorin OS は、Windows ライクなユーザーインターフェースを備えた、初心者向けのディストリビューションです。"
+    "zorinos-description": "Zorin OS は、Windows ライクなユーザーインターフェースを備えた、初心者向けのディストリビューションです。",
+    "package_manager-matches": "希望のパッケージマネージャーに合っています",
+    "package_manager-does-not-match": "必要なパッケージマネージャーと一致しません。",
+    "package_manager": "ソフトウェアをインストールするためのパッケージマネージャー"
 }

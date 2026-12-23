@@ -400,5 +400,8 @@
     "years_old": "yaşındadır",
     "zorin-pro-description": "“Zorin Pro” adlı bir variant var",
     "zorinos-census-description": "Əgər uninstall olunmasa və ya quraşdırma zamanı istisna edilməsə, 'zorin-os-census' aləti statistik məqsədlər üçün istehsalçı serverlərinə ping göndərəcək.",
-    "zorinos-description": "Zorin OS, Windows-a bənzər istifadəçi interfeysi ilə yeni başlayanlar mərkəzli paylanmadır"
+    "zorinos-description": "Zorin OS, Windows-a bənzər istifadəçi interfeysi ilə yeni başlayanlar mərkəzli paylanmadır",
+    "package_manager-matches": "Uyğun paket menecerinizlə uyğun gəlir",
+    "package_manager-does-not-match": "Tələb olunan paket menecerinizlə uyğun gəlmir.",
+    "package_manager": "Proqram təminatını quraşdırmaq üçün paket meneceri"
 }

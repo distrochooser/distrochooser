@@ -400,5 +400,8 @@
     "years_old": "歲",
     "zorin-pro-description": "有一個名為「Zorin Pro」的變體，它提供額外的使用者介面佈局和技術支援。",
     "zorinos-census-description": "如果未在安裝過程中卸載或排除，工具 'zorin-os-census' 將會向製造商伺服器發送 ping 以進行統計目的。",
-    "zorinos-description": "Zorin OS 是一款專注於初學者的 Linux 發行版，具有類似 Windows 的使用者介面"
+    "zorinos-description": "Zorin OS 是一款專注於初學者的 Linux 發行版，具有類似 Windows 的使用者介面",
+    "package_manager-matches": "符合您所期望的套件管理員",
+    "package_manager-does-not-match": "與您所需的套件管理器不匹配。",
+    "package_manager": "用於安裝軟件的套件管理器"
 }

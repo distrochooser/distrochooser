@@ -400,5 +400,8 @@
     "years_old": "vuotta",
     "zorin-pro-description": "On olemassa variantti nimeltä 'Zorin Pro'",
     "zorinos-census-description": "Jos 'zorin-os-census' ei poisteta asennuksesta eikä sitä ole suljettu pois asennuksen aikana, työkalu 'zorin-os-census' lähettää pingi valmistajan palvelimille tilastollisten tarkoituksiin.",
-    "zorinos-description": "Zorin OS on aloittelijoille suunnattu jakelu jossa on Windows tyyppinen käyttöliittymä"
+    "zorinos-description": "Zorin OS on aloittelijoille suunnattu jakelu jossa on Windows tyyppinen käyttöliittymä",
+    "package_manager-matches": "Vastaa haluamaasi pakettienhallintaa",
+    "package_manager-does-not-match": "Ei sovi vaaditun paketinhallinnan kanssa.",
+    "package_manager": "Paketinhallinnoija ohjelmistojen asentamiseen"
 }

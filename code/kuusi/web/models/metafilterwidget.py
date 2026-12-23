@@ -44,6 +44,7 @@ class MetaFilterWidgetElement:
             "filter_archs": self.filter_archs,
             "filter_countries": self.filter_countries,
             "filter_by_update_interval": self.filter_by_update_interval,
+            "filter_package_manager": self.filter_package_manager,
         }
         return func_map
 
@@ -203,6 +204,13 @@ class MetaFilterWidgetElement:
         self, obj: Choosable, value: Any, collected_assignments, session
     ) -> FacetteAssignment | None:
         return self.filter_by_meta(obj, value, collected_assignments, session, "archs")
+
+    def filter_package_manager(
+        self, obj: Choosable, value: Any, collected_assignments, session
+    ) -> FacetteAssignment | None:
+        return self.filter_by_meta(
+            obj, value, collected_assignments, session, "package_manager"
+        )
 
 
 class MetaFilterWidgetStructure:

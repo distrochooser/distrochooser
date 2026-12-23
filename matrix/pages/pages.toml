@@ -255,6 +255,15 @@ topic = "administration"
 pages = ["administration-page"]
 not_in_versions = ["simplified"]
 
+[widget.metafilter.package_manager-selection]
+structure = [
+   [
+      "select.package_manager.filter_package_manager.package_manager",
+   ],
+]
+not_in_versions = ["simplified"]
+pages = ["administration-page"]
+
 [page.advanced-administration-page]
 index=16
 icon="ion:ios-settings-strong"

@@ -1,0 +1,186 @@
+# distrochooser
+# Copyright (C) 2014-2026 Christoph Müller <distrochooser@chmr.eu>
+# 
+# This program is free software: you can redistribute it and/or modify
+# it under the terms of the GNU Affero General Public License as published by
+# the Free Software Foundation, either version 3 of the License, or
+# (at your option) any later version.
+# 
+# This program is distributed in the hope that it will be useful,
+# but WITHOUT ANY WARRANTY; without even the implied warranty of
+# MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+# GNU Affero General Public License for more details.
+# 
+# You should have received a copy of the GNU Affero General Public License
+# along with this program.  If not, see <http://www.gnu.org/licenses/>.
+
+[[meta]]
+choosable="ubuntu"
+meta_name = "package_manager"
+meta_value = "apt"
+
+[[meta]]
+choosable="debian"
+meta_name = "package_manager"
+meta_value = "apt"
+
+[[meta]]
+choosable="tails"
+meta_name = "package_manager"
+meta_value = "apt"
+
+[[meta]]
+choosable="devuan"
+meta_name = "package_manager"
+meta_value = "apt"
+
+[[meta]]
+choosable="mint"
+meta_name = "package_manager"
+meta_value = "apt"
+
+[[meta]]
+choosable="arch"
+meta_name = "package_manager"
+meta_value = "pacman"
+
+[[meta]]
+choosable="opensuse"
+meta_name = "package_manager"
+meta_value = "zypper"
+
+[[meta]]
+choosable="solus"
+meta_name = "package_manager"
+meta_value = "eopkg"
+
+[[meta]]
+choosable="manjaro"
+meta_name = "package_manager"
+meta_value = "pacman"
+
+[[meta]]
+choosable="pclinuxos"
+meta_name = "package_manager"
+meta_value = "apt-rpm"
+
+[[meta]]
+choosable="rocky"
+meta_name = "package_manager"
+meta_value = "dnf"
+
+[[meta]]
+choosable="rhel"
+meta_name = "package_manager"
+meta_value = "dnf"
+
+[[meta]]
+choosable="fedora"
+meta_name = "package_manager"
+meta_value = "dnf"
+
+[[meta]]
+choosable="gentoo"
+meta_name = "package_manager"
+meta_value = "portage"
+
+[[meta]]
+choosable="knoppix"
+meta_name = "package_manager"
+meta_value = "apt"
+
+[[meta]]
+choosable="cruxlinux"
+meta_name = "package_manager"
+meta_value = "pkgutils"
+
+[[meta]]
+choosable="zorinos"
+meta_name = "package_manager"
+meta_value = "apt"
+
+[[meta]]
+choosable="elementaryos"
+meta_name = "package_manager"
+meta_value = "apt"
+
+[[meta]]
+choosable="qubesos"
+meta_name = "package_manager"
+meta_value = "dnf"
+
+[[meta]]
+choosable="nixos"
+meta_name = "package_manager"
+meta_value = "nix"
+
+[[meta]]
+choosable="xubuntu"
+meta_name = "package_manager"
+meta_value = "apt"
+
+[[meta]]
+choosable="lubuntu"
+meta_name = "package_manager"
+meta_value = "apt"
+
+[[meta]]
+choosable="ubuntumate"
+meta_name = "package_manager"
+meta_value = "apt"
+
+[[meta]]
+choosable="kubuntu"
+meta_name = "package_manager"
+meta_value = "apt"
+
+[[meta]]
+choosable="popos"
+meta_name = "package_manager"
+meta_value = "apt"
+
+[[meta]]
+choosable="deepin"
+meta_name = "package_manager"
+meta_value = "apt"
+
+[[meta]]
+choosable="void"
+meta_name = "package_manager"
+meta_value = "XBPS"
+
+[[meta]]
+choosable="artix"
+meta_name = "package_manager"
+meta_value = "pacman"
+
+[[meta]]
+choosable="asahi"
+meta_name = "package_manager"
+meta_value = "dnf"
+
+[[meta]]
+choosable="bazzite"
+meta_name = "package_manager"
+meta_value = "dnf"
+
+[[meta]]
+choosable="cachyos"
+meta_name = "package_manager"
+meta_value = "pacman"
+
+[[meta]]
+choosable="emmabuntus"
+meta_name = "package_manager"
+meta_value = "apt"
+
+[[meta]]
+choosable="parrot"
+meta_name = "package_manager"
+meta_value = "apt"
+
+
+[[meta]]
+choosable="parrot"
+meta_name = "package_manager"
+meta_value = "pkgtools,slackpkg"
