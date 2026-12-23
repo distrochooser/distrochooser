@@ -175,6 +175,12 @@ meta_name = "package_manager"
 meta_value = "pacman"
 
 [[meta]]
+choosable="nobara"
+meta_name = "package_manager"
+meta_value = "dnf"
+
+
+[[meta]]
 choosable="emmabuntus"
 meta_name = "package_manager"
 meta_value = "apt"
