@@ -113,7 +113,6 @@ const translateSelectValue = (key: string) => {
     if (translatedPartsCount === 0) {
         return key
     }
-    console.log(result)
     return result
 }
 
