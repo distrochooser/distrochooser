@@ -66,6 +66,8 @@ class Command(BaseCommand):
 
         # days only
         parser.add_argument("--days", action="store_true", default=False)
+        parser.add_argument("--filter_referrer", type=str, nargs="?")
+        parser.add_argument("--only_unique", action="store_true", default=False)
 
         parser.add_argument("--only_referrer", action="store_true", default=False)
 
@@ -249,7 +251,14 @@ class Command(BaseCommand):
 
         print(content)
 
-    def generate_days(self, only_ack: bool, only_referrer: bool, base_url: string):
+    def generate_days(
+        self,
+        only_ack: bool,  # only acknowledged
+        only_referrer: bool,  # only session with a result
+        base_url: string,  # count <base_url> as self referrer
+        filter_referrer: str | None,  # filter only by this referrer
+        only_unique: bool,  # only add unique values
+    ):
         sessions = Session.objects.all().order_by("started")
         packages = {}
         for session in tqdm(sessions):
@@ -260,25 +269,36 @@ class Command(BaseCommand):
                 and session.referrer
                 and base_url not in session.referrer
             )
-            if ack_requirement and referrer_requirement:
-                year = session.started.year
-                month = session.started.month
-                day = session.started.day
+            filter_referrer_requirement = (
+                not filter_referrer
+                or session.referrer
+                and filter_referrer in session.referrer
+            )
+            only_unique_requirement = (
+                not only_unique
+                or session.referrer
+                and session.referrer not in packages[year][month][day]
+            )
 
-                if year not in packages:
-                    packages[year] = {}
-                    for i in range(1, 13):
-                        packages[year][i] = {}
+            year = session.started.year
+            month = session.started.month
+            day = session.started.day
 
-                if day not in packages[year][month]:
-                    packages[year][month][day] = []
+            if year not in packages:
+                packages[year] = {}
+                for i in range(1, 13):
+                    packages[year][i] = {}
 
-                if (
-                    not referrer_requirement
-                    or referrer_requirement
-                    and session.referrer not in packages[year][month][day]
-                ):
-                    packages[year][month][day].append(session.referrer)
+            if day not in packages[year][month]:
+                packages[year][month][day] = []
+
+            if (
+                ack_requirement
+                and referrer_requirement
+                and filter_referrer_requirement
+                and only_unique_requirement
+            ):
+                packages[year][month][day].append(session.referrer)
 
         content = ""
         for year, months in packages.items():
@@ -304,7 +324,11 @@ class Command(BaseCommand):
             return
         if options["days"]:
             self.generate_days(
-                options["only_ack"], options["only_referrer"], options["base_url"]
+                options["only_ack"],
+                options["only_referrer"],
+                options["base_url"],
+                options["filter_referrer"],
+                options["only_unique"],
             )
             return
 
