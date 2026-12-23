@@ -163,7 +163,7 @@
     "lxqt-choice-description": "Trình cài đặt có tùy chọn cho Môi trường Desktop 'LXQt' hoặc có sẵn một biến thể của Bản phân phối Linux.",
     "lxqt-default-description": "Môi trường desktop tiêu chuẩn là 'LXQt'.",
     "mac-like-facette-ux-concept-answer-mac-like-description": "GUI có các thành phần giống macOS",
-    "major_update_interval": "Thời gian ngắn nhất giữa các bản cập nhật lớn",
+    "major_update_interval": "Sở thích về khoảng thời gian cập nhật cho các bản nâng cấp hệ điều hành lớn",
     "manjaro-description": "Manjaro là một bản phân phối phát hành luân phiên, tập trung vào sự thân thiện với người dùng",
     "manuals-description": "Tôi có thể giải quyết vấn đề của mình bằng cách sử dụng các trang wiki hoặc các hướng dẫn",
     "many-choices-gui-description": "Tôi muốn có càng nhiều các thiết lập càng tốt bằng các ứng dụng có giao diện đồ họa",
@@ -396,5 +396,6 @@
     "popos-ai-usage-description": "Chính sách đóng góp của Pop!_OS cấm các đóng góp dựa trên LLM.",
     "installs-non-free-packages-default-description": "Cài đặt các thành phần không miễn phí theo mặc định",
     "nonfree-option-installer-level-description": "Người dùng có thể chọn cài đặt phần mềm không miễn phí (ví dụ: trình điều khiển card đồ họa) trong quá trình cài đặt ban đầu.",
-    "nonfree-option-runtime-level-description": "Người dùng có thể chọn cài đặt phần mềm không miễn phí (ví dụ: trình điều khiển card đồ họa) sau khi thiết lập ban đầu."
+    "nonfree-option-runtime-level-description": "Người dùng có thể chọn cài đặt phần mềm không miễn phí (ví dụ: trình điều khiển card đồ họa) sau khi thiết lập ban đầu.",
+    "update-interval-suffix": "hoặc nhiều hơn"
 }

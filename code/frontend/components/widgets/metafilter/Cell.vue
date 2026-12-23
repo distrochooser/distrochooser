@@ -20,6 +20,7 @@ along with this program.  If not, see <http://www.gnu.org/licenses/>.
         <label :for="id" class="form-label" :class="{ 'fw-bold': storedFormValue }">
             <LanguageTranslation :translation-key="id" />
         </label>
+
         <div class="input-group">
             <select v-if="type == 'select' || type === 'singleSelect'" class="form-select"
                 :multiple="type !== 'singleSelect'" :id="id" v-on:change="updateValue($event, type)">
@@ -85,15 +86,35 @@ const getValue = (el: HTMLInputElement, type: MetaFilterType): string => {
 }
 const store = useSessionStore();
 
+/**
+ * Attempt to translate a value to display it in a select
+ * If there is nothing to translate (as there is no suitable translation), the original is returned
+ * If there is no space, we expect it's an atomic value not desired to be translated
+ * 
+ * @param key the text to translate
+ */
 const translateSelectValue = (key: string) => {
     if (key.indexOf(" ") == -1) {
         return store.__i(key)
     }
     const parts = key.split(" ")
-    const value = parts[0]
-    const translationId = parts[1]
-    const translation = store.__i(translationId)
-    return `${value}  ${translation}`
+    let result = ""
+    let translatedPartsCount = 0
+    parts.forEach(p => {
+        const translation = store.__i(p)
+        // __i -> lowercase key
+        if (translation.toLowerCase() !== p.toLocaleLowerCase()) {
+            result += `${translation} `
+            translatedPartsCount += 1
+        } else {
+            result += `${p} `
+        }
+    })
+    if (translatedPartsCount === 0) {
+        return key
+    }
+    console.log(result)
+    return result
 }
 
 const updateValue = async (e: Event, type: MetaFilterType) => {

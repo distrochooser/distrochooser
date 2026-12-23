@@ -163,7 +163,7 @@
     "lxqt-choice-description": "安裝程式提供了桌面環境「LXQt」的選項，或者有 Linux 發行版的變體可用。",
     "lxqt-default-description": "標準桌面環境是「LXQt」。",
     "mac-like-facette-ux-concept-answer-mac-like-description": "GUI 概念具有 macOS 元素",
-    "major_update_interval": "大型更新之間的最短時間",
+    "major_update_interval": "作業系統大版本升級的更新間隔偏好",
     "manjaro-description": "Manjaro 是一個滾動發布的 Linux 發行版，專注於用戶友好性",
     "manuals-description": "我能夠使用維基頁面或教程中的指南來解決我的問題",
     "many-choices-gui-description": "我希望使用圖形應用程式進行盡可能多的配置",
@@ -396,5 +396,6 @@
     "popos-ai-usage-description": "Pop!_OS 的貢獻政策禁止基於 LLM 的貢獻。",
     "installs-non-free-packages-default-description": "預設安裝非自由組件",
     "nonfree-option-installer-level-description": "用戶可以在初始設定時選擇安裝非自由軟件（例如顯卡驅動程序）。",
-    "nonfree-option-runtime-level-description": "您可以在初始設定後選擇安裝非自由軟體（例如顯示卡驅動程式）。"
+    "nonfree-option-runtime-level-description": "您可以在初始設定後選擇安裝非自由軟體（例如顯示卡驅動程式）。",
+    "update-interval-suffix": "或更多"
 }

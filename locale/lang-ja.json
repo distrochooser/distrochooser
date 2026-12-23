@@ -163,7 +163,7 @@
     "lxqt-choice-description": "インストーラーには、デスクトップ環境「LXQt」のオプション、またはLinuxディストリビューションのバリアントが利用できます。",
     "lxqt-default-description": "標準デスクトップ環境は「LXQt」です。",
     "mac-like-facette-ux-concept-answer-mac-like-description": "GUIコンセプトにはmacOSの要素がある",
-    "major_update_interval": "大きなアップデート間の最短時間",
+    "major_update_interval": "主要なOSアップグレードの更新間隔の好み",
     "manjaro-description": "Manjaro はユーザーフレンドリーなインターフェースに重点を置いたローリングリリース ディストリビューションです。",
     "manuals-description": "Wiki ページやチュートリアルのガイドを使って問題を解決できる",
     "many-choices-gui-description": "できる限りマウス（やキーボード）を使って設定したい",
@@ -396,5 +396,6 @@
     "popos-ai-usage-description": "Pop!_OS の貢献ポリシーでは、LLMベースの貢献は禁止されています。",
     "installs-non-free-packages-default-description": "デフォルトで非フリーコンポーネントをインストールします",
     "nonfree-option-installer-level-description": "ユーザーは初期設定時に、非フリーソフトウェア（グラフィックカードドライバーなど）をインストールするかどうかを選択できます。",
-    "nonfree-option-runtime-level-description": "初期設定後、非フリーソフトウェア（グラフィックカードドライバーなど）をインストールすることを選択できます。"
+    "nonfree-option-runtime-level-description": "初期設定後、非フリーソフトウェア（グラフィックカードドライバーなど）をインストールすることを選択できます。",
+    "update-interval-suffix": "またはそれ以上"
 }

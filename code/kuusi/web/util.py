@@ -196,6 +196,7 @@ def get_interval_string(raw_value: float, language_code: str) -> str:
     """
     test = timedelta(weeks=raw_value * 52)
     value = raw_value
+    suffix = get_translation("update-interval-suffix", language_code)
     unit = get_translation(
         ("update_interval_year" if raw_value == 1 else "update_interval_years"),
         language_code,
@@ -212,4 +213,4 @@ def get_interval_string(raw_value: float, language_code: str) -> str:
             "update_interval_month" if value == 1 else "update_interval_months",
             language_code,
         )
-    return f"{value:.2f} {unit}"
+    return f"{value:.2f} {unit} {suffix}"

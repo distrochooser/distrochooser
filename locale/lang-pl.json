@@ -163,7 +163,7 @@
     "lxqt-choice-description": "Instalator oferuje opcję środowiska pulpitowego 'LXQt' lub jest dostępna warianty dystrybucji Linuksa.",
     "lxqt-default-description": "Standardowe środowisko pulpitu to 'LXQt'.",
     "mac-like-facette-ux-concept-answer-mac-like-description": "Posiada interfejs użytkownika typowy dla macOS",
-    "major_update_interval": "Najkrótszy czas między dużymi aktualizacjami",
+    "major_update_interval": "Preferowany interwał aktualizacji dla dużych aktualizacji systemu operacyjnego",
     "manjaro-description": "Manjaro jest dystrybucją typu rolling release skupiającą się na przyjazności dla użytkownika",
     "manuals-description": "Jestem w stanie rozwiązać problemy używając instrukcji ze stron wiki lub poradników",
     "many-choices-gui-description": "Chcę skonfigurować jak najwięcej za pomocą aplikacji graficznych",
@@ -396,5 +396,6 @@
     "popos-ai-usage-description": "Polityka wkładu Pop!_OS zabrania wkładów opartych na LLM.",
     "installs-non-free-packages-default-description": "Domyślnie instaluje komponenty nie-wolne",
     "nonfree-option-installer-level-description": "Użytkownik może wybrać zainstalowanie oprogramowania niewolnego (np. sterowników karty graficznej) podczas początkowej konfiguracji.",
-    "nonfree-option-runtime-level-description": "Możesz wybrać instalację nieotwartego oprogramowania (np. sterowników karty graficznej) po początkowej konfiguracji."
+    "nonfree-option-runtime-level-description": "Możesz wybrać instalację nieotwartego oprogramowania (np. sterowników karty graficznej) po początkowej konfiguracji.",
+    "update-interval-suffix": "lub więcej"
 }

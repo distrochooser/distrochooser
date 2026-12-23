@@ -163,7 +163,7 @@
     "lxqt-choice-description": "L'installateur propose une option pour l'Environnement de Bureau 'LXQt' ou une variante de la distribution Linux est disponible.",
     "lxqt-default-description": "L'environnement de bureau par défaut est 'LXQt'.",
     "mac-like-facette-ux-concept-answer-mac-like-description": "L'interface graphique comporte des éléments similaires à macOS",
-    "major_update_interval": "Temps minimum entre les grandes mises à jour",
+    "major_update_interval": "Fréquence de mise à jour souhaitée pour les grosses mises à niveau du système d'exploitation",
     "manjaro-description": "Manjaro est une distribution à diffusion continue axée sur la simplicité d'utilisation",
     "manuals-description": "Je suis capable de résoudre les problèmes que je rencontre en utilisant les guides des pages du wiki ou des tutoriels.",
     "many-choices-gui-description": "Je veux configurer autant de paramètres que possible à travers des applications graphiques",
@@ -396,5 +396,6 @@
     "popos-ai-usage-description": "La politique de contribution de Pop!_OS interdit les contributions basées sur les LLM.",
     "installs-non-free-packages-default-description": "Installe des composants non libres par défaut",
     "nonfree-option-installer-level-description": "L'utilisateur peut choisir d'installer des logiciels non libres (par exemple, des pilotes de carte graphique) lors de l'installation initiale.",
-    "nonfree-option-runtime-level-description": "Tu peux choisir d'installer des logiciels non libres (par exemple, les pilotes graphiques) après l'installation de base."
+    "nonfree-option-runtime-level-description": "Tu peux choisir d'installer des logiciels non libres (par exemple, les pilotes graphiques) après l'installation de base.",
+    "update-interval-suffix": "ou plus"
 }

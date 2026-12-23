@@ -163,7 +163,7 @@
     "lxqt-choice-description": "המותקן מציע אפשרות לסביבת שולחן עבודה 'LXQt' או שיש זמין גירסה של התפלגות לינוקס.",
     "lxqt-default-description": "סביבת העבודה הסטנדרטית היא 'LXQt'.",
     "mac-like-facette-ux-concept-answer-mac-like-description": "סגנון ממשק המשתמש הגרפי מכיל אלמנטים מ־macOS",
-    "major_update_interval": "המרווח הקצר ביותר בין עדכונים גדולים",
+    "major_update_interval": "העדפת מרווח עדכון עבור שדרוגים גדולים של מערכת ההפעלה",
     "manjaro-description": "‏Manjaro היא הפצה מתגלגלת המתמקדת בידידותיות למשתמש",
     "manuals-description": "יש לי כישורים לפתור בעצמי את הבעיות במחשב בעזרת מדריכים מדפי ויקי או מדריכים",
     "many-choices-gui-description": "ברצוני להגדיר כמה יותר דברים שאפשר באמצעות ממשק משתמש גרפי",
@@ -396,5 +396,6 @@
     "popos-ai-usage-description": "מדיניות התרומה של Pop!_OS אוסרת תרומות מבוססות LLM.",
     "installs-non-free-packages-default-description": "מתקין רכיבים שאינם חופשיים כברירת מחדל",
     "nonfree-option-installer-level-description": "המשתמש יכול לבחור להתקין תוכנות שאינן חופשיות (כגון דרייברים לכרטיס מסך) במהלך ההתקנה הראשונית.",
-    "nonfree-option-runtime-level-description": "אתה יכול לבחור להתקין תוכנה שאינה חופשית (לדוגמה: מנהלי התקנים של כרטיס מסך) לאחר ההגדרה הראשונית."
+    "nonfree-option-runtime-level-description": "אתה יכול לבחור להתקין תוכנה שאינה חופשית (לדוגמה: מנהלי התקנים של כרטיס מסך) לאחר ההגדרה הראשונית.",
+    "update-interval-suffix": "או יותר"
 }

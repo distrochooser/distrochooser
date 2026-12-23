@@ -163,7 +163,7 @@
     "lxqt-choice-description": "Installatorn erbjuder ett alternativ för skrivbordsmiljön 'LXQt' eller en variant av Linux-distributionen finns tillgänglig.",
     "lxqt-default-description": "Standard skrivbordsmiljö är 'LXQt'.",
     "mac-like-facette-ux-concept-answer-mac-like-description": "GUI-konceptet har inslag av macOS",
-    "major_update_interval": "Kortast tid mellan stora uppdateringar",
+    "major_update_interval": "Frekvenspreferens för större operativsystemuppgraderingar",
     "manjaro-description": "Manjaro är en rullande releasedistribution med fokus på användarvänlighet",
     "manuals-description": "Jag kan lösa mina problem med hjälp av guider från wikisidor eller tutorials",
     "many-choices-gui-description": "Jag vill konfigurera så mycket som möjligt med hjälp av grafiska applikationer",
@@ -396,5 +396,6 @@
     "popos-ai-usage-description": "Pop!_OS:s bidragspolicy förbjuder bidrag baserade på LLM.",
     "installs-non-free-packages-default-description": "Installerar icke-fria komponenter som standard",
     "nonfree-option-installer-level-description": "Du kan välja att installera icke-fri mjukvara (t.ex. grafikkortsdrivrutiner) under den initiala installationen.",
-    "nonfree-option-runtime-level-description": "Du kan välja att installera icke-fri programvara (t.ex. grafikkortdrivrutiner) efter den initiala installationen."
+    "nonfree-option-runtime-level-description": "Du kan välja att installera icke-fri programvara (t.ex. grafikkortdrivrutiner) efter den initiala installationen.",
+    "update-interval-suffix": "eller mer"
 }

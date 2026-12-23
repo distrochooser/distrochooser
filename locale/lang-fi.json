@@ -163,7 +163,7 @@
     "lxqt-choice-description": "Asennusohjelmisto tarjoaa vaihtoehdon työpöytäympäristölle 'LXQt' tai on saatavilla Linux-jakelun variantti.",
     "lxqt-default-description": "Standardi työpöytäympäristö on 'LXQt'.",
     "mac-like-facette-ux-concept-answer-mac-like-description": "Käyttöliittymässä on vaikutteita macOS -käyttöjärjestelmästä",
-    "major_update_interval": "Lyhyin aika suurten päivitysten välillä",
+    "major_update_interval": "Päivitysvälin suosio suurille käyttöjärjestelmäpäivityksille",
     "manjaro-description": "Manjaro on rullaavan mallin jakelu joka keskittyy käyttäjäystävällisyyteen",
     "manuals-description": "Kykenen ratkaisemaan ongelmani käyttäen oppaita wiki-sivuilta tai sitten käyttöoppaista",
     "many-choices-gui-description": "Asetusten tekeminen ensisijaisesti graafisen käyttöliittymän kautta",
@@ -396,5 +396,6 @@
     "popos-ai-usage-description": "Pop!_OS:n osallistumispoliittika kieltää LLM-pohjaiset panokset.",
     "installs-non-free-packages-default-description": "Asenta oletuksena ei-vapaat komponentit",
     "nonfree-option-installer-level-description": "Käyttäjä voi valita asentaa ei-vapaata ohjelmistoa (esim. näytönohjaimen ajurit) alustussäädön aikana.",
-    "nonfree-option-runtime-level-description": "Voit valita asentaa ei-vapaata ohjelmistoa (esim. näytönohjaimen ajurit) alkuasetuksen jälkeen."
+    "nonfree-option-runtime-level-description": "Voit valita asentaa ei-vapaata ohjelmistoa (esim. näytönohjaimen ajurit) alkuasetuksen jälkeen.",
+    "update-interval-suffix": "tai enemmän"
 }

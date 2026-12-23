@@ -163,7 +163,7 @@
     "lxqt-choice-description": "Namestitev ponuja možnost za desktopsko okolje 'LXQt' ali je na voljo varianta Linux distribucije.",
     "lxqt-default-description": "Standardno okolje skrivbenega stola je 'LXQt'.",
     "mac-like-facette-ux-concept-answer-mac-like-description": "Koncept grafičnega uporabniškega vmesnika ima elemente macOS",
-    "major_update_interval": "Najkrajši čas med velikimi posodobitvami",
+    "major_update_interval": "Preferenca intervala posodabljanja za večje OS posodabljanje",
     "manjaro-description": "Manjaro je distribucija Linuxa, ki se postopoma izdaja in je osredotočena na uporabniku prijaznost",
     "manuals-description": "Svoje težave lahko rešim z vodniki z wiki strani ali vadnicami",
     "many-choices-gui-description": "Želim čim več konfigurirati z grafičnimi aplikacijami",
@@ -396,5 +396,6 @@
     "popos-ai-usage-description": "Politika prispeva Pop!_OS zabraňa prispevkov",
     "installs-non-free-packages-default-description": "Strečirovuje nebrezno komponente po podlagi",
     "nonfree-option-installer-level-description": "Uporabnik lahko med začetno namestitvijo izbere, ali želi namestiti ne-breznoberno programsko opremo (npr. gonilnike za grafična kartica).",
-    "nonfree-option-runtime-level-description": "Lahko izbrati namestiti ne-brezno opremo (npr. upravljalnike grafične kartice) po začetni nastavitvi."
+    "nonfree-option-runtime-level-description": "Lahko izbrati namestiti ne-brezno opremo (npr. upravljalnike grafične kartice) po začetni nastavitvi.",
+    "update-interval-suffix": "ali več"
 }

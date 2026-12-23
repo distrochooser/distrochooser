@@ -163,7 +163,7 @@
     "lxqt-choice-description": "Mkiambatishi una chaguo kwa Mazingira ya Desktop 'LXQt' au kuna toleo la Usambazaji wa Linux linalopatikana.",
     "lxqt-default-description": "ਸਟੈਂਡਰਡ ਡੈਸਕਟਾਪ ਐਨਵਾਇਰਨਮੈਂਟ 'LXQt' ਹੈ।",
     "mac-like-facette-ux-concept-answer-mac-like-description": "D Oberflächi gseht fasch us wie macOS.",
-    "major_update_interval": "Muda mfupi zaidi kati ya masasisho makubwa",
+    "major_update_interval": "Bevorzugti Aktualisierigsfrequenz für grossi OS-Updates",
     "manjaro-description": "Manjaro isch e Distribution wo uf Benutzerfründlechkeit fokussiert isch u es Rolling Relase Modäll het.",
     "manuals-description": "I ha lieber Aleitige u Tutorials us Wikis für d Problemlösig.",
     "many-choices-gui-description": "I möcht ganz viu Uswahlmüglechkeite ha und möcht am liebschte aues über die grafischi Oberflächi chönne konfiguriere.",
@@ -396,5 +396,6 @@
     "popos-ai-usage-description": "Di Bidragspolize vo Pop!_OS verbietet LLM-basierti Biidrag.",
     "installs-non-free-packages-default-description": "Installiert mit Standardkomponente, wo nit-frei isch",
     "nonfree-option-installer-level-description": "Du chasch bi de ersti iistelligi freii Software (z.B. Grafikkartetreiber) installiere.",
-    "nonfree-option-runtime-level-description": "Du chasch nach dr Initialiigs-Iirichtig no nöd-frei Software (z.B. Grafikkartedriver) installiere."
+    "nonfree-option-runtime-level-description": "Du chasch nach dr Initialiigs-Iirichtig no nöd-frei Software (z.B. Grafikkartedriver) installiere.",
+    "update-interval-suffix": "aukwesana"
 }

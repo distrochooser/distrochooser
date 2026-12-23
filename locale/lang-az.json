@@ -163,7 +163,7 @@
     "lxqt-choice-description": "Quraşdırıcı 'LXQt' masaüstü mühitinə və ya Linux Distribusiyasının bir variantına sahib bir seçim təklif edir.",
     "lxqt-default-description": "Standart masaüstü mühiti 'LXQt'-dir.",
     "mac-like-facette-ux-concept-answer-mac-like-description": "Qrafik İstifadəçi İnterfeysi (Qİİ) konsepti macOS elementlərini daşıyır",
-    "major_update_interval": "Böyük yeniləmələr arasındakı ən qısa vaxt",
+    "major_update_interval": "Əsas əməliyyat sisteminin yenilənməsi üçün yeniləmə intervalı üstünlüyü",
     "manjaro-description": "Manjaro, istifadəçinin rahatlığına yönəlmiş davamlı yeniləmə alan bir paylanmadır",
     "manuals-description": "Problemlərimi viki səhifələrindən və ya tyutoriallardan istifadə edərək həll edə bilirəm",
     "many-choices-gui-description": "Qrafik proqramlardan istifadə edərək mümkün olduğu qədər konfiqurasiya etmək istəyirəm",
@@ -396,5 +396,6 @@
     "popos-ai-usage-description": "Pop!_OS-inə töhfə etmə siyasəti LLM əsaslı töhfələri qadağan edir.",
     "installs-non-free-packages-default-description": "Standart olara azad olmayan komponentlər quraşdırır",
     "nonfree-option-installer-level-description": "İstifadəçi ilkin quraşdırma zamanı pulsuz olmayan proqram təminatını (məsələn, qrafik kart sürücüləri) quraşdırmaq üçün seçə bilər.",
-    "nonfree-option-runtime-level-description": "İstifadəçi ilkin qurulmadan sonra (məsələn, qrafik kart sürücüləri) azad olmayan proqram təminatını qura bilər."
+    "nonfree-option-runtime-level-description": "İstifadəçi ilkin qurulmadan sonra (məsələn, qrafik kart sürücüləri) azad olmayan proqram təminatını qura bilər.",
+    "update-interval-suffix": "və ya daha çox"
 }

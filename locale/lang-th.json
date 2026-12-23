@@ -165,7 +165,7 @@
     "lxqt-choice-description": "ตัวติดตั้งมีตัวเลือกสำหรับสภาพแวดล้อมเดสก์ท็อป 'LXQt' หรือมีรุ่นของ Linux Distribution ให้เลือก",
     "lxqt-default-description": "สภาพแวดล้อมเดสก์ท็อปมาตรฐานคือ 'LXQt'",
     "mac-like-facette-ux-concept-answer-mac-like-description": "แนวคิด GUI มีองค์ประกอบคล้าย macOS",
-    "major_update_interval": "ช่วงเวลาน้อยที่สุดระหว่างการอัปเดตครั้งใหญ่",
+    "major_update_interval": "ความชอบช่วงเวลาอัปเดตสำหรับการอัปเกรดระบบปฏิบัติการหลัก",
     "manjaro-description": "Manjaro เป็น Linux distribution แบบ Rolling release ที่เน้นความเป็นมิตรต่อผู้ใช้",
     "manuals-description": "ฉันสามารถแก้ปัญหาโดยใช้คู่มือจากหน้าวิกิหรือบทเรียนสอนการใช้งานได้",
     "many-choices-gui-description": "ฉันต้องการปรับแต่งให้มากที่สุดเท่าที่จะทำได้ผ่านโปรแกรมที่มีหน้าต่างกราฟิก",
@@ -398,5 +398,6 @@
     "popos-ai-usage-description": "นโยบายการมีส่วนร่วมของ Pop!_OS ไม่อนุญาตให้มีการสนับสนุนที่สร้างโดย LLM",
     "installs-non-free-packages-default-description": "ติดตั้งส่วนประกอบที่ไม่ฟรีโดยค่าเริ่มต้น",
     "nonfree-option-installer-level-description": "ผู้ใช้สามารถเลือกที่จะติดตั้งซอฟต์แวร์ที่ไม่ฟรี (เช่น ไดรเวอร์การ์ดจอ) ในระหว่างการตั้งค่าเริ่มต้นได้",
-    "nonfree-option-runtime-level-description": "คุณสามารถเลือกที่จะติดตั้งซอฟต์แวร์ที่ไม่เป็นอิสระ (เช่น ไดรเวอร์การ์ดจอ) หลังจากติดตั้งเริ่มต้น"
+    "nonfree-option-runtime-level-description": "คุณสามารถเลือกที่จะติดตั้งซอฟต์แวร์ที่ไม่เป็นอิสระ (เช่น ไดรเวอร์การ์ดจอ) หลังจากติดตั้งเริ่มต้น",
+    "update-interval-suffix": "หรือมากกว่า"
 }
