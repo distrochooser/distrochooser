@@ -408,5 +408,6 @@
     "package_manager": "Package manager to install software",
     "free-software-first-choice-description": "Uses free software as a first choice.",
     "free-software-first-choice-nonfree-manual-description": "Requires manual steps to use non-free software.",
-    "solus-ai-usage-description": "The AI policy of Solus allows usage of these tools, but requires transparency about their usage by the contributors."
+    "solus-ai-usage-description": "The AI policy of Solus allows usage of these tools, but requires transparency about their usage by the contributors.",
+    "glossary-page-title": "Glossary"
 }

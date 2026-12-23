@@ -71,6 +71,7 @@ class Session(models.Model):
         PRIVACY = "PRIVACY", "Privacy"
         OUTGOING = "OUTGOING", "Outgoing link"
         UNKNOWN = "UNKNOWN", "Unknown"
+        GLOSSARY = "GLOSSARY", "GLOSSARY"
 
     entry_point = models.CharField(
         max_length=10,

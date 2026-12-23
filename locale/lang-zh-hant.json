@@ -406,5 +406,6 @@
     "package_manager": "用於安裝軟件的套件管理器",
     "free-software-first-choice-description": "將免費軟體作為首選使用。",
     "free-software-first-choice-nonfree-manual-description": "使用非自由軟體需要手動步驟。",
-    "solus-ai-usage-description": "Solus 的 AI 政策允許使用這些工具，但要求對貢獻者如何使用它們保持透明度。"
+    "solus-ai-usage-description": "Solus 的 AI 政策允許使用這些工具，但要求對貢獻者如何使用它們保持透明度。",
+    "glossary-page-title": "詞彙表"
 }

@@ -406,5 +406,6 @@
     "package_manager": "Software-Installations-Paketmanager",
     "free-software-first-choice-description": "Uses free software as a first choice.",
     "free-software-first-choice-nonfree-manual-description": "(Not translated due to ambiguous context)",
-    "solus-ai-usage-description": "Solus' AI-Policy erlaubt d'Bnutzig vo de Tools, verlangt aber Transparenz, wie d'Mitwirkende si bruched."
+    "solus-ai-usage-description": "Solus' AI-Policy erlaubt d'Bnutzig vo de Tools, verlangt aber Transparenz, wie d'Mitwirkende si bruched.",
+    "glossary-page-title": "Glossar"
 }

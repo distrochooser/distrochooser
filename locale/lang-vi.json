@@ -406,5 +406,6 @@
     "package_manager": "Trình quản lý gói để cài đặt phần mềm",
     "free-software-first-choice-description": "Sử dụng phần mềm miễn phí là lựa chọn hàng đầu.",
     "free-software-first-choice-nonfree-manual-description": "Yêu cầu các bước thủ công để sử dụng phần mềm không tự do.",
-    "solus-ai-usage-description": "Chính sách AI của Solus cho phép sử dụng các công cụ này, nhưng yêu cầu tính minh bạch về việc chúng được các nhà đóng góp sử dụng như thế nào."
+    "solus-ai-usage-description": "Chính sách AI của Solus cho phép sử dụng các công cụ này, nhưng yêu cầu tính minh bạch về việc chúng được các nhà đóng góp sử dụng như thế nào.",
+    "glossary-page-title": "Thuật ngữ"
 }

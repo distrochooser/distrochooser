@@ -406,5 +406,6 @@
     "package_manager": "Paketni upravitelj za namestitev programske opreme",
     "free-software-first-choice-description": "Uporablja brezplačno opremo kot prvi izbirok.",
     "free-software-first-choice-nonfree-manual-description": "Za uporabo ne-brezno programski opreme je potreben ročni postopek.",
-    "solus-ai-usage-description": "AI politika Solusa dovoljuje uporabo teh orodij, vendar zahteva preglednost glede njihove uporabe s strani prispevalcev."
+    "solus-ai-usage-description": "AI politika Solusa dovoljuje uporabo teh orodij, vendar zahteva preglednost glede njihove uporabe s strani prispevalcev.",
+    "glossary-page-title": "Glasnik"
 }

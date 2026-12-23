@@ -406,5 +406,6 @@
     "package_manager": "Menedżer pakietów do instalowania oprogramowania",
     "free-software-first-choice-description": "Używa darmowego oprogramowania jako pierwszego wyboru.",
     "free-software-first-choice-nonfree-manual-description": "Wymaga ręcznych kroków do używania oprogramowania nie-wolnego.",
-    "solus-ai-usage-description": "Polityka AI Solus zezwala na używanie tych narzędzi, ale wymaga przejrzystości co do ich wykorzystania przez twórców."
+    "solus-ai-usage-description": "Polityka AI Solus zezwala na używanie tych narzędzi, ale wymaga przejrzystości co do ich wykorzystania przez twórców.",
+    "glossary-page-title": "Słownik"
 }

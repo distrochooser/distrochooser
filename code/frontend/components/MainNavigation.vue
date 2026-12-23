@@ -26,6 +26,10 @@ along with this program.  If not, see <http://www.gnu.org/licenses/>.
           <LanguageTranslation translation-key="ABOUT" />
         </NuxtLink>
         <NuxtLink type="button"
+          :to="!sessionStore.isTranslating ? '/pages/glossary/' + sessionStore.session.languageCode : null" class="btn">
+          <LanguageTranslation translation-key="glossary-page-title" />
+        </NuxtLink>
+        <NuxtLink type="button"
           :to="!sessionStore.isTranslating ? '/pages/contact/' + sessionStore.session.languageCode : null" class="btn">
           <LanguageTranslation translation-key="CONTACT" />
         </NuxtLink>
