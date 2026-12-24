@@ -57,16 +57,25 @@ export default defineNuxtConfig({
           }
         })
       })
-      urls.push({
-        "loc": metaTags.base_url + "/pages/about/en",
-        "lastmod": new Date().toISOString(),
-        "alternatives": languages.filter(l => l != "en").map(l => {
-          return {
-            "hreflang": l,
-            "href": metaTags.base_url + "/pages/about/" + l
-          }
+
+      const infoPages = [
+        "about",
+        "glossary",
+        "feedback"
+      ]
+      infoPages.forEach(page => {
+        urls.push({
+          "loc": metaTags.base_url + "/pages/" + page + "/en",
+          "lastmod": new Date().toISOString(),
+          "alternatives": languages.filter(l => l != "en").map(l => {
+            return {
+              "hreflang": l,
+              "href": metaTags.base_url + "/pages/" + page + "/" + l
+            }
+          })
         })
       })
+
       return urls
     }
   },
