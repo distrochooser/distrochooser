@@ -447,7 +447,6 @@ class ResultListWidgetSerializer(WidgetSerializer):
                         meta_filter_widget.get_assignments_for_meta_values(
                             stored_meta_filter_values,
                             choosable,
-                            assignments_results,
                             session,
                         )
                     )
