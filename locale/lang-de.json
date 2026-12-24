@@ -33,7 +33,6 @@
     "beginner-knowledge-facette-beginner-usage-description": "Für Anfänger geeignet",
     "beginner-knowledge-facette-no-linux-contact-description": "Für Anfänger geeignet",
     "beginner-usage-description": "Ich benötige oft Hilfe von Dritten bei der Lösung von Problemen mit dem Computer.",
-    "beta-description": "Experimentelle Fragen",
     "blackwhite_mode": "Farbreduzierter Modus",
     "blocking": "Negativer, blockierender Treffer",
     "btn_mark": "Diese Frage markieren",
@@ -97,6 +96,7 @@
     "fedora-dnf-countme-description": "Das System sendet Informationen über das Installationsalter beim Aktualisieren von Paketen",
     "feedback-page-bug": "Fehlerbericht",
     "feedback-page-feedback": "Nutzerfeedback",
+    "feedback-page-help": "Wir teilen hier unsere Nachverfolgung von Nutzerfeedback. Wir teilen Nutzerfeedback nur, wenn der Autor zugestimmt hat.",
     "feedback-page-title": "Nutzerfeedback",
     "feedback_description": "Hilf dem Projekt mit deinem Feedback!",
     "feedback_discussion_options": "Du kannst uns auch direkt auf verschiedenen Plattformen kontaktieren!",
@@ -412,6 +412,5 @@
     "years_old": "Jahre alt",
     "zorin-pro-description": "Es gibt eine Variante namens 'Zorin Pro' mit zusätzlichen Benutzeroberflächen-Layouts und technischem Support.",
     "zorinos-census-description": "Wenn 'zorin-os-census' nicht deinstalliert oder bei der Installation ausgeschlossen wird, sendet das Tool 'zorin-os-census' zu statistischen Zwecken Anfragen an die Hersteller-Server.",
-    "zorinos-description": "ZorinOS ist eine benutzerfreundliche Distribution mit an Windows erinnernder Oberfläche",
-    "feedback-page-help": "Wir teilen hier unsere Nachverfolgung von Nutzerfeedback. Wir teilen Nutzerfeedback nur, wenn der Autor zugestimmt hat."
+    "zorinos-description": "ZorinOS ist eine benutzerfreundliche Distribution mit an Windows erinnernder Oberfläche"
 }

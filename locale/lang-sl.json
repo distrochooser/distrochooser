@@ -33,7 +33,6 @@
     "beginner-knowledge-facette-beginner-usage-description": "Primerno za začetnike",
     "beginner-knowledge-facette-no-linux-contact-description": "Primerno za začetnike",
     "beginner-usage-description": "Pogosto potrebujem pomoč drugih pri odpravljanju težav z mojim računalnikom",
-    "beta-description": "Eksperimentalna vprašanja",
     "blackwhite_mode": "Način z omejenimi barvami",
     "blocking": "Blokirajoča težava",
     "btn_mark": "Označi",
@@ -97,6 +96,7 @@
     "fedora-dnf-countme-description": "Sistem pošilja informacije o starosti namestitve med posodobitvijo paketov",
     "feedback-page-bug": "Poročilo o napaki",
     "feedback-page-feedback": "Povratne informacije uporabnikov",
+    "feedback-page-help": "Tukajo tukaj svoje nadaljevanja povratnih informacij uporabnikov. Povratne informacije uporabnikov delimo le, če je avtor strinjal.",
     "feedback-page-title": "Povratne informacije uporabnikov",
     "feedback_description": "Pomoči projektu, dajendo povratne informacije.",
     "feedback_discussion_options": "Prav tako nas lahko kontaktiraš neposredno na več platformah!",
@@ -412,6 +412,5 @@
     "years_old": "let",
     "zorin-pro-description": "Obstaja variant 'Zorin Pro' z dodatnimi zasloni interfejsa in tehnično podporo.",
     "zorinos-census-description": "Če storitev 'zorin-os-census' ne odstranite ali izključite med namestitvijo, bo orodje 'zorin-os-census' pošiljal ping na serverje proizvajalca za statistične namene.",
-    "zorinos-description": "Zorin OS je distribucija Linuxa, osredotočena na začetnike, z uporabniškim vmesnikom, podobnim sistemu Windows",
-    "feedback-page-help": "Tukajo tukaj svoje nadaljevanja povratnih informacij uporabnikov. Povratne informacije uporabnikov delimo le, če je avtor strinjal."
+    "zorinos-description": "Zorin OS je distribucija Linuxa, osredotočena na začetnike, z uporabniškim vmesnikom, podobnim sistemu Windows"
 }

@@ -33,7 +33,6 @@
     "beginner-knowledge-facette-beginner-usage-description": "Suitable for beginners",
     "beginner-knowledge-facette-no-linux-contact-description": "Suitable for beginners",
     "beginner-usage-description": "I often need help from others to fix problems with my computer",
-    "beta-description": "實驗性問題",
     "blackwhite_mode": "Color reduced mode",
     "blocking": "阻塞問題",
     "btn_mark": "標記",
@@ -97,6 +96,7 @@
     "fedora-dnf-countme-description": "系統在更新套件時會傳輸安裝年齡的資訊",
     "feedback-page-bug": "錯誤報告",
     "feedback-page-feedback": "用戶反饋",
+    "feedback-page-help": "我們在這裡分享用戶回饋的後續跟進。只有當作者同意時，我們才會分享用戶回饋。",
     "feedback-page-title": "使用者回饋",
     "feedback_description": "給予回饋，幫助這個專案吧！",
     "feedback_discussion_options": "你也可以在多個平台上直接聯繫我們！",
@@ -412,6 +412,5 @@
     "years_old": "歲",
     "zorin-pro-description": "有一個名為「Zorin Pro」的變體，它提供額外的使用者介面佈局和技術支援。",
     "zorinos-census-description": "如果未在安裝過程中卸載或排除，工具 'zorin-os-census' 將會向製造商伺服器發送 ping 以進行統計目的。",
-    "zorinos-description": "Zorin OS 是一款專注於初學者的 Linux 發行版，具有類似 Windows 的使用者介面",
-    "feedback-page-help": "我們在這裡分享用戶回饋的後續跟進。只有當作者同意時，我們才會分享用戶回饋。"
+    "zorinos-description": "Zorin OS 是一款專注於初學者的 Linux 發行版，具有類似 Windows 的使用者介面"
 }

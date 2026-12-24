@@ -33,7 +33,6 @@
     "beginner-knowledge-facette-beginner-usage-description": "初心者向け",
     "beginner-knowledge-facette-no-linux-contact-description": "初心者向け",
     "beginner-usage-description": "コンピュータの問題を解決するために、人の助けが必要になることがよくあります。",
-    "beta-description": "実験的な質問",
     "blackwhite_mode": "減色モード",
     "blocking": "回答に対して大きな問題がある OS",
     "btn_mark": "マークする",
@@ -97,6 +96,7 @@
     "fedora-dnf-countme-description": "システムはパッケージを更新する際に、インストール時の情報（経過時間）を送信します",
     "feedback-page-bug": "エラー報告",
     "feedback-page-feedback": "ユーザーフィードバック",
+    "feedback-page-help": "ここでは、ユーザーフィードバックのフォローアップを共有しています。フィードバックは、元の著者が同意した場合にのみ共有します。",
     "feedback-page-title": "ユーザーフィードバック",
     "feedback_description": "フィードバックをくれることでプロジェクトを応援してね！",
     "feedback_discussion_options": "当社にも複数のプラットフォームで直接連絡していただけます！",
@@ -412,6 +412,5 @@
     "years_old": "歳",
     "zorin-pro-description": "「Zorin Pro」というバリアントがあり、追加のユーザーインターフェースレイアウトと技術サポートが付属しています。",
     "zorinos-census-description": "インストール時にアンインストールまたは除外されない限り、ツール「zorin-os-census」は統計目的でメーカーのサーバーにpingを送信します。",
-    "zorinos-description": "Zorin OS は、Windows ライクなユーザーインターフェースを備えた、初心者向けのディストリビューションです。",
-    "feedback-page-help": "ここでは、ユーザーフィードバックのフォローアップを共有しています。フィードバックは、元の著者が同意した場合にのみ共有します。"
+    "zorinos-description": "Zorin OS は、Windows ライクなユーザーインターフェースを備えた、初心者向けのディストリビューションです。"
 }

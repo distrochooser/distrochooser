@@ -33,7 +33,6 @@
     "beginner-knowledge-facette-beginner-usage-description": "Yeni başlayanlar için uygun",
     "beginner-knowledge-facette-no-linux-contact-description": "Yeni başlayanlar için uygun",
     "beginner-usage-description": "Bilgisayarımla ilgili olan sorunları çözmek için sıklıkla başkalarının yardımına ihtiyaç duyarım",
-    "beta-description": "Deneysel sorular",
     "blackwhite_mode": "Renk azaltılmış modu",
     "blocking": "Engelleme sorunu",
     "btn_mark": "Mark this question",
@@ -97,6 +96,7 @@
     "fedora-dnf-countme-description": "Sistem, paketler güncellenirken kurulum yaşı hakkında bilgi iletir",
     "feedback-page-bug": "Hata raporu",
     "feedback-page-feedback": "Kullanıcı geri bildirimi",
+    "feedback-page-help": "Kullanıcı geri bildirimlerine yönelik takipleri burada paylaşıyoruz. Kullanıcı geri bildirimini yalnızca yazar onaylarsa paylaşıyoruz.",
     "feedback-page-title": "Kullanıcı geri bildirimi",
     "feedback_description": "Geri bildirim vererek projeye yardım et.",
     "feedback_discussion_options": "Doğrudan birkaç platform üzerinden de bizimle iletişime geçebilirsin!",
@@ -412,6 +412,5 @@
     "years_old": "yaş",
     "zorin-pro-description": "Ek kullanıcı arayüzü düzenleri ve teknik destek ile 'Zorin Pro' adında bir varyant var.",
     "zorinos-census-description": "'zorin-os-census' kaldırılmaz veya kurulum sırasında hariç tutulmazsa, araç 'zorin-os-census' istatistiksel amaçlar için üretici sunucularına ping gönderecektir.",
-    "zorinos-description": "Zorin OS, Windows benzeri bir kullanıcı arayüzü ile başlangıç odaklı bir dağıtımdır",
-    "feedback-page-help": "Kullanıcı geri bildirimlerine yönelik takipleri burada paylaşıyoruz. Kullanıcı geri bildirimini yalnızca yazar onaylarsa paylaşıyoruz."
+    "zorinos-description": "Zorin OS, Windows benzeri bir kullanıcı arayüzü ile başlangıç odaklı bir dağıtımdır"
 }

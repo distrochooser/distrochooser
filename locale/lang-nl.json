@@ -33,7 +33,6 @@
     "beginner-knowledge-facette-beginner-usage-description": "Geschikt voor beginners",
     "beginner-knowledge-facette-no-linux-contact-description": "Geschikt voor beginners",
     "beginner-usage-description": "Ik heb vaak hulp van anderen nodig om problemen met mijn computer op te lossen",
-    "beta-description": "Experimentele vragen",
     "blackwhite_mode": "Kleur gereduceerde modus",
     "blocking": "Blokkeringsprobleem",
     "btn_mark": "Mark this question",
@@ -97,6 +96,7 @@
     "fedora-dnf-countme-description": "Het systeem stuurt informatie over de installatiedatum/leeftijd door bij het updaten van pakketten",
     "feedback-page-bug": "Foutrapport",
     "feedback-page-feedback": "Gebruikersfeedback",
+    "feedback-page-help": "We delen hier onze opvolging van gebruikersfeedback. We delen feedback alleen als de auteur daarmee akkoord is gegaan.",
     "feedback-page-title": "Gebruikersfeedback",
     "feedback_description": "Help het project door feedback te geven!",
     "feedback_discussion_options": "Je kunt ons ook direct op verschillende platforms benaderen!",
@@ -412,6 +412,5 @@
     "years_old": "jaar oud",
     "zorin-pro-description": "Er is een variant genaamd 'Zorin Pro' met extra gebruikersinterface-lay-outs en technische ondersteuning.",
     "zorinos-census-description": "Als 'zorin-os-census' niet wordt gedeïnstalleerd of uitgesloten tijdens de installatie, zal de tool 'zorin-os-census' pingen naar de fabrikantenservers voor statistische doeleinden.",
-    "zorinos-description": "Zorin OS is een op beginners gerichte distributie met een Windows-achtige gebruikersinterface",
-    "feedback-page-help": "We delen hier onze opvolging van gebruikersfeedback. We delen feedback alleen als de auteur daarmee akkoord is gegaan."
+    "zorinos-description": "Zorin OS is een op beginners gerichte distributie met een Windows-achtige gebruikersinterface"
 }

@@ -33,7 +33,6 @@
     "beginner-knowledge-facette-beginner-usage-description": "Lämplig för nybörjare",
     "beginner-knowledge-facette-no-linux-contact-description": "Lämplig för nybörjare",
     "beginner-usage-description": "Jag behöver ofta hjälp från andra för att fixa problem med min dator",
-    "beta-description": "Experimentella frågor",
     "blackwhite_mode": "Färgreducerat läge",
     "blocking": "Blockeringsproblem",
     "btn_mark": "Mark this question",
@@ -97,6 +96,7 @@
     "fedora-dnf-countme-description": "Systemet överför information om installationsålder när paketen uppdateras",
     "feedback-page-bug": "Felrapport",
     "feedback-page-feedback": "Användarfeedback",
+    "feedback-page-help": "Vi delar här våra uppdateringar av användarfeedback. Vi delar bara användarfeedback om författaren godkänt det.",
     "feedback-page-title": "Användarfeedback",
     "feedback_description": "Hjälp projektet genom att ge feedback!",
     "feedback_discussion_options": "Du kan också kontakta oss direkt på flera plattformar!",
@@ -412,6 +412,5 @@
     "years_old": "år",
     "zorin-pro-description": "Det finns en variant som heter 'Zorin Pro' med ytterligare användargränssnittslayouts och tekniskt stöd.",
     "zorinos-census-description": "Om 'zorin-os-census' inte avinstalleras eller exkluderas under installationen, kommer verktyget 'zorin-os-census' att pinga till tillverkarens servrar för statistikändamål.",
-    "zorinos-description": "Zorin OS är en nybörjarfokuserad distribution med ett Windows-liknande användargränssnitt",
-    "feedback-page-help": "Vi delar här våra uppdateringar av användarfeedback. Vi delar bara användarfeedback om författaren godkänt det."
+    "zorinos-description": "Zorin OS är en nybörjarfokuserad distribution med ett Windows-liknande användargränssnitt"
 }

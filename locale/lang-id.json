@@ -33,7 +33,6 @@
     "beginner-knowledge-facette-beginner-usage-description": "Cocok untuk para pemula",
     "beginner-knowledge-facette-no-linux-contact-description": "Cocok untuk para pemula",
     "beginner-usage-description": "Saya sering memerlukan bantuan dari orang lain untuk memperbaiki masalah pada komputer saya",
-    "beta-description": "Pertanyaan Eksperimental",
     "blackwhite_mode": "Mode pengurangan warna",
     "blocking": "Masalah pemblokiran",
     "btn_mark": "Mark this question",
@@ -97,6 +96,7 @@
     "fedora-dnf-countme-description": "Sistem mengirimkan informasi tentang usia instalasi saat memperbarui paket",
     "feedback-page-bug": "Laporan kesalahan",
     "feedback-page-feedback": "Umpan balik pengguna",
+    "feedback-page-help": "Kami membagikan tindak lanjut umpan balik pengguna di sini. Kami hanya membagikan umpan balik pengguna jika penulis setuju.",
     "feedback-page-title": "Umpan balik pengguna",
     "feedback_description": "Bantu proyek ini dengan memberikan masukan.",
     "feedback_discussion_options": "Kamu juga bisa menghubungi kami secara langsung di beberapa platform!",
@@ -412,6 +412,5 @@
     "years_old": "tahun",
     "zorin-pro-description": "Ada varian 'Zorin Pro' dengan tata letak antarmuka pengguna tambahan dan dukungan teknis.",
     "zorinos-census-description": "Jika tidak dihapus atau dikecualikan selama pemasangan, alat 'zorin-os-census' akan mem-ping server produsen untuk tujuan statistik.",
-    "zorinos-description": "Zorin OS adalah distribusi yang berfokus pada pemula dengan tampilan antarmuka pengguna mirip Windows",
-    "feedback-page-help": "Kami membagikan tindak lanjut umpan balik pengguna di sini. Kami hanya membagikan umpan balik pengguna jika penulis setuju."
+    "zorinos-description": "Zorin OS adalah distribusi yang berfokus pada pemula dengan tampilan antarmuka pengguna mirip Windows"
 }

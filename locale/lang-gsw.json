@@ -33,7 +33,6 @@
     "beginner-knowledge-facette-beginner-usage-description": "Für Afänger geignet",
     "beginner-knowledge-facette-no-linux-contact-description": "Für Afänger geignet",
     "beginner-usage-description": "I bruuche öfters mau no Hiuf vo Drittpersone bir Lösig vo Problem mitem Computer.",
-    "beta-description": "Experimentelli Froge",
     "blackwhite_mode": "Schwarz-Wiss-Modus",
     "blocking": "Blocking issue",
     "btn_mark": "Die Frag markiere",
@@ -97,6 +96,7 @@
     "fedora-dnf-countme-description": "D'Systeme leitet Infos über Installations-Alters bi Paket-Updates",
     "feedback-page-bug": "Error report",
     "feedback-page-feedback": "Nutzer-Feedback",
+    "feedback-page-help": "Mir teiled do üser Follow-ups zum User-Feedback. Mir teiled User-Feedback nume, wänn de Autor iggstimmt hät.",
     "feedback-page-title": "Maoni ya mtumiaji",
     "feedback_description": "Help project by giving feedback.",
     "feedback_discussion_options": "Du chasch eus au direkt uf verschidene Plattforme kontaktiere!",
@@ -412,6 +412,5 @@
     "years_old": "Johr alt",
     "zorin-pro-description": "Eita he'n ebe'n 'Zorin Pro' mit widderegei UI-Louts und Tech-Support.",
     "zorinos-census-description": "Wänn 'zorin-os-census' nöd deinstalliert oder bim Installiere usgschlosse wird, sendet ds Tool 'zorin-os-census' für Statistikzueg zu de Hersteller-Server. ",
-    "zorinos-description": "ZorinOS isch e benutzerfründlechi Distribution mitere Oberflechi wo a Windows erinneret",
-    "feedback-page-help": "Mir teiled do üser Follow-ups zum User-Feedback. Mir teiled User-Feedback nume, wänn de Autor iggstimmt hät."
+    "zorinos-description": "ZorinOS isch e benutzerfründlechi Distribution mitere Oberflechi wo a Windows erinneret"
 }

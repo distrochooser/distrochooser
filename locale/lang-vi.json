@@ -33,7 +33,6 @@
     "beginner-knowledge-facette-beginner-usage-description": "Thích hợp cho người mới bắt đầu",
     "beginner-knowledge-facette-no-linux-contact-description": "Thích hợp cho người mới bắt đầu",
     "beginner-usage-description": "Tôi thường cần người khác giúp đỡ để khắc phục sự cố với máy tính của mình",
-    "beta-description": "Các câu hỏi thử nghiệm",
     "blackwhite_mode": "Chế độ giảm màu",
     "blocking": "Vấn đề chặn",
     "btn_mark": "Mark this question",
@@ -97,6 +96,7 @@
     "fedora-dnf-countme-description": "Hệ thống truyền thông tin về tuổi cài đặt khi cập nhật các gói",
     "feedback-page-bug": "Báo cáo lỗi",
     "feedback-page-feedback": "Phản hồi người dùng",
+    "feedback-page-help": "Chúng tôi chia sẻ những cập nhật về phản hồi của người dùng ở đây. Chúng tôi chỉ chia sẻ phản hồi của người dùng nếu tác giả đồng ý.",
     "feedback-page-title": "Phản hồi người dùng",
     "feedback_description": "Giúp dự án bằng cách đưa ra phản hồi.",
     "feedback_discussion_options": "Bạn cũng có thể liên hệ trực tiếp với chúng tôi trên nhiều nền tảng!",
@@ -412,6 +412,5 @@
     "years_old": "tuổi",
     "zorin-pro-description": "Có một phiên bản 'Zorin Pro' với các bố cục giao diện người dùng bổ sung và hỗ trợ kỹ thuật.",
     "zorinos-census-description": "Nếu không gỡ cài đặt hoặc loại trừ trong quá trình cài đặt, công cụ 'zorin-os-census' sẽ ping các máy chủ của nhà sản xuất cho các mục đích thống kê.",
-    "zorinos-description": "Zorin OS là bản phân phối tập trung cho người mới bắt đầu với giao diện người dùng giống Windows",
-    "feedback-page-help": "Chúng tôi chia sẻ những cập nhật về phản hồi của người dùng ở đây. Chúng tôi chỉ chia sẻ phản hồi của người dùng nếu tác giả đồng ý."
+    "zorinos-description": "Zorin OS là bản phân phối tập trung cho người mới bắt đầu với giao diện người dùng giống Windows"
 }

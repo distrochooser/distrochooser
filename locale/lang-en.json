@@ -35,7 +35,6 @@
     "beginner-knowledge-facette-beginner-usage-description": "Suitable for beginners",
     "beginner-knowledge-facette-no-linux-contact-description": "Suitable for beginners",
     "beginner-usage-description": "I often need help from others to fix problems with my computer",
-    "beta-description": "Experimental Questions",
     "blackwhite_mode": "Color reduced mode",
     "blocking": "Blocking issue",
     "btn_mark": "Mark",
@@ -99,6 +98,7 @@
     "fedora-dnf-countme-description": "The system transmits information about installation age when updating packages",
     "feedback-page-bug": "Error report",
     "feedback-page-feedback": "User feedback",
+    "feedback-page-help": "We share updates on user feedback here. We only share feedback if the original author agreed to it.",
     "feedback-page-title": "User feedback",
     "feedback_description": "Help the project by giving feedback!",
     "feedback_discussion_options": "You can also contact us directly on several platforms!",
@@ -414,6 +414,5 @@
     "years_old": "years old",
     "zorin-pro-description": "There is a variant 'Zorin Pro' with additional user interface layouts and tech support.",
     "zorinos-census-description": "If 'zorin-os-census' isn't uninstalled or excluded during installation, the tool will ping manufacturer servers for stats.",
-    "zorinos-description": "Zorin OS is a beginner focused Linux distribution with a windows-like user interface",
-    "feedback-page-help": "We share updates on user feedback here. We only share feedback if the original author agreed to it."
+    "zorinos-description": "Zorin OS is a beginner focused Linux distribution with a windows-like user interface"
 }
