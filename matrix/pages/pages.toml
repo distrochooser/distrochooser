@@ -51,6 +51,14 @@ pages = ["version-page"]
 [widget.resultlistfilterconfig.filter-config-widget]
 pages = ["version-page"]
 
+[widget.metafilter.ux-meta-filter]
+structure = [
+   [
+      "checkbox.must_match_language.filter_must_match_language",
+   ],
+]
+pages = ["version-page"]
+
 # Scenario page
 
 
@@ -169,14 +177,6 @@ pages = ["ux-page"]
 
 [widget.selection.ux-page-widget-name]
 topic = "ux-others"
-pages = ["ux-page"]
-
-[widget.metafilter.ux-meta-filter]
-structure = [
-   [
-      "checkbox.must_match_language.filter_must_match_language",
-   ],
-]
 pages = ["ux-page"]
 
 
