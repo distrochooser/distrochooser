@@ -16,10 +16,9 @@ You should have received a copy of the GNU Affero General Public License
 along with this program.  If not, see <http://www.gnu.org/licenses/>.
 -->
 <template>
-  <div :class="{ 'row': true }">
-    <div class="col-3 d-none d-sm-block"></div>
+  <div class="row mb-2">
     <div v-if="sessionStore.session"
-      :class="{ 'col-sm-12 text-center mt-2': true, 'col-xl-6': !sessionStore.session.isTranslationModeEnabled, 'col-xl-7': sessionStore.session.isTranslationModeEnabled }">
+      :class="{ 'col-sm-12 text-center mt-2': true, 'col-xl-12': !sessionStore.session.isTranslationModeEnabled, 'col-xl-7': sessionStore.session.isTranslationModeEnabled }">
       <div class="btn-group mt-2" role="group" aria-label="Navigation" v-if="sessionStore.session">
         <NuxtLink type="button"
           :to="!sessionStore.isTranslating ? '/pages/about/' + sessionStore.session.languageCode : null" class="btn">

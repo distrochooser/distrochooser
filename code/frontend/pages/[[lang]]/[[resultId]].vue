@@ -29,9 +29,9 @@ along with this program.  If not, see <http://www.gnu.org/licenses/>.
       <DarkMode />
 
       <div class="row">
-        <div class="col-xl-3">
+        <div class="d-none d-xl-block col-xl-3">
         </div>
-        <div class="col-12 col-xl-6">
+        <div class="col-12 col-xl-9 col-xxl-6">
           <MainNavigation />
           <LogoContainer />
           <Navigation />
