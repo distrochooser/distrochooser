@@ -348,21 +348,20 @@ class ResultListWidgetSerializer(WidgetSerializer):
     @extend_schema_field(field=RankedChoosableSerializer(many=True))
     def get_choosables(self, obj: ResultListWidget) -> ReturnList | Any | ReturnDict:
         session: Session = self.context["session"]
-        session.acknowledge()
 
         meta_filter_widgets = MetaFilterWidget.objects.all()
         selections = FacetteSelection.objects.filter(session=session)
-        assignments_results = {}
-        assignments_weight_map = {}
         stored_meta_filter_values = MetaFilterValue.objects.filter(session=session)
-        score_map = {}
-        negative_handling_active = {}
-
+        has_meta_values = stored_meta_filter_values.count() > 0
         selected_facettes = selections.values_list("facette", flat=True)
         assignments = FacetteAssignment.objects.filter(
             Q(facettes__in=selected_facettes)
         )
-        has_meta_values = stored_meta_filter_values.count() > 0
+
+        assignments_results = {}
+        assignments_weight_map = {}
+        score_map = {}
+        negative_handling_active = {}
         results = []
 
         choosable_count_with_at_least_one_assignment = 0
@@ -374,6 +373,7 @@ class ResultListWidgetSerializer(WidgetSerializer):
                 assignments_results[choosable.catalogue_id] = []
                 negative_handling_active[choosable.catalogue_id] = []
             # Step 1: Get Assignments from given Facettes
+
             choosable_assignments = assignments.filter(choosables__in=[choosable])
             for assignment in choosable_assignments:
                 is_variant_specific = assignment.variants is not None
@@ -388,6 +388,7 @@ class ResultListWidgetSerializer(WidgetSerializer):
 
                 if not ignore_assignment:
                     # FIXME: The facettes must be at some point converted to a many to one field
+                    # FIXME: Check if issue for assignments with multiple matches
                     selection_matches = selections.filter(
                         facette=assignment.facettes.first(),
                     )
@@ -483,6 +484,12 @@ class ResultListWidgetSerializer(WidgetSerializer):
             if choosable_scores[FacetteAssignment.AssignmentType.POSITIVE] > 0:
                 choosable_count_with_at_least_one_positive_assignment += 1
 
+        session.acknowledge(
+            choosable_count_with_at_least_one_assignment,
+            choosable_count_with_at_least_one_positive_assignment,
+            selected_facettes.count(),
+        )
+
         # Fill up the serialization context
         serializer = RankedChoosableSerializer(results, many=True)
         serializer.context["session"] = session
@@ -490,16 +497,6 @@ class ResultListWidgetSerializer(WidgetSerializer):
         serializer.context["assignments"] = assignments_results
         serializer.context["weight_map"] = assignments_weight_map
         serializer.context["negative_handling_active"] = negative_handling_active
-
-        # See ADR-0043
-        stat_result = SessionResult(
-            session=session,
-            list_length=choosable_count_with_at_least_one_assignment,
-            list_length_positive=choosable_count_with_at_least_one_positive_assignment,
-            facettes_count=selected_facettes.count(),
-            duration=(session.ack_date_time - session.started),
-        )
-        stat_result.save()
         return serializer.data
 
 

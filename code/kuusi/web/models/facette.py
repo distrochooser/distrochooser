@@ -134,6 +134,11 @@ class FacetteSelection(models.Model):
     )
     import_date_time = models.DateTimeField(default=None, blank=True, null=True)
 
+    class Meta:
+        indexes = [
+            models.Index(fields=["session"]),
+        ]
+
 
 class FacetteAssignment(models.Model):
     catalogue_id = models.CharField(null=True, blank=True, default=None, max_length=255)

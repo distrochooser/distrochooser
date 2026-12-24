@@ -355,3 +355,8 @@ class MetaFilterValue(models.Model):
             cache.set(cache_key, result)
             return result, self.negative_handling_active
         return None, False
+
+    class Meta:
+        indexes = [
+            models.Index(fields=["session"]),
+        ]

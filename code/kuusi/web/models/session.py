@@ -163,10 +163,23 @@ class Session(models.Model):
         super().save(**kwargs)
         self.cache()
 
-    def acknowledge(self):
+    def acknowledge(
+        self, list_length: int, list_length_positive: int, facettes_count: int
+    ):
         self.is_ack = True
         self.ack_date_time = timezone.now()
         self.save()
+
+        duration = self.ack_date_time - self.started
+        # See ADR-0043
+        stat_result = SessionResult(
+            session=self,
+            list_length=list_length,
+            list_length_positive=list_length_positive,
+            facettes_count=facettes_count,
+            duration=duration,
+        )
+        stat_result.save()
 
 
 class SessionMeta(models.Model):
