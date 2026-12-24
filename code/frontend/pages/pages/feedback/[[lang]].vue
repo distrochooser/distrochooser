@@ -69,7 +69,7 @@ declare module 'nuxt/app' {
 // ---cut---
 definePageMeta({
     layout: 'page',
-    entryPoint: EntryPointEnum.Glossary
+    entryPoint: EntryPointEnum.Feedback
 })
 
 const sessionStore = useSessionStore()
