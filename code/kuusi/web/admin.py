@@ -95,6 +95,9 @@ class SessionResultAdmin(admin.ModelAdmin):
         "facettes_count",
         "list_length_positive",
         "list_length",
+        "prepare_duration",
+        "choosable_loop_duration",
+        "serialize_duration",
         "duration",
     )
 

@@ -164,7 +164,13 @@ class Session(models.Model):
         self.cache()
 
     def acknowledge(
-        self, list_length: int, list_length_positive: int, facettes_count: int
+        self,
+        list_length: int,
+        list_length_positive: int,
+        facettes_count: int,
+        prepare_duration: float,
+        choosable_loop_duration: float,
+        serialize_duration: float,
     ):
         self.is_ack = True
         self.ack_date_time = timezone.now()
@@ -178,6 +184,9 @@ class Session(models.Model):
             list_length_positive=list_length_positive,
             facettes_count=facettes_count,
             duration=duration,
+            prepare_duration=prepare_duration,
+            choosable_loop_duration=choosable_loop_duration,
+            serialize_duration=serialize_duration,
         )
         stat_result.save()
 
@@ -212,3 +221,8 @@ class SessionResult(models.Model):
     list_length = models.IntegerField(default=0, blank=False, null=False)
     list_length_positive = models.IntegerField(default=0, blank=False, null=False)
     facettes_count = models.IntegerField(default=0, blank=False, null=False)
+
+    # statistics for calculation troubleshooting
+    prepare_duration = models.FloatField(default=0.0)
+    choosable_loop_duration = models.FloatField(default=0.0)
+    serialize_duration = models.FloatField(default=0.0)

@@ -70,6 +70,7 @@ from web.util import get_translation, get_interval_string
 from copy import deepcopy
 import importlib
 from kuusi.settings import LONG_CACHE_TIMEOUT
+from time import time
 
 WIDGET_SERIALIZER_BASE_FIELDS = (
     "id",
@@ -350,6 +351,7 @@ class ResultListWidgetSerializer(WidgetSerializer):
     @extend_schema_field(field=RankedChoosableSerializer(many=True))
     def get_choosables(self, obj: ResultListWidget) -> ReturnList | Any | ReturnDict:
         session: Session = self.context["session"]
+        start = time()
 
         meta_filter_widgets = MetaFilterWidget.objects.all()
         selections = FacetteSelection.objects.filter(session=session)
@@ -359,6 +361,7 @@ class ResultListWidgetSerializer(WidgetSerializer):
         assignments = FacetteAssignment.objects.filter(
             Q(facettes__in=selected_facettes)
         )
+        prepare = time()
 
         assignments_results = {}
         assignments_weight_map = {}
@@ -369,6 +372,7 @@ class ResultListWidgetSerializer(WidgetSerializer):
         choosable_count_with_at_least_one_assignment = 0
         choosable_count_with_at_least_one_positive_assignment = 0
 
+        choosable_loop = time()
         choosables = self.get_choosables_with_variants()
         for choosable in choosables:
             if choosable.catalogue_id not in assignments_results:
@@ -486,11 +490,7 @@ class ResultListWidgetSerializer(WidgetSerializer):
             if choosable_scores[FacetteAssignment.AssignmentType.POSITIVE] > 0:
                 choosable_count_with_at_least_one_positive_assignment += 1
 
-        session.acknowledge(
-            choosable_count_with_at_least_one_assignment,
-            choosable_count_with_at_least_one_positive_assignment,
-            selected_facettes.count(),
-        )
+        serialize = time()
         # Fill up the serialization context
         serializer = RankedChoosableSerializer(results, many=True)
         serializer.context["session"] = session
@@ -498,6 +498,15 @@ class ResultListWidgetSerializer(WidgetSerializer):
         serializer.context["assignments"] = assignments_results
         serializer.context["weight_map"] = assignments_weight_map
         serializer.context["negative_handling_active"] = negative_handling_active
+        end = time()
+        session.acknowledge(
+            choosable_count_with_at_least_one_assignment,
+            choosable_count_with_at_least_one_positive_assignment,
+            selected_facettes.count(),
+            prepare_duration=choosable_loop - start,
+            choosable_loop_duration=serialize - choosable_loop,
+            serialize_duration=end - serialize,
+        )
         return serializer.data
 
 
