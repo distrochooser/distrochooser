@@ -17,7 +17,7 @@ along with this program.  If not, see <http://www.gnu.org/licenses/>.
 */
 
 import { defineStore } from "pinia";
-import { Configuration, EntryPointEnum, ResponseError, SessionApi, type AssignmentFeedback, type Choosable, type Facette, type FacetteAssignment, type FacetteBehaviour, type FacetteSelection, type Feedback, type InitialSession, type LanguageFeedback, type LanguageFeedbackVote, type MetaFilterValue, type MetaWidget, type Page, type PageMarking, type Session, type Widget } from "../sdk"
+import { Configuration, EntryPointEnum, ResponseError, SessionApi, type AssignmentFeedback, type Choosable, type Facette, type FacetteAssignment, type FacetteBehaviour, type FacetteSelection, type Feedback, type GivenFeedback, type InitialSession, type LanguageFeedback, type LanguageFeedbackVote, type MetaFilterValue, type MetaWidget, type Page, type PageMarking, type Session, type Widget } from "../sdk"
 import { useRuntimeConfig } from "nuxt/app";
 import { ref } from "vue";
 interface SessionState {
@@ -42,6 +42,7 @@ interface SessionState {
     fontSize: number;
     givenFeedback: String;
     isGivenFeedbackBug: boolean;
+    canBeShared: boolean
     isDarkMode: boolean;
     mustHaveAnyMatch: boolean;
     mustHavePositiveMatch: boolean;
@@ -51,6 +52,7 @@ interface SessionState {
     containerVisible: boolean;
     hardSessionFail: ResponseError | null;
     redGreenDeficiency: boolean;
+    givenFeedbackList: GivenFeedback[];
 }
 let sessionApi: SessionApi = null;
 
@@ -77,6 +79,7 @@ export const useSessionStore = defineStore('websiteStore', {
         fontSize: 1.5,
         givenFeedback: null,
         isGivenFeedbackBug: false,
+        canBeShared: false,
         isDarkMode: false,
         mustHaveAnyMatch: true,
         mustHavePositiveMatch: true,
@@ -85,7 +88,8 @@ export const useSessionStore = defineStore('websiteStore', {
         showImportanceOptions: true,
         containerVisible: false,
         hardSessionFail: null,
-        redGreenDeficiency: false
+        redGreenDeficiency: false,
+        givenFeedbackList: []
     }),
     getters: {
         sessionApi(): SessionApi {
@@ -102,6 +106,11 @@ export const useSessionStore = defineStore('websiteStore', {
         }
     },
     actions: {
+        async getPublicGivenFeedback() {
+            this.givenFeedbackList = await this.sessionApi.sessionGivenfeedbackList({
+                sessionPk: this.session.resultId,
+            })
+        },
         resetGivenFeedbackInStore() {
             this.givenFeedback = ""
         },
@@ -113,7 +122,8 @@ export const useSessionStore = defineStore('websiteStore', {
                 sessionPk: this.session.resultId,
                 createGivenFeedback: {
                     text: this.givenFeedback.toString(),
-                    isBug: this.isGivenFeedbackBug
+                    isBug: this.isGivenFeedbackBug,
+                    canBeShared: this.canBeShared
                 }
             })
         },

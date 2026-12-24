@@ -303,8 +303,17 @@ class MetaFilterValueAdmin(admin.ModelAdmin):
 
 
 class GivenFeedbackAdmin(admin.ModelAdmin):
-    list_display = ("session", "text", "is_bug", "is_imported")
-    list_filter = ["is_bug", "is_imported"]
+    list_display = (
+        "session",
+        "is_bug",
+        "is_public",
+        "can_be_shared",
+        "is_imported",
+        "text",
+        "feedback",
+    )
+    list_filter = ["is_bug", "is_imported", "can_be_shared", "is_public"]
+    readonly_fields = ("session", "is_imported", "can_be_shared")
 
 
 class FacetteAssignmentAdmin(admin.ModelAdmin):

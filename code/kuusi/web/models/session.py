@@ -72,6 +72,7 @@ class Session(models.Model):
         OUTGOING = "OUTGOING", "Outgoing link"
         UNKNOWN = "UNKNOWN", "Unknown"
         GLOSSARY = "GLOSSARY", "GLOSSARY"
+        FEEDBACK = "FEEDBACK", "FEEDBACK"
 
     entry_point = models.CharField(
         max_length=10,

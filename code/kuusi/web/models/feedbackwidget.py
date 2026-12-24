@@ -36,6 +36,13 @@ class GivenFeedback(models.Model):
     import_date_time = models.DateTimeField(default=None, blank=True, null=True)
     is_bug = models.BooleanField(default=False)
     is_imported = models.BooleanField(default=False)
+    can_be_shared = models.BooleanField(default=False)
+    is_public = models.BooleanField(default=False)
+    feedback = models.TextField(
+        blank=True,
+        null=True,
+        default=None,
+    )
 
     def __str__(self) -> str:
         return self.text

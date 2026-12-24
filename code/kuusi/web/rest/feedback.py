@@ -23,6 +23,7 @@ from rest_framework.mixins import ListModelMixin
 from rest_framework.response import Response
 from rest_framework.viewsets import GenericViewSet
 from web.models import GivenFeedback, Session
+from web.rest.session import SessionSerializer
 from web.rest.hooks import fire_hook
 from kuusi.settings import KUUSI_URL
 
@@ -30,17 +31,27 @@ from kuusi.settings import KUUSI_URL
 class CreateGivenFeedbackSerializer(serializers.ModelSerializer):
     class Meta:
         model = GivenFeedback
-        fields = ("session", "text", "is_bug")
+        fields = ("session", "text", "is_bug", "can_be_shared")
+
+
+class GivenFeedbackSessionSerializer(serializers.ModelSerializer):
+    class Meta:
+        model = Session
+        fields = ("result_id", "started", "language_code")
 
 
 class GivenFeedbackSerializer(CreateGivenFeedbackSerializer):
+    session = GivenFeedbackSessionSerializer()
+
     class Meta:
         model = GivenFeedback
-        fields = ("text",)
+        fields = ("text", "session", "can_be_shared", "is_bug", "feedback")
 
 
-class GivenFeedbackViewset(GenericViewSet):
-    queryset = GivenFeedback.objects.all()
+class GivenFeedbackViewset(ListModelMixin, GenericViewSet):
+    queryset = (
+        GivenFeedback.objects.filter(can_be_shared=True).filter(is_public=True)
+    ).order_by("-session__started")
     serializer_class = GivenFeedbackSerializer
 
     @extend_schema(
@@ -62,21 +73,40 @@ class GivenFeedbackViewset(GenericViewSet):
         data = request.data
         text = data["text"]
         is_bug = data["is_bug"]
+        can_be_shared = data["can_be_shared"]
         session: Session = Session.get(session_pk)
 
-        GivenFeedback.objects.filter(session=session).delete()
-
-        result = GivenFeedback(session=session, text=text, is_bug=is_bug)
+        result = GivenFeedback(
+            session=session, text=text, is_bug=is_bug, can_be_shared=can_be_shared
+        )
         result.save()
 
         session_link = KUUSI_URL + f"/{session.language_code}/{session.result_id}"
 
+        public_flag_text = (
+            "The user agreed to publish this feedback."
+            if result.can_be_shared
+            else "The user did not agree to publish their feedback."
+        )
+        public_flag_color = 5832536 if result.can_be_shared else 5789951
+        title = f"{"Text Feedback" if not is_bug else "Bug Report"} #{result.pk}"
         fire_hook(
             text,
             session,
-            "Text Feedback" if not is_bug else "Bug Report",
+            title,
             5814783 if not is_bug else 12261914,
             session_link,
+            [
+                {
+                    "color": public_flag_color,
+                    "fields": [
+                        {
+                            "name": title,
+                            "value": public_flag_text,
+                        },
+                    ],
+                }
+            ],
         )
 
         serializer = GivenFeedbackSerializer(result)

@@ -55,7 +55,14 @@ def do_hook_request(payload: dict):
         pass
 
 
-def fire_hook(content, session: Session | None, title: str, color: int, link: str):
+def fire_hook(
+    content,
+    session: Session | None,
+    title: str,
+    color: int,
+    link: str,
+    additionalEmbeds: list = [],
+):
     if not DISCORD_HOOK:
         return
     if not content or len(content) == 0:
@@ -74,6 +81,7 @@ def fire_hook(content, session: Session | None, title: str, color: int, link: st
     }
 
     # leave this out if you dont want an embed
+
     # for all params, see https://discordapp.com/developers/docs/resources/channel#embed-object
     data["embeds"] = [
         {
@@ -98,6 +106,9 @@ def fire_hook(content, session: Session | None, title: str, color: int, link: st
             ],
         }
     ]
+    if len(additionalEmbeds) > 0:
+        for embed in additionalEmbeds:
+            data["embeds"].append(embed)
     data["embeds"][0]["fields"] = list(
         filter(lambda f: f["value"] is not None, data["embeds"][0]["fields"])
     )
