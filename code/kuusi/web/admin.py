@@ -97,6 +97,8 @@ class SessionResultAdmin(admin.ModelAdmin):
         "list_length",
         "prepare_duration",
         "choosable_loop_duration",
+        "meta_values_loop_duration",
+        "scoring_loop_duration",
         "serialize_duration",
         "duration",
     )

@@ -372,8 +372,23 @@ class ResultListWidgetSerializer(WidgetSerializer):
         choosable_count_with_at_least_one_assignment = 0
         choosable_count_with_at_least_one_positive_assignment = 0
 
-        choosable_loop = time()
         choosables = self.get_choosables_with_variants()
+
+        # what assignments are actually used within the user selections?
+        # Needed to get the weight informations later without iterating all again
+        user_selected_assignments = {}
+        for assignment in assignments:
+            selection_matches = selections.filter(
+                facette=assignment.facettes.first(),
+            )
+            if selection_matches.exists():
+                if assignment.pk not in user_selected_assignments:
+                    user_selected_assignments[assignment.pk] = []
+                user_selected_assignments[assignment.pk].append(
+                    selection_matches.first()
+                )
+
+        choosable_loop = time()
         for choosable in choosables:
             if choosable.catalogue_id not in assignments_results:
                 assignments_results[choosable.catalogue_id] = []
@@ -382,31 +397,18 @@ class ResultListWidgetSerializer(WidgetSerializer):
 
             choosable_assignments = assignments.filter(choosables__in=[choosable])
             for assignment in choosable_assignments:
-                is_variant_specific = assignment.variants is not None
-
-                ignore_assignment = False
-
-                if (
-                    is_variant_specific
-                    and choosable.virtual_variant not in choosable.virtual_variant
-                ):
-                    ignore_assignment = True
-
-                if not ignore_assignment:
-                    # FIXME: The facettes must be at some point converted to a many to one field
-                    # FIXME: Check if issue for assignments with multiple matches
-                    selection_matches = selections.filter(
-                        facette=assignment.facettes.first(),
+                # Only continue for assignments _actually_ selected by the users
+                # as the assignments mapped by the choosable myight not be selected at all
+                if assignment.pk in user_selected_assignments:
+                    is_variant_specific = assignment.variants is not None
+                    ignore_assignment = (
+                        is_variant_specific
+                        and choosable.virtual_variant not in choosable.virtual_variant
                     )
-                    # Even as the user selected a facette that does not mean that
-                    # this particular facette also matches the choosables assignment facettes:
-                    # UserSession -> FacetteSelections  -> Facette !== Choosable -> FacetteAssignment -> Facettes
-                    if selection_matches.exists():
-                        selection = selection_matches.first()
-                        selection_weight_key = selection.weight
-                        selection_weight_value = WEIGHT_MAP[selection_weight_key]
-
-                        # Make sure that there is not a assignments twice in the list per choosable
+                    # Make sure that there is not a assignments twice in the list per choosable
+                    # But only if not already ignored
+                    is_already_seen = False
+                    if not ignore_assignment:
                         is_already_seen = (
                             len(
                                 list(
@@ -420,35 +422,48 @@ class ResultListWidgetSerializer(WidgetSerializer):
                             )
                             != 0
                         )
-                        if not is_already_seen:
+                    # Only continue for assignments a) not ignored and b) not already in the list
+                    if not ignore_assignment and not is_already_seen:
+                        # FIXME: The facettes must be at some point converted to a many to one field
+                        # FIXME: Check if issue for assignments with multiple matches
+                        # Even as the user selected a facette that does not mean that
+                        # this particular facette also matches the choosables assignment facettes:
+                        # UserSession -> FacetteSelections  -> Facette !== Choosable -> FacetteAssignment -> Facettes
 
-                            # See ADR-0035
-                            if (
-                                selection.negative_handling_active
-                                and assignment.assignment_type
-                                == FacetteAssignment.AssignmentType.NEGATIVE
-                            ):
-                                copied_assignment = deepcopy(assignment)
-                                copied_assignment.assignment_type = (
-                                    FacetteAssignment.AssignmentType.BLOCKING
-                                )
-                                assignments_results[choosable.catalogue_id].append(
-                                    copied_assignment
-                                )
-                                negative_handling_active[choosable.catalogue_id].append(
-                                    copied_assignment.catalogue_id
-                                )
-                            else:
-                                assignments_results[choosable.catalogue_id].append(
-                                    assignment
-                                )
+                        selection = user_selected_assignments[assignment.pk][0]
+                        selection_weight_key = selection.weight
+                        selection_weight_value = WEIGHT_MAP[selection_weight_key]
 
-                            assignments_weight_map[assignment.catalogue_id] = (
-                                selection_weight_value
+                        requires_negative_flag_update = (
+                            selection.negative_handling_active
+                            and assignment.assignment_type
+                            == FacetteAssignment.AssignmentType.NEGATIVE
+                        )
+                        # See ADR-0035
+                        if requires_negative_flag_update:
+                            copied_assignment = deepcopy(assignment)
+                            copied_assignment.assignment_type = (
+                                FacetteAssignment.AssignmentType.BLOCKING
+                            )
+                            assignments_results[choosable.catalogue_id].append(
+                                copied_assignment
+                            )
+                            negative_handling_active[choosable.catalogue_id].append(
+                                copied_assignment.catalogue_id
+                            )
+                        else:
+                            assignments_results[choosable.catalogue_id].append(
+                                assignment
                             )
 
-            # Step 2: Get Assignments from given Meta filters
-            if has_meta_values:
+                        assignments_weight_map[assignment.catalogue_id] = (
+                            selection_weight_value
+                        )
+
+        meta_values_loop = time()
+        if has_meta_values:
+            for choosable in choosables:
+                # Step 2: Get Assignments from given Meta filters
                 for meta_filter_widget in meta_filter_widgets:
                     meta_results, meta_negative_handling_active = (
                         meta_filter_widget.get_assignments_for_meta_values(
@@ -472,6 +487,8 @@ class ResultListWidgetSerializer(WidgetSerializer):
 
                         assignments_results[choosable.catalogue_id].append(meta_results)
 
+        scoring_loop = time()
+        for choosable in choosables:
             # Step 3: Calculate final scores
             choosable_scores = FacetteAssignment.AssignmentType.get_score_map()
             if choosable.catalogue_id in assignments_results:
@@ -503,8 +520,10 @@ class ResultListWidgetSerializer(WidgetSerializer):
             choosable_count_with_at_least_one_assignment,
             choosable_count_with_at_least_one_positive_assignment,
             selected_facettes.count(),
-            prepare_duration=choosable_loop - start,
-            choosable_loop_duration=serialize - choosable_loop,
+            prepare_duration=prepare - start,
+            choosable_loop_duration=meta_values_loop - choosable_loop,
+            meta_values_loop_duration=scoring_loop - meta_values_loop,
+            scoring_loop_duration=serialize - scoring_loop,
             serialize_duration=end - serialize,
         )
         return serializer.data

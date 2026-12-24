@@ -170,6 +170,8 @@ class Session(models.Model):
         facettes_count: int,
         prepare_duration: float,
         choosable_loop_duration: float,
+        meta_values_loop_duration: float,
+        scoring_loop_duration: float,
         serialize_duration: float,
     ):
         self.is_ack = True
@@ -186,6 +188,8 @@ class Session(models.Model):
             duration=duration,
             prepare_duration=prepare_duration,
             choosable_loop_duration=choosable_loop_duration,
+            meta_values_loop_duration=meta_values_loop_duration,
+            scoring_loop_duration=scoring_loop_duration,
             serialize_duration=serialize_duration,
         )
         stat_result.save()
@@ -226,3 +230,5 @@ class SessionResult(models.Model):
     prepare_duration = models.FloatField(default=0.0)
     choosable_loop_duration = models.FloatField(default=0.0)
     serialize_duration = models.FloatField(default=0.0)
+    scoring_loop_duration = models.FloatField(default=0.0)
+    meta_values_loop_duration = models.FloatField(default=0.0)

@@ -281,6 +281,7 @@ class MetaFilterWidget(Widget):
         structure = self.parsed_structure
         if not structure:
             return None, False
+
         stored_value: MetaFilterValue
         for stored_value in meta_filter_values:
             cell_obj: MetaFilterWidgetElement | None = (
