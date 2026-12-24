@@ -56,11 +56,6 @@ class Choosable(models.Model):
     def __str__(self) -> str:
         return f"{self.name}"
 
-    @property
-    def clicked(self) -> int:
-        return apps.get_model("web", "Click").objects.filter(choosable=self).count()
-
-    @property
     def clicks_this_month(self) -> int:
         now = timezone.now()
         start_date = now.replace(day=1, hour=0, minute=0, second=0, year=now.year)
@@ -74,21 +69,31 @@ class Choosable(models.Model):
 
     @property
     def is_most_clicked(self) -> bool:
+        cache_key = f"choosable-{self.pk}-clicks"
+        cached = cache.get(cache_key)
+        if cached is not None:  # the cached value is a bool, attention!
+            return cached
         top_clicks = -1
         seen_clicks = 0
         top_choosable = None
         choosables = Choosable.objects.all()
         for choosable in choosables:
-            seen_clicks += choosable.clicks_this_month
-            if choosable.clicks_this_month > top_clicks:
-                top_clicks = choosable.clicks_this_month
+            choosable_clicks = choosable.clicks_this_month()
+            seen_clicks += choosable_clicks
+            if choosable_clicks > top_clicks:
+                top_clicks = choosable_clicks
                 top_choosable = choosable
+
         if seen_clicks == 0:
+            cache.set(cache_key, False, LONG_CACHE_TIMEOUT)
             return False
         # Using ADR-0044 change here
         if not top_choosable:
+            cache.set(cache_key, False, LONG_CACHE_TIMEOUT)
             return False
-        return top_choosable.catalogue_id == self.catalogue_id
+        result = top_choosable.catalogue_id == self.catalogue_id
+        cache.set(cache_key, result, LONG_CACHE_TIMEOUT)
+        return result
 
     @property
     def meta(self) -> Dict[str, any]:
@@ -123,6 +128,10 @@ class Choosable(models.Model):
         """
         Get the variants of this choosable.
         """
+        cache_key = f"choosable-{self.pk}-variants"
+        cached = cache.get(cache_key)
+        if cached:
+            return cached
         meta_objects = ChoosableMeta.objects.filter(
             meta_choosable=self, meta_name=ChoosableMeta.MetaName.VARIANT
         ).order_by("meta_name")
@@ -133,6 +142,8 @@ class Choosable(models.Model):
                 for variant in raw_variants:
                     catalogue_id = slugify(variant)
                     variants[catalogue_id] = variant
+
+        cache.set(cache_key, variants, LONG_CACHE_TIMEOUT)
         return variants
 
     def derive_variants(self) -> List[Choosable]:

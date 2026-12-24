@@ -255,7 +255,7 @@ class PageAdmin(admin.ModelAdmin):
 
 
 class ChoosableAdmin(admin.ModelAdmin):
-    list_display = ("catalogue_id", "name", "clicked", "bg_color", "fg_color")
+    list_display = ("catalogue_id", "name")
 
 
 class ViolationAdmin(admin.ModelAdmin):

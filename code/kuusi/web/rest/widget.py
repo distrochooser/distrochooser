@@ -294,19 +294,21 @@ class RankedChoosableSerializer(ChoosableSerializer):
             else []
         )
 
+    """
+    DEPRECATED
     def get_description(self, obj: Choosable) -> str:
         session = self.context["session"]
         return get_translation(f"{obj.catalogue_id}-description", session.language_code)
+    """
 
     @extend_schema_field(field=FacetteAssignmentSerializer(many=True))
     def get_assignments(self, obj: Choosable) -> ReturnList | ReturnDict | Any:
         # A choosable _might_ not have any assingments -> overrule
+        # Do not serialize if there is nothing to serialize
+        if obj.catalogue_id not in self.context["assignments"]:
+            return []
         serializer = FacetteAssignmentSerializer(
-            (
-                self.context["assignments"][obj.catalogue_id]
-                if obj.catalogue_id in self.context["assignments"]
-                else []
-            ),
+            self.context["assignments"][obj.catalogue_id],
             many=True,
         )
         serializer.context["session"] = self.context["session"]
@@ -489,7 +491,6 @@ class ResultListWidgetSerializer(WidgetSerializer):
             choosable_count_with_at_least_one_positive_assignment,
             selected_facettes.count(),
         )
-
         # Fill up the serialization context
         serializer = RankedChoosableSerializer(results, many=True)
         serializer.context["session"] = session

@@ -35,7 +35,6 @@ CHOOSABLE_SERIALIZER_BASE_FIELDS = (
     "meta",
     "variants",
     "catalogue_id",
-    "clicks_this_month",
     "is_most_clicked",
 )
 
