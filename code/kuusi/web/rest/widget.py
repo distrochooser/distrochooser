@@ -69,6 +69,7 @@ from web.rest.session import SessionVersionSerializer
 from web.util import get_translation, get_interval_string
 from copy import deepcopy
 import importlib
+from kuusi.settings import LONG_CACHE_TIMEOUT
 
 WIDGET_SERIALIZER_BASE_FIELDS = (
     "id",
@@ -320,6 +321,30 @@ class ResultListWidgetSerializer(WidgetSerializer):
         model = ResultListWidget
         fields = WIDGET_SERIALIZER_BASE_FIELDS + ("choosables",)
 
+    def get_choosables_with_variants(self) -> List[Choosable]:
+        """
+        Abstraction layer to allow access to Session objects
+
+        Will use the Django cache as primary source, if not cached, return the live object.
+        """
+        cache_key = f"varianted-choosables"
+        cached = cache.get(cache_key)
+        if cached:
+            return cached
+        choosables = Choosable.objects.all().order_by("name")
+
+        varianted_choosables = []
+        for choosable in choosables:
+            if choosable.variants != {}:
+                variants = choosable.derive_variants()
+                for variant in variants:
+                    varianted_choosables.append(variant)
+            else:
+                varianted_choosables.append(choosable)
+
+        cache.set(cache_key, varianted_choosables, LONG_CACHE_TIMEOUT)
+        return varianted_choosables
+
     @extend_schema_field(field=RankedChoosableSerializer(many=True))
     def get_choosables(self, obj: ResultListWidget) -> ReturnList | Any | ReturnDict:
         session: Session = self.context["session"]
@@ -345,18 +370,8 @@ class ResultListWidgetSerializer(WidgetSerializer):
 
         choosable_count_with_at_least_one_assignment = 0
         choosable_count_with_at_least_one_positive_assignment = 0
-        varianted_choosables = []
 
-        # "Split" choosables with variants, if any
-        for choosable in choosables:
-            if choosable.variants != {}:
-                variants = choosable.derive_variants()
-                for variant in variants:
-                    varianted_choosables.append(variant)
-            else:
-                varianted_choosables.append(choosable)
-
-        choosables = varianted_choosables
+        choosables = self.get_choosables_with_variants()
         for choosable in choosables:
             if choosable.catalogue_id not in assignments_results:
                 assignments_results[choosable.catalogue_id] = []
