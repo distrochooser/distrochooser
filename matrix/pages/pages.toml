@@ -131,7 +131,7 @@ pages = ["installation-presets-page"]
 [page.personal-requirements-page]
 index=8
 next_page = "help-page"
-not_in_versions = ["simplified", "full"]
+not_in_versions = ["simplified"]
 icon = "ion:extension-puzzle"
 
 # selects use the syntax select.<field ID>.<server side selection function>.
