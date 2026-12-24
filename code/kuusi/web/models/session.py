@@ -163,6 +163,11 @@ class Session(models.Model):
         super().save(**kwargs)
         self.cache()
 
+    def acknowledge(self):
+        self.is_ack = True
+        self.ack_date_time = timezone.now()
+        self.save()
+
 
 class SessionMeta(models.Model):
     session = models.ForeignKey(

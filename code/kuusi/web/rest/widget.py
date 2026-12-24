@@ -348,11 +348,8 @@ class ResultListWidgetSerializer(WidgetSerializer):
     @extend_schema_field(field=RankedChoosableSerializer(many=True))
     def get_choosables(self, obj: ResultListWidget) -> ReturnList | Any | ReturnDict:
         session: Session = self.context["session"]
+        session.acknowledge()
 
-        session.is_ack = True
-        session.ack_date_time = timezone.now()
-        session.save()
-        choosables = Choosable.objects.all().order_by("name")
         meta_filter_widgets = MetaFilterWidget.objects.all()
         selections = FacetteSelection.objects.filter(session=session)
         assignments_results = {}
