@@ -49,11 +49,12 @@ export const getTextPartsWithGlossary = (actualText: string, pattern: RegExp | n
             "type": "text",
             "content": textBefore,
         })
+        const definition = replacements.find(r => r.key == key)
         result.push({
             "type": "match",
             "key": key,
             "content": matchText,
-            "definition": replacements.find(r => r.key == key).definition
+            "definition": definition ? definition.definition : key
         })
 
         textAfter = textAfter.replace(matchText, "")
