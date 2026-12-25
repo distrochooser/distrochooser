@@ -513,6 +513,14 @@ class TimeFrame(models.Model):
         )
 
     @property
+    def versions(self) -> str:
+        if self._has_output("versions"):
+            return self._get_output("versions")
+        return self.cell_output(
+            self._top_n(TimeFrameRow.TimeFrameRowType.VERSION, False), "versions"
+        )
+
+    @property
     def entry_points(self) -> str:
         if self._has_output("entry_points"):
             return self._get_output("entry_points")
@@ -836,6 +844,7 @@ class TimeFrameRow(models.Model):
         LIST_LENGTH_POS = "LIST_LENGTH_POS", "LIST_LENGTH_POS"
         FACETTE_COUNT = "FACETTE_COUNT", "FACETTE_COUNT"
         META_FILTER_VALUES = "META_FILTER_VALUES", "META_FILTER_VALUES"
+        VERSION = "VERSION", "VERSION"
 
         def transform(
             row_type: TimeFrameRowType.choices, value: str

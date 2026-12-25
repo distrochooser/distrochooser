@@ -503,11 +503,35 @@ class Command(BaseCommand):
             list_length_sum = 0
             list_length_positive_sum = 0
             results_per_session_sum = 0
+            session_versions = {}
             for s in tqdm(sessions):
                 day = s.started.strftime("%d")
                 if day not in day_results:
                     day_results[day] = 0
                 day_results[day] += 1
+
+                version_key = "none"
+                if s.version:
+                    version_key = s.version.catalogue_id
+
+                if version_key not in session_versions:
+                    session_versions[version_key] = {
+                        "ack": 0,
+                        "no_ack": 0,
+                    }
+                session_versions[version_key] = {
+                    "ack": (
+                        session_versions[version_key]["ack"] + 1
+                        if s.is_ack
+                        else session_versions[version_key]["ack"]
+                    ),
+                    "no_ack": (
+                        session_versions[version_key]["no_ack"] + 1
+                        if not s.is_ack
+                        else session_versions[version_key]["no_ack"]
+                    ),
+                }
+
                 if s.is_ack and s.ack_date_time:
                     duration_sum += (s.ack_date_time - s.started).seconds
                     # ADR-0043: Result statistics
@@ -605,6 +629,15 @@ class Command(BaseCommand):
                     row_key=choosable.catalogue_id,
                     row_value_with_ack=0,
                     row_value_no_ack=clicks.filter(choosable=choosable).count(),
+                ).save()
+
+            for version, count in session_versions.items():
+                TimeFrameRow(
+                    time_frame=frame,
+                    row_type=TimeFrameRow.TimeFrameRowType.VERSION,
+                    row_key=version,
+                    row_value_with_ack=session_versions[version]["ack"],
+                    row_value_no_ack=session_versions[version]["no_ack"],
                 ).save()
 
             average_duration = 0
