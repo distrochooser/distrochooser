@@ -185,7 +185,7 @@
     "linux-knowledge-page-text": "Comment évaluez-vous votre connaissance du système d'exploitation Linux ?",
     "linux-knowledge-page-title": "Linux et vous",
     "live-mode-only-facette-gaming-usage-description": "Dispose d'un mode « live » : Peut être démarré à l'aide d'un disque ou d'une clé USB pour la tester (avant l'installation)",
-    "live-mode-usage-description": "Dispose d'un mode « live » : Peut être démarré à l'aide d'un disque ou d'une clé USB pour la tester (avant l'installation)",
+    "live-mode-usage-description": "glossary:glossary-live-mode: Peut être démarré avec des disques ou des clés USB pour l'essayer (avant d'installer)",
     "lubuntu-description": "Lubuntu est une distribution basée sur Ubuntu et fonctionnant avec l'environnement de bureau léger LXQt",
     "lxde-choice-description": "L'installateur propose une option pour l'environnement de bureau 'LXDE' ou une variante de la distribution Linux est disponible.",
     "lxde-default-description": "L'environnement de bureau standard est 'LXDE'.",
@@ -412,5 +412,7 @@
     "years_old": "ans",
     "zorin-pro-description": "Il existe une variante 'Zorin Pro' avec des mises en page d'interface utilisateur supplémentaires et un support technique.",
     "zorinos-census-description": "Si 'zorin-os-census' n'est pas désinstallé ou exclu pendant l'installation, l'outil 'zorin-os-census' fera des pings aux serveurs du fabricant à des fins statistiques.",
-    "zorinos-description": "Zorin OS est une distribution destinée aux débutants avec une interface utilisateur de type Windows"
+    "zorinos-description": "Zorin OS est une distribution destinée aux débutants avec une interface utilisateur de type Windows",
+    "glossary-live-mode": "Mode Live",
+    "glossary-live-mode-definition": "Le support d'installation démarre une version en lecture seule pour que tu puisses la tester avant de l'installer."
 }

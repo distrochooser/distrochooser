@@ -185,7 +185,7 @@
     "linux-knowledge-page-text": "Kako bi ocenili svoje znanje o operacijskem sistemu Linux?",
     "linux-knowledge-page-title": "Linux in vi",
     "live-mode-only-facette-gaming-usage-description": "Ima živi način: Za preizkus (pred namestitvijo) ga je mogoče zagnati z diska ali USB ključka",
-    "live-mode-usage-description": "Ima živi način delovanja: Za preizkus (pred namestitvijo) se lahko zažene z diska ali z USB ključka",
+    "live-mode-usage-description": "glossary:glossary-live-mode: Se lahko zagoni z diskov ali USB-stavkov, da ga preizkusiš (pred namestitvijo)",
     "lubuntu-description": "Lubuntu je distribucija Linuxa na osnovi Ubuntuja in jo poganja lahko namizno okolje LXQt",
     "lxde-choice-description": "Namestilnik ponuja možnost za okolje skrivbenega stola 'LXDE' ali je na voljo varianta Linux distribucije.",
     "lxde-default-description": "Standardno okolje namizja je 'LXDE'.",
@@ -412,5 +412,7 @@
     "years_old": "let",
     "zorin-pro-description": "Obstaja variant 'Zorin Pro' z dodatnimi zasloni interfejsa in tehnično podporo.",
     "zorinos-census-description": "Če storitev 'zorin-os-census' ne odstranite ali izključite med namestitvijo, bo orodje 'zorin-os-census' pošiljal ping na serverje proizvajalca za statistične namene.",
-    "zorinos-description": "Zorin OS je distribucija Linuxa, osredotočena na začetnike, z uporabniškim vmesnikom, podobnim sistemu Windows"
+    "zorinos-description": "Zorin OS je distribucija Linuxa, osredotočena na začetnike, z uporabniškim vmesnikom, podobnim sistemu Windows",
+    "glossary-live-mode": "Live način",
+    "glossary-live-mode-definition": "Medij za namestitev zažene luknjevno različico, da lahko preizkusiš pred namestitvijo."
 }

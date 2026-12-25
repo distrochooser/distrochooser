@@ -185,7 +185,7 @@
     "linux-knowledge-page-text": "כיצד היית מדרג/ת הידע שלך במערכת ההפעלה לינוקס?",
     "linux-knowledge-page-title": "לינוקס ואני",
     "live-mode-only-facette-gaming-usage-description": "עם מצב המחשה: ניתן להפעילה מתוך תקליטורים או החסנים ניידים (USB) כדי לבדוק אותה (לפני ההתקנה)",
-    "live-mode-usage-description": "עם מצב המחשה: ניתן להפעילה מתוך תקליטורים או החסנים ניידים (USB) כדי לבדוק אותה (לפני ההתקנה)",
+    "live-mode-usage-description": "glossary:glossary-live-mode: אפשר להפעיל באמצעות דיסקים או USB כדי לבדוק אותו (לפני התקנה)",
     "lubuntu-description": "‏Lubuntu היא הפצה המבוססת על Ubuntu ומופעלת באמצעות סביבת שולחן העבודה הקלילה LXQt",
     "lxde-choice-description": "המפעיל מציע אפשרות לסביבת שולחן עבודה 'LXDE' או שיש זמין משתנה של הפצת לינוקס.",
     "lxde-default-description": "סביבת שולחן העבודה הסטנדרטית היא 'LXDE'.",
@@ -412,5 +412,7 @@
     "years_old": "שנים",
     "zorin-pro-description": "ישנה גרסה 'Zorin Pro' עם תצוגות ממשק משתמש נוספות ותמיכה טכנית.",
     "zorinos-census-description": "אם לא יוסר או יימחק במהלך ההתקנה, הכלי 'zorin-os-census' ישלח פינג לשרתי היצרן למטרות סטטיסטיות.",
-    "zorinos-description": "‏Zorin OS היא הפצה שמתמקדת במתחילים ומספקת ממשק דמוי Windows"
+    "zorinos-description": "‏Zorin OS היא הפצה שמתמקדת במתחילים ומספקת ממשק דמוי Windows",
+    "glossary-live-mode": "מצב חי",
+    "glossary-live-mode-definition": "מדיום ההתקנה מפעיל גרסה קריאה בלבד כדי שתוכל לבדוק אותה לפני ההתקנה."
 }

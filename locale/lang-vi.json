@@ -185,7 +185,7 @@
     "linux-knowledge-page-text": "Bạn đánh giá kiến ​​thức của mình về hệ điều hành Linux như thế nào?",
     "linux-knowledge-page-title": "Linux và bạn",
     "live-mode-only-facette-gaming-usage-description": "Có Chế độ Live: Có thể khởi động bằng đĩa hoặc thẻ USB để kiểm tra (trước khi cài đặt)",
-    "live-mode-usage-description": "Có Chế độ Live: Có thể khởi động bằng đĩa hoặc thẻ USB để kiểm tra (trước khi cài đặt)",
+    "live-mode-usage-description": "glossary:glossary-live-mode: Có thể khởi động bằng đĩa hoặc USB để thử nghiệm (trước khi cài đặt)",
     "lubuntu-description": "Lubuntu là bản phân phối dựa trên Ubuntu được hỗ trợ bởi một môi trường desktop nhẹ là LXQt",
     "lxde-choice-description": "Trình cài đặt có tùy chọn cho Môi trường Desktop 'LXDE' hoặc có sẵn một biến thể của Bản phân phối Linux.",
     "lxde-default-description": "Môi trường desktop tiêu chuẩn là 'LXDE'.",
@@ -412,5 +412,7 @@
     "years_old": "tuổi",
     "zorin-pro-description": "Có một phiên bản 'Zorin Pro' với các bố cục giao diện người dùng bổ sung và hỗ trợ kỹ thuật.",
     "zorinos-census-description": "Nếu không gỡ cài đặt hoặc loại trừ trong quá trình cài đặt, công cụ 'zorin-os-census' sẽ ping các máy chủ của nhà sản xuất cho các mục đích thống kê.",
-    "zorinos-description": "Zorin OS là bản phân phối tập trung cho người mới bắt đầu với giao diện người dùng giống Windows"
+    "zorinos-description": "Zorin OS là bản phân phối tập trung cho người mới bắt đầu với giao diện người dùng giống Windows",
+    "glossary-live-mode": "Chế độ Live",
+    "glossary-live-mode-definition": "Phương tiện cài đặt sẽ khởi động phiên bản chỉ đọc để bạn có thể kiểm tra trước khi cài đặt."
 }

@@ -185,7 +185,7 @@
     "linux-knowledge-page-text": "Bagaimana Anda menilai pengetahuan Anda tentang sistem operasi Linux?",
     "linux-knowledge-page-title": "Linux dan Anda",
     "live-mode-only-facette-gaming-usage-description": "Mempunyai Mode Live: Dapat dijalankan menggunakan kaset atau USB Flash Drive agar dapat dicoba sebelum diinstall",
-    "live-mode-usage-description": "Mempunyai Mode Live: Dapat dijalankan menggunakan kaset atau USB Flash Drive agar dapat dicoba sebelum diinstall",
+    "live-mode-usage-description": "glossary:glossary-live-mode: Bisa dijalankan menggunakan disk atau stik USB untuk mencobanya (sebelum menginstal)",
     "lubuntu-description": "Lubuntu adalah distribusi berbasis Ubuntu dengan LXQt terinstall sejak awal",
     "lxde-choice-description": "Penginstal menampilkan opsi untuk Lingkungan Desktop 'LXDE' atau tersedia varian dari Distribusi Linux.",
     "lxde-default-description": "Lingkungan desktop standar adalah 'LXDE'.",
@@ -412,5 +412,7 @@
     "years_old": "tahun",
     "zorin-pro-description": "Ada varian 'Zorin Pro' dengan tata letak antarmuka pengguna tambahan dan dukungan teknis.",
     "zorinos-census-description": "Jika tidak dihapus atau dikecualikan selama pemasangan, alat 'zorin-os-census' akan mem-ping server produsen untuk tujuan statistik.",
-    "zorinos-description": "Zorin OS adalah distribusi yang berfokus pada pemula dengan tampilan antarmuka pengguna mirip Windows"
+    "zorinos-description": "Zorin OS adalah distribusi yang berfokus pada pemula dengan tampilan antarmuka pengguna mirip Windows",
+    "glossary-live-mode": "Mode Live",
+    "glossary-live-mode-definition": "Media instalasi akan menjalankan versi baca-saja agar kamu bisa mengujinya sebelum menginstalnya."
 }

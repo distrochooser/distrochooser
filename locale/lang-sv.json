@@ -185,7 +185,7 @@
     "linux-knowledge-page-text": "Hur skulle du betygsätta dina kunskaper om operativsystemet Linux?",
     "linux-knowledge-page-title": "Linux och du",
     "live-mode-only-facette-gaming-usage-description": "Har Live Mode: Kan startas med hjälp av skivor eller usb-stickor för att testa det (innan du installerar)",
-    "live-mode-usage-description": "Har Live Mode: Kan startas med hjälp av skivor eller usb-stickor för att testa det (innan du installerar)",
+    "live-mode-usage-description": "glossary:glossary-live-mode: Kan startas med skivor eller USB-minnesstickor för att testa (innan installation)",
     "lubuntu-description": "Lubuntu är en Ubuntu-baserad distribution som drivs av den lätta skrivbordsmiljön LXQt",
     "lxde-choice-description": "Installatorn erbjuder ett alternativ för skrivbordsmiljön 'LXDE' eller så är en variant av Linux-distributionen tillgänglig.",
     "lxde-default-description": "Standard skrivbordsmiljö är 'LXDE'.",
@@ -412,5 +412,7 @@
     "years_old": "år",
     "zorin-pro-description": "Det finns en variant som heter 'Zorin Pro' med ytterligare användargränssnittslayouts och tekniskt stöd.",
     "zorinos-census-description": "Om 'zorin-os-census' inte avinstalleras eller exkluderas under installationen, kommer verktyget 'zorin-os-census' att pinga till tillverkarens servrar för statistikändamål.",
-    "zorinos-description": "Zorin OS är en nybörjarfokuserad distribution med ett Windows-liknande användargränssnitt"
+    "zorinos-description": "Zorin OS är en nybörjarfokuserad distribution med ett Windows-liknande användargränssnitt",
+    "glossary-live-mode": "Live-läge",
+    "glossary-live-mode-definition": "Installationsmediet startar en läs-skyddad version av distributionen så att du kan testa den innan du installerar."
 }

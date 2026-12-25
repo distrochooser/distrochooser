@@ -185,7 +185,7 @@
     "linux-knowledge-page-text": "Linux əməliyyat sistemi ilə bağlı biliklərinizi necə qiymətləndirərdiniz?",
     "linux-knowledge-page-title": "Linux və siz",
     "live-mode-only-facette-gaming-usage-description": "Canlı rejimi var: onu yoxlamaq üçün disk və ya usb yaddaş qurğularından istifadə edərək işə salmaq olur (quraşdırmadan əvvəl)",
-    "live-mode-usage-description": "Canlı rejimi var: onu yoxlamaq üçün disk və ya usb yaddaş qurğularından istifadə edərək işə salmaq olur (quraşdırmadan əvvəl)",
+    "live-mode-usage-description": "glossary:glossary-live-mode: Disklər və ya USB çubuqlar istifadə edərək sınaqdan keçirə bilərsiniz (quraşdırmadan əvvəl)",
     "lubuntu-description": "Lubuntu, yüngül LXQt iş masası mühiti ilə təchiz edilmiş Ubuntu əsaslı paylanmadır",
     "lxde-choice-description": "Quraşdırıcı 'LXDE' masaüstü mühitinə seçim seçimi təqdim edir və ya Linux Təşkilatının bir variantı mövcuddur.",
     "lxde-default-description": "Standart masaüstü mühiti 'LXDE'dir.",
@@ -412,5 +412,7 @@
     "years_old": "yaşındadır",
     "zorin-pro-description": "“Zorin Pro” adlı bir variant var",
     "zorinos-census-description": "Əgər uninstall olunmasa və ya quraşdırma zamanı istisna edilməsə, 'zorin-os-census' aləti statistik məqsədlər üçün istehsalçı serverlərinə ping göndərəcək.",
-    "zorinos-description": "Zorin OS, Windows-a bənzər istifadəçi interfeysi ilə yeni başlayanlar mərkəzli paylanmadır"
+    "zorinos-description": "Zorin OS, Windows-a bənzər istifadəçi interfeysi ilə yeni başlayanlar mərkəzli paylanmadır",
+    "glossary-live-mode": "Canlı rejim",
+    "glossary-live-mode-definition": "Quraşdırma vasitəsi paylanma nüsxiyasının oxunmasız versiyasını başlatır, beləliklə quraşdırmadan əvvəl sınaqdan keçirə bilərsiniz."
 }

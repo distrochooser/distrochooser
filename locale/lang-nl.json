@@ -185,7 +185,7 @@
     "linux-knowledge-page-text": "Hoe beoordeelt u uw kennis van het Linux-besturingssysteem?",
     "linux-knowledge-page-title": "Linux en jij",
     "live-mode-only-facette-gaming-usage-description": "Heeft Live-modus: Kan worden gestart met CD, DVD of usb-sticks om het uit te testen (voor de installatie)",
-    "live-mode-usage-description": "Heeft Live-modus: Kan worden gestart met CD, DVD of usb-sticks om het uit te testen (voor de installatie)",
+    "live-mode-usage-description": "glossary:glossary-live-mode: Kan gestart worden met schijven of USB-sticks om het uit te proberen (voordat je installeert)",
     "lubuntu-description": "Lubuntu is een op Ubuntu gebaseerde distributie die wordt aangedreven door de lichtgewicht LXQt-desktopomgeving",
     "lxde-choice-description": "De installer biedt een optie voor het Desktop Environment 'LXDE' of er is een variant van de Linux Distributie beschikbaar.",
     "lxde-default-description": "De standaard desktopomgeving is 'LXDE'.",
@@ -412,5 +412,7 @@
     "years_old": "jaar oud",
     "zorin-pro-description": "Er is een variant genaamd 'Zorin Pro' met extra gebruikersinterface-lay-outs en technische ondersteuning.",
     "zorinos-census-description": "Als 'zorin-os-census' niet wordt gedeïnstalleerd of uitgesloten tijdens de installatie, zal de tool 'zorin-os-census' pingen naar de fabrikantenservers voor statistische doeleinden.",
-    "zorinos-description": "Zorin OS is een op beginners gerichte distributie met een Windows-achtige gebruikersinterface"
+    "zorinos-description": "Zorin OS is een op beginners gerichte distributie met een Windows-achtige gebruikersinterface",
+    "glossary-live-mode": "Live modus",
+    "glossary-live-mode-definition": "Het installatiemedia start een alleen-lezen versie van de distributie, zodat je het kunt testen voordat je het installeert."
 }

@@ -185,7 +185,7 @@
     "linux-knowledge-page-text": "Πώς θα αξιολογούσατε τις γνώσεις σας σχετικά με το λειτουργικό σύστημα Linux;",
     "linux-knowledge-page-title": "Το Linux και εσείς",
     "live-mode-only-facette-gaming-usage-description": "Διαθέτει δοκιμαστική λειτουργία: για να το δοκιμάσετε απο οπτικούς δίσκους η USB Stick (πριν από την εγκατάσταση)",
-    "live-mode-usage-description": "Διαθέτει δοκιμαστική λειτουργία: για να το δοκιμάσετε απο οπτικούς δίσκους η USB Stick (πριν από την εγκατάσταση)",
+    "live-mode-usage-description": "glossary:glossary-live-mode: Μπορεί να ξεκινήσει χρησιμοποιώντας δίσκους ή USB sticks για να το δοκιμάσετε (πριν την εγκατάσταση)",
     "lubuntu-description": "Το Lubuntu είναι μια διανομή βασισμένη στο Ubuntu που τροφοδοτείται από το ελαφρύ περιβάλλον επιφάνειας εργασίας LXQt",
     "lxde-choice-description": "Ο εγκαταστάτης διαθέτει επιλογή για το περιβάλλον desktop 'LXDE' ή είναι διαθέσιμη μια παραλλαγή της Linux Distribution.",
     "lxde-default-description": "Το τυπικό περιβάλλον desktop είναι το 'LXDE'.",
@@ -412,5 +412,7 @@
     "years_old": "χρονών",
     "zorin-pro-description": "Υπάρχει μια διαμόρφωση 'Zorin Pro' με επιπλέον bố cục διεπαφής χρήστη και τεχνική υποστήριξη.",
     "zorinos-census-description": "Εάν δεν αποσυλλαστεί ή αποκλειστεί κατά την εγκατάσταση, το εργαλείο 'zorin-os-census' θα στέλνει ping στους διακομιστές του κατασκευαστή για στατιστικούς σκοπούς.",
-    "zorinos-description": "Το Zorin OS είναι μια διανομή που εστιάζει σε αρχάριους που μοιάζει με τα Windows"
+    "zorinos-description": "Το Zorin OS είναι μια διανομή που εστιάζει σε αρχάριους που μοιάζει με τα Windows",
+    "glossary-live-mode": "Ζωντανός λειτουργία",
+    "glossary-live-mode-definition": "Το μέσο εγκατάστασης ξεκινά μια έκδοση μόνο για ανάγνωση για να μπορείς να την δοκιμάσεις πριν την εγκαταστήσεις."
 }

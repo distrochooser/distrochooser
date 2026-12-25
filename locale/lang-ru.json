@@ -185,7 +185,7 @@
     "linux-knowledge-page-text": "Как бы вы оценили свои знания операционной системы Linux?",
     "linux-knowledge-page-title": "Linux и Вы",
     "live-mode-only-facette-gaming-usage-description": "Есть живой режим: может быть запущен с диска или USB-носителя для пробы (до установки)",
-    "live-mode-usage-description": "Есть живой режим: может быть запущен с диска или USB-носителя для пробы (до установки)",
+    "live-mode-usage-description": "glossary:glossary-live-mode: Можно запустить с дисков или флешек, чтобы попробовать (до установки)",
     "lubuntu-description": "Lubuntu — дистрибутив, основанный на Ubuntu и снабжённый лёгкой средой рабочего стола LXQt",
     "lxde-choice-description": "Установщик имеет опцию для среды рабочего стола 'LXDE' или доступен вариант дистрибутива Linux.",
     "lxde-default-description": "Стандартная среда рабочего стола — 'LXDE'.",
@@ -412,5 +412,7 @@
     "years_old": "лет",
     "zorin-pro-description": "Есть вариант 'Zorin Pro' с дополнительными макетами пользовательского интерфейса и технической поддержкой.",
     "zorinos-census-description": "Если 'zorin-os-census' не удален и не исключен во время установки, инструмент 'zorin-os-census' будет пинговать серверы производителя в статистических целях.",
-    "zorinos-description": "Zorin OS — дистрибутив с пользовательским интерфейсом как в Windows для начинающих"
+    "zorinos-description": "Zorin OS — дистрибутив с пользовательским интерфейсом как в Windows для начинающих",
+    "glossary-live-mode": "Режим Live",
+    "glossary-live-mode-definition": "Носитель установки запускает доступную только для чтения версию, чтобы ты мог протестировать ее до установки."
 }

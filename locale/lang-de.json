@@ -185,7 +185,7 @@
     "linux-knowledge-page-text": "Wie bewertest Du deine Kenntnis über Linux als Betriebssystem?",
     "linux-knowledge-page-title": "Linux und ich",
     "live-mode-only-facette-gaming-usage-description": "Ich möchte die Distribution über CD/ DVD oder USB-Stick ausprobieren (Live-Mode)",
-    "live-mode-usage-description": "Ich möchte die Distribution über CD/ DVD oder USB-Stick ausprobieren (Live-Mode)",
+    "live-mode-usage-description": "glossary:glossary-live-mode: Kann mit Discs oder USB-Sticks gestartet werden, um es auszuprobieren (bevor man installiert)",
     "lubuntu-description": "Lubuntu ist eine auf Ubuntu basierende Distribution mit vorinstalliertem LXQt-Desktop.",
     "lxde-choice-description": "Der Installer bietet eine Option für die Desktop-Umgebung 'LXDE' oder es ist eine Variante der Linux-Distribution verfügbar.",
     "lxde-default-description": "Die Standard-Desktop-Umgebung ist 'LXDE'.",
@@ -412,5 +412,7 @@
     "years_old": "Jahre alt",
     "zorin-pro-description": "Es gibt eine Variante namens 'Zorin Pro' mit zusätzlichen Benutzeroberflächen-Layouts und technischem Support.",
     "zorinos-census-description": "Wenn 'zorin-os-census' nicht deinstalliert oder bei der Installation ausgeschlossen wird, sendet das Tool 'zorin-os-census' zu statistischen Zwecken Anfragen an die Hersteller-Server.",
-    "zorinos-description": "ZorinOS ist eine benutzerfreundliche Distribution mit an Windows erinnernder Oberfläche"
+    "zorinos-description": "ZorinOS ist eine benutzerfreundliche Distribution mit an Windows erinnernder Oberfläche",
+    "glossary-live-mode": "Live-Modus",
+    "glossary-live-mode-definition": "Das Installationsmedium startet eine schreibgeschützte Version, damit du es testen kannst, bevor du es installierst."
 }

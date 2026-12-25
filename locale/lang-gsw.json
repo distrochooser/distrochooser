@@ -185,7 +185,7 @@
     "linux-knowledge-page-text": "Wie bewärtisch du dis Wüsse im Umgang mitem Linux Betriebssystem?",
     "linux-knowledge-page-title": "Linux u ig",
     "live-mode-only-facette-gaming-usage-description": "I möcht d Distribution über e CD/ DVD oder e USB-Stick usprobiere (Live-Mode)",
-    "live-mode-usage-description": "I möcht d Distribution über e CD/ DVD oder e USB-Stick usprobiere (Live-Mode)",
+    "live-mode-usage-description": "glossary:glossary-live-mode: Kann mit Discs oder USB-Sticks gestartet werden, um es auszuprobieren (bevor man installiert)",
     "lubuntu-description": "Lubuntu isch e Distribution wo uf Ubuntu basiert und e LXQt -Desktop vorinstalliert het.",
     "lxde-choice-description": "L'installer unayo kirĩ thumbo cia gĩkũrĩro 'LXDE' kana gĩndũ cia Linux Distribution kĩkĩrĩo.",
     "lxde-default-description": "Die Umgebung ist 'LXDE'.",
@@ -412,5 +412,7 @@
     "years_old": "Johr alt",
     "zorin-pro-description": "Eita he'n ebe'n 'Zorin Pro' mit widderegei UI-Louts und Tech-Support.",
     "zorinos-census-description": "Wänn 'zorin-os-census' nöd deinstalliert oder bim Installiere usgschlosse wird, sendet ds Tool 'zorin-os-census' für Statistikzueg zu de Hersteller-Server. ",
-    "zorinos-description": "ZorinOS isch e benutzerfründlechi Distribution mitere Oberflechi wo a Windows erinneret"
+    "zorinos-description": "ZorinOS isch e benutzerfründlechi Distribution mitere Oberflechi wo a Windows erinneret",
+    "glossary-live-mode": "Live-Modus",
+    "glossary-live-mode-definition": "D'Installation-Medium startet en läs-nugigschi Version, für dass mer s'Teste chönd, bevor mer installiäred."
 }

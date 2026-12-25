@@ -185,7 +185,7 @@
     "linux-knowledge-page-text": "Linux işletim sistemiyle ilgili bilginizi nasıl değerlendirirsiniz?",
     "linux-knowledge-page-title": "Linux ve sen",
     "live-mode-only-facette-gaming-usage-description": "Canlı Modu Var: Test etmek için disk veya USB'den başlatılabilir.(Kurulumdan önce)",
-    "live-mode-usage-description": "Canlı Modu Var: Test etmek için disk veya USB'den başlatılabilir.(Kurulumdan önce)",
+    "live-mode-usage-description": "glossary:glossary-live-mode: Diskler veya USB bellekler kullanılarak test edilebilir (kurulumdan önce)",
     "lubuntu-description": "Lubuntu, hafif LXQt masaüstü ortamını kullanan Ubuntu tabanlı bir dağıtımdır",
     "lxde-choice-description": "Kurulum, 'LXDE' Masaüstü Ortamı için bir seçenek sunar veya Linux Dağıtımının bir varyantı mevcuttur.",
     "lxde-default-description": "Standart masaüstü ortamı 'LXDE'dir.",
@@ -412,5 +412,7 @@
     "years_old": "yaş",
     "zorin-pro-description": "Ek kullanıcı arayüzü düzenleri ve teknik destek ile 'Zorin Pro' adında bir varyant var.",
     "zorinos-census-description": "'zorin-os-census' kaldırılmaz veya kurulum sırasında hariç tutulmazsa, araç 'zorin-os-census' istatistiksel amaçlar için üretici sunucularına ping gönderecektir.",
-    "zorinos-description": "Zorin OS, Windows benzeri bir kullanıcı arayüzü ile başlangıç odaklı bir dağıtımdır"
+    "zorinos-description": "Zorin OS, Windows benzeri bir kullanıcı arayüzü ile başlangıç odaklı bir dağıtımdır",
+    "glossary-live-mode": "Canlı Mod",
+    "glossary-live-mode-definition": "Kurulum ortamı, kurmadan önce test etmen için dağıtımın salt okunur bir sürümünü başlatır."
 }

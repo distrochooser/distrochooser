@@ -25,3 +25,6 @@ definition="glossary-point-release-definition"
 links=[
     "https://en.wikipedia.org/wiki/Patch_release"
 ]
+
+[glossary.glossary-live-mode]
+definition="glossary-live-mode-definition"

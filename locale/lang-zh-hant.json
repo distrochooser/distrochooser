@@ -185,7 +185,7 @@
     "linux-knowledge-page-text": "您如何評價自己對 Linux 作業系統的了解？",
     "linux-knowledge-page-title": "Linux 和你",
     "live-mode-only-facette-gaming-usage-description": "具有即時模式：可以使用光碟或 USB 啟動來測試（安裝前）",
-    "live-mode-usage-description": "具有即時模式：可以使用光碟或 USB 啟動來測試（安裝前）",
+    "live-mode-usage-description": "glossary:glossary-live-mode: 可以使用磁碟或USB隨身碟啟動來試用它（在安裝之前）",
     "lubuntu-description": "Lubuntu 是一個基於 Ubuntu 的 Linux 發行版，由輕量級的 LXQt 桌面環境提供支援",
     "lxde-choice-description": "安裝程序提供「LXDE」桌面環境的選項，或可用Linux發行版的變體。",
     "lxde-default-description": "預設桌面環境是 'LXDE'。",
@@ -412,5 +412,7 @@
     "years_old": "歲",
     "zorin-pro-description": "有一個名為「Zorin Pro」的變體，它提供額外的使用者介面佈局和技術支援。",
     "zorinos-census-description": "如果未在安裝過程中卸載或排除，工具 'zorin-os-census' 將會向製造商伺服器發送 ping 以進行統計目的。",
-    "zorinos-description": "Zorin OS 是一款專注於初學者的 Linux 發行版，具有類似 Windows 的使用者介面"
+    "zorinos-description": "Zorin OS 是一款專注於初學者的 Linux 發行版，具有類似 Windows 的使用者介面",
+    "glossary-live-mode": "即時模式",
+    "glossary-live-mode-definition": "安裝媒體會啟動一個唯讀版本的發行版，以便您可以在安裝前進行測試。"
 }

@@ -185,7 +185,7 @@
     "linux-knowledge-page-text": "Millaiseksi arvioisit Linux-käyttöjärjestelmän tuntemuksesi?",
     "linux-knowledge-page-title": "Linux ja sinä",
     "live-mode-only-facette-gaming-usage-description": "Mukana on myös asentumaton LIVE-tila: voidaan käynnistää levyltä tai USB-tikulta jakelun kokeilemista varten (ennen varsinaista asennusta)",
-    "live-mode-usage-description": "Mukana on myös asentumaton LIVE-tila: voidaan käynnistää levyltä tai USB-tikulta jakelun kokeilemista varten (ennen varsinaista asennusta)",
+    "live-mode-usage-description": "glossary:glossary-live-mode: Käynnistyyppiä voi käyttää levyn tai USB-tikun kanssa kokeilemaan (ennen asennusta)",
     "lubuntu-description": "Lubuntu on Ubuntu-pohjainen vanhoihin tietokoneisiin soveltuva jakelu jossa on oletuksena erittäin kevyt LXQt-työpöytäympäristö",
     "lxde-choice-description": "Asennustimbari tarjoaa vaihtoehdon työpöytäympäristölle 'LXDE' tai Linux-jakelun variantti on saatavilla.",
     "lxde-default-description": "Oletustyöpöytäympäristö on 'LXDE'.",
@@ -412,5 +412,7 @@
     "years_old": "vuotta",
     "zorin-pro-description": "On olemassa variantti nimeltä 'Zorin Pro'",
     "zorinos-census-description": "Jos 'zorin-os-census' ei poisteta asennuksesta eikä sitä ole suljettu pois asennuksen aikana, työkalu 'zorin-os-census' lähettää pingi valmistajan palvelimille tilastollisten tarkoituksiin.",
-    "zorinos-description": "Zorin OS on aloittelijoille suunnattu jakelu jossa on Windows tyyppinen käyttöliittymä"
+    "zorinos-description": "Zorin OS on aloittelijoille suunnattu jakelu jossa on Windows tyyppinen käyttöliittymä",
+    "glossary-live-mode": "Live-tila",
+    "glossary-live-mode-definition": "Asennusväline käynnistää lukutilan version, jotta voit testata sen ennen asennusta."
 }

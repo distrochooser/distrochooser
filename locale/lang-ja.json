@@ -185,7 +185,7 @@
     "linux-knowledge-page-text": "Linuxオペレーティングシステムに関するあなたの知識はどの程度ですか？",
     "linux-knowledge-page-title": "Linuxとあなた",
     "live-mode-only-facette-gaming-usage-description": "ライブ モードがあります: ディスクまたは USB スティックを使用して起動し、テストすることができます (インストール前)",
-    "live-mode-usage-description": "ライブモードを使用したいです: USB メモリなどを使用して起動し、インストール前にテストできます。",
+    "live-mode-usage-description": "glossary:glossary-live-mode: ディスクやUSBスティックを使って試すことができます（インストール前）",
     "lubuntu-description": "Lubuntu は、軽量な LXQt デスクトップ環境を搭載した Ubuntu ベースのディストリビューションです。",
     "lxde-choice-description": "インストーラーは、デスクトップ環境「LXDE」のオプションを特徴としています。または、Linuxディストリビューションのバリアントが利用可能です。",
     "lxde-default-description": "標準のデスクトップ環境は「LXDE」です。",
@@ -412,5 +412,7 @@
     "years_old": "歳",
     "zorin-pro-description": "「Zorin Pro」というバリアントがあり、追加のユーザーインターフェースレイアウトと技術サポートが付属しています。",
     "zorinos-census-description": "インストール時にアンインストールまたは除外されない限り、ツール「zorin-os-census」は統計目的でメーカーのサーバーにpingを送信します。",
-    "zorinos-description": "Zorin OS は、Windows ライクなユーザーインターフェースを備えた、初心者向けのディストリビューションです。"
+    "zorinos-description": "Zorin OS は、Windows ライクなユーザーインターフェースを備えた、初心者向けのディストリビューションです。",
+    "glossary-live-mode": "ライブモード",
+    "glossary-live-mode-definition": "インストールメディアは、インストール前に試せるように、読み取り専用のバージョンを起動します。"
 }

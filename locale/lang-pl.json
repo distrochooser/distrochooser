@@ -185,7 +185,7 @@
     "linux-knowledge-page-text": "Jak oceniasz swoją wiedzę na temat systemu operacyjnego Linux?",
     "linux-knowledge-page-title": "Linux i Ty",
     "live-mode-only-facette-gaming-usage-description": "Posiada tryb Live: Dystrybucja może być uruchomiona za pomocą płyty lub pamięci USB, aby ją przetestować (przed instalacją)",
-    "live-mode-usage-description": "Posiada tryb Live: Dystrybucja może być uruchomiona za pomocą płyty lub pamięci USB, aby ją przetestować (przed instalacją)",
+    "live-mode-usage-description": "glossary:glossary-live-mode: Można uruchomić za pomocą dysków lub pendrive'ów, aby to przetestować (przed instalacją)",
     "lubuntu-description": "Lubuntu to dystrybucja oparta na Ubuntu, zasilana lekkim środowiskiem graficznym LXQt",
     "lxde-choice-description": "Instalator oferuje opcję dla Środowiska Pulpitu 'LXDE' lub dostępna jest wariant dystrybucji Linuksa.",
     "lxde-default-description": "Standardowe środowisko pulpitu to 'LXDE'.",
@@ -412,5 +412,7 @@
     "years_old": "lat",
     "zorin-pro-description": "Istnieje wariant 'Zorin Pro' z dodatkowymi układami interfejsu użytkownika i wsparciem technicznym.",
     "zorinos-census-description": "Jeśli narzędzie 'zorin-os-census' nie zostanie odinstalowane lub wykluczone podczas instalacji, będzie wysyłać ping do serwerów producenta w celach statystycznych.",
-    "zorinos-description": "Zorin OS to dystrybucja dla początkujących z interfejsem użytkownika przypominającym Windows"
+    "zorinos-description": "Zorin OS to dystrybucja dla początkujących z interfejsem użytkownika przypominającym Windows",
+    "glossary-live-mode": "Tryb Live",
+    "glossary-live-mode-definition": "Nośnik instalacyjny uruchamia wersję tylko do odczytu, abyś mógł ją przetestować przed instalacją."
 }
