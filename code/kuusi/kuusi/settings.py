@@ -157,7 +157,8 @@ AVAILABLE_LANGUAGES = [
     ("ja", "Japanese"),
     ("zh-hans", "Chinese (simplified)"),
     ("sl", "Slowenian"),
-    ("th", "Phasa Thai")
+    ("th", "Phasa Thai"),
+    ("da", "Danish")
 ]
 
 RTL_LANGUAGES = [
