@@ -175,6 +175,33 @@ class TimeFrameAdmin(admin.ModelAdmin):
         "end_date",
         "rank",
         "all_visitors",
+        "visitor_estimate",
+        "all_crawlers",
+        "backlinks",
+        "container_visiblility",
+        "results",
+        "daily",
+        "duration",
+        "list_length",
+        "list_length_positive",
+        "versions",
+        "entry_points",
+        "top_language_results",
+        "top_hit_domain",
+        "top_result_domain",
+        "top_result_os",
+        "clicks",
+    )
+    ordering = ("-time_frame_type", "date")
+    list_filter = ["time_frame_type", "date", "year"]
+    actions = [block_this_month, block_permanent]
+    readonly_fields = (
+        "time_frame_type",
+        "created",
+        "date",
+        "end_date",
+        "rank",
+        "all_visitors",
         "all_visitors_of_year",
         "visitor_estimate",
         "percentage_of_year",
@@ -187,21 +214,19 @@ class TimeFrameAdmin(admin.ModelAdmin):
         "meta_filter_value_count",
         "list_length",
         "list_length_positive",
-        "top_result_day",
         "top_language_results",
         "top_hit_domain",
         "top_result_domain",
         "top_result_os",
+        "top_result_day",
         "all_crawlers",
         "clicks",
+        "versions",
         "entry_points",
         "top_hit_crawlers",
         "crawler_with_result",
         "crawler_over_average",
     )
-    ordering = ("-time_frame_type", "date")
-    list_filter = ["time_frame_type", "date", "year"]
-    actions = [block_this_month, block_permanent]
 
 
 class ZeroAckFilter(SimpleListFilter):
