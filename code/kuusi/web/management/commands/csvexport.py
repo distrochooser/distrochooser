@@ -38,6 +38,7 @@ from time import mktime
 from django.db.models import Sum
 from urllib.parse import urlparse
 from tld import get_tld
+from user_agents import parse
 
 
 class Command(BaseCommand):
@@ -146,6 +147,25 @@ class Command(BaseCommand):
                                 ignore_it = True
                         if not key:
                             key = "Other"
+                    elif (
+                        key != "Other"
+                        and row_type == TimeFrameRow.TimeFrameRowType.USER_AGENT
+                    ):
+                        try:
+                            ua = parse(key)
+                            key = ua.browser.family
+                            # Ignore any "bot" user agent and merge Mobile and desktop together
+                            if ua.is_bot or "bot" in key:
+                                ignore_it = True
+                            else:
+                                if ua.is_mobile:
+                                    key = key.replace("Mobile", "").strip()
+                                for needle in ["iOS", "Android"]:
+                                    if needle in key:
+                                        key = key.replace(needle, "").strip()
+
+                        except:
+                            ignore_it = True
                     if not ignore_it:
                         row_key_sum = (
                             row.row_value_no_ack + row.row_value_with_ack
@@ -234,7 +254,7 @@ class Command(BaseCommand):
         )
 
     def generate_browser_csv(self, only_ack: bool):
-        print(self.row_key_csv(TimeFrameRow.TimeFrameRowType.BROWSER, only_ack))
+        print(self.row_key_csv(TimeFrameRow.TimeFrameRowType.USER_AGENT, only_ack))
 
     def generate_lang_csv(self, only_ack: bool):
         print(self.row_key_csv(TimeFrameRow.TimeFrameRowType.LANGUAGE, only_ack, False))
