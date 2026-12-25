@@ -227,7 +227,9 @@ class SessionSerializer(serializers.ModelSerializer, MetaTagsSerializer):
 
     @extend_schema_field(field=GlossarySerializer(many=True))
     def get_glossary(self, _: Session) -> list:
-        return GlossarySerializer(instance=Glossary.objects.all(), many=True).data
+        return GlossarySerializer(
+            instance=Glossary.objects.all().order_by("key"), many=True
+        ).data
 
 
 class SessionVersionSerializer(serializers.ModelSerializer):
