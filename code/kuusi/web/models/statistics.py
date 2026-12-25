@@ -863,6 +863,8 @@ class TimeFrameRow(models.Model):
                     values[TimeFrameRow.TimeFrameRowType.CRAWLER] = ua.browser.family
                 if ua.is_mobile:
                     values[TimeFrameRow.TimeFrameRowType.MOBILE] = ua.os.family
+                # Retain the original ones aswell
+                values[TimeFrameRow.TimeFrameRowType.USER_AGENT] = value
                 return values
             elif row_type == TimeFrameRow.TimeFrameRowType.REFERRER and value:
                 try:
