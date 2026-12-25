@@ -32,7 +32,7 @@ def create_glossary(_: Callable, haystack: Dict) -> List[Glossary]:
     for key, properties in haystack.items():
         logger.info(f"New glossary entry: {key}")
 
-        links_str = ",".join(properties["links"])
+        links_str = ",".join(properties["links"]) if "links" in properties else ""
         links_str = links_str.strip(",")
         entry = Glossary(key=key, definition=properties["definition"], links=links_str)
         entry.save()
