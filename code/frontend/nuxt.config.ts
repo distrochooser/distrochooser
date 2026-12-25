@@ -41,6 +41,7 @@ export default defineNuxtConfig({
     },
   },
   sitemap: {
+    exclude: ['/ping'],
     urls: async () => {
       const response = await fetch(apiBasePath() + "/rest/metatags?lang=en")
       const metaTags = await response.json()
