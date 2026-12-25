@@ -77,7 +77,7 @@
     "desktop-pantheon-description": "デスクトップ「Pantheon」：クラシックな構成：上部ステータスバー、ドック。",
     "desktop-xfce-description": "デスクトップ「XFCE」：クラシックな設定：上部タスクバー、Dock。",
     "devuan-description": "Devuan は systemd ツールキットを使用しない Debian クローンです。",
-    "distro-with-immutable-design-description": "そのLinuxディストリビューションは、不変システムのアプローチを採用すべきである",
+    "distro-with-immutable-design-description": "Linuxディストリビューションは、glossary:glossary-immutable-system-approach を利用すべきです。",
     "distro_age": "ディストリビューションは、次の数以上確立されている必要があります。",
     "elementary-no-data-statement-description": "開発者が言うには、サービスを使わない限り、データは集めないよ",
     "elementary-os-pay-what-you-can-description": "ご希望であれば、プロジェクトは一度限りの料金（「できるだけ支払う」）でサポートすることができます。",
@@ -414,5 +414,7 @@
     "zorinos-census-description": "インストール時にアンインストールまたは除外されない限り、ツール「zorin-os-census」は統計目的でメーカーのサーバーにpingを送信します。",
     "zorinos-description": "Zorin OS は、Windows ライクなユーザーインターフェースを備えた、初心者向けのディストリビューションです。",
     "glossary-live-mode": "ライブモード",
-    "glossary-live-mode-definition": "インストールメディアは、インストール前に試せるように、読み取り専用のバージョンを起動します。"
+    "glossary-live-mode-definition": "インストールメディアは、インストール前に試せるように、読み取り専用のバージョンを起動します。",
+    "glossary-immutable-system-approach-definition": "このコンセプトのLinuxディストリビューションは、コアのオペレーティングコンポーネントが操作されないことを保証します。これにより、信頼性の高い安全なシステムアップデートが可能になります。",
+    "glossary-immutable-system-approach": "'immutable system' アプローチ"
 }

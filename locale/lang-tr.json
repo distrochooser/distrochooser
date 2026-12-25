@@ -77,7 +77,7 @@
     "desktop-pantheon-description": "\"Pantheon\" Masaüstü: Klasik Yapılandırma: Üst Durum Çubuğu, Dock.",
     "desktop-xfce-description": "Masaüstü \"XFCE\": Klasik yapılandırma: Üst görev çubuğu, Dock.",
     "devuan-description": "Devuan, systemd araç setini kullanmayan bir Debian klonudur",
-    "distro-with-immutable-design-description": "Linux dağıtımı, değişmez bir sistem yaklaşımı benimsemelidir",
+    "distro-with-immutable-design-description": "Linux dağıtımı glossary:glossary-immutable-system-approach kullanmalı.",
     "distro_age": "Linux Dağıtımı aşağıdakilerden daha fazla kurulmuş olmalıdır:",
     "elementary-no-data-statement-description": "Geliştiriciler, kullanıcı servisler aracılığıyla paylaşmadıkça sistemin veri toplamayacağını söylüyorlar",
     "elementary-os-pay-what-you-can-description": "İstenirse, proje tek seferlik bir ücretle ('ne kadar istersen o kadar öde') desteklenebilir.",
@@ -414,5 +414,7 @@
     "zorinos-census-description": "'zorin-os-census' kaldırılmaz veya kurulum sırasında hariç tutulmazsa, araç 'zorin-os-census' istatistiksel amaçlar için üretici sunucularına ping gönderecektir.",
     "zorinos-description": "Zorin OS, Windows benzeri bir kullanıcı arayüzü ile başlangıç odaklı bir dağıtımdır",
     "glossary-live-mode": "Canlı Mod",
-    "glossary-live-mode-definition": "Kurulum ortamı, kurmadan önce test etmen için dağıtımın salt okunur bir sürümünü başlatır."
+    "glossary-live-mode-definition": "Kurulum ortamı, kurmadan önce test etmen için dağıtımın salt okunur bir sürümünü başlatır.",
+    "glossary-immutable-system-approach-definition": "Bu konseptteki Linux dağıtımları, temel işletim sistemi bileşenlerinin değiştirilmediğinden emin olur. Bu, güvenilir ve emniyetli sistem güncellemelerine olanak tanır.",
+    "glossary-immutable-system-approach": "'immutable system' yaklaşımı"
 }

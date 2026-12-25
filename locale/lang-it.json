@@ -77,7 +77,7 @@
     "desktop-pantheon-description": "Desktop \"Pantheon\": Configurazione Classica: Barra di stato superiore, Dock.",
     "desktop-xfce-description": "Desktop \"XFCE\": Configurazione classica: Barra delle applicazioni superiore, Dock.",
     "devuan-description": "Devuan è un clone di Debian che non usa il toolkit systemd",
-    "distro-with-immutable-design-description": "La distribuzione Linux dovrebbe adottare un approccio basato su un sistema immutabile",
+    "distro-with-immutable-design-description": "La distribuzione Linux dovrebbe utilizzare un glossary:glossary-immutable-system-approach.",
     "distro_age": "La distribuzione Linux dovrebbe essere stabilita più di:",
     "elementary-no-data-statement-description": "Gli sviluppatori dicono che il sistema non raccoglie dati a meno che tu li condivida usando servizi",
     "elementary-os-pay-what-you-can-description": "Se lo desideri, il progetto può essere supportato con una tariffa unica ('paga quello che puoi').",
@@ -414,5 +414,7 @@
     "zorinos-census-description": "Se 'zorin-os-census' non viene disinstallato o escluso durante l'installazione, lo strumento 'zorin-os-census' invierà ping ai server del produttore per scopi statistici.",
     "zorinos-description": "Zorin OS è una distribuzione focalizzata per principianti con un'interfaccia utente simile a Windows",
     "glossary-live-mode": "Modalità Live",
-    "glossary-live-mode-definition": "Il supporto di installazione avvia una versione di sola lettura per permetterti di testarla prima di installarla."
+    "glossary-live-mode-definition": "Il supporto di installazione avvia una versione di sola lettura per permetterti di testarla prima di installarla.",
+    "glossary-immutable-system-approach-definition": "Le distribuzioni Linux con questo concetto si assicurano che i componenti operativi principali non vengano manipolati. Questo permette aggiornamenti di sistema affidabili e sicuri.",
+    "glossary-immutable-system-approach": "approccio 'immutable system'"
 }

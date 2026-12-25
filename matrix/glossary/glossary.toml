@@ -28,3 +28,9 @@ links=[
 
 [glossary.glossary-live-mode]
 definition="glossary-live-mode-definition"
+
+[glossary.glossary-immutable-system-approach]
+definition="glossary-immutable-system-approach-definition"
+links = [
+    "https://itsfoss.com/immutable-linux-distros/"
+]

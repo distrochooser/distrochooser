@@ -77,7 +77,7 @@
     "desktop-pantheon-description": "Desktop \"Pantheon\": Klasna konfiguracija: Nasvetna vrstica, Dock.",
     "desktop-xfce-description": "Desktop \"XFCE\": Klasična konfiguracija: Zgornji nadpis, Dock.",
     "devuan-description": "Devun je klon Debiana brez uporabe orodij systemd",
-    "distro-with-immutable-design-description": "Linuxova distribucija bi morala uporabljati pristop nespremenljivega sistema",
+    "distro-with-immutable-design-description": "Linux distribucija bi morala uporabiti glossary:glossary-immutable-system-approach.",
     "distro_age": "Distribucija bi morala biti vzpostavljena pred:",
     "elementary-no-data-statement-description": "Razvojniki povedojo, da sistem ne zbirata podatke, razen če jih uporabnik ozabi preko storitev",
     "elementary-os-pay-what-you-can-description": "Če želiš, projekt lahko podporeš z enkratno plačilom (\\plačaj",
@@ -414,5 +414,7 @@
     "zorinos-census-description": "Če storitev 'zorin-os-census' ne odstranite ali izključite med namestitvijo, bo orodje 'zorin-os-census' pošiljal ping na serverje proizvajalca za statistične namene.",
     "zorinos-description": "Zorin OS je distribucija Linuxa, osredotočena na začetnike, z uporabniškim vmesnikom, podobnim sistemu Windows",
     "glossary-live-mode": "Live način",
-    "glossary-live-mode-definition": "Medij za namestitev zažene luknjevno različico, da lahko preizkusiš pred namestitvijo."
+    "glossary-live-mode-definition": "Medij za namestitev zažene luknjevno različico, da lahko preizkusiš pred namestitvijo.",
+    "glossary-immutable-system-approach-definition": "Linux distribucije z tem konceptom zagotovojo, da jih osnovni operativni komponenti ne bodo manipulirani. To omogoča zanesljive in varno posodabljanje sistema.",
+    "glossary-immutable-system-approach": "'immutable system' pristop"
 }

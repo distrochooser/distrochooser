@@ -77,7 +77,7 @@
     "desktop-pantheon-description": "“Pantheon” 桌面：經典配置：頂部狀態欄，Dock.",
     "desktop-xfce-description": "\"XFCE\" 桌面：經典配置：頂部任務欄，Dock。",
     "devuan-description": "Devuan 是 Debian 的克隆版本，沒有使用 systemd 工具包",
-    "distro-with-immutable-design-description": "該 Linux 發行版應採用不可變系統的架構",
+    "distro-with-immutable-design-description": "Linux 發行版應該使用 glossary:glossary-immutable-system-approach。",
     "distro_age": "應建立分佈於：",
     "elementary-no-data-statement-description": "開發者說，除非使用者透過服務分享，否則系統不會收集資料",
     "elementary-os-pay-what-you-can-description": "如果您希望，該專案可以透過一次性費用（「隨心付費」）獲得支持。",
@@ -414,5 +414,7 @@
     "zorinos-census-description": "如果未在安裝過程中卸載或排除，工具 'zorin-os-census' 將會向製造商伺服器發送 ping 以進行統計目的。",
     "zorinos-description": "Zorin OS 是一款專注於初學者的 Linux 發行版，具有類似 Windows 的使用者介面",
     "glossary-live-mode": "即時模式",
-    "glossary-live-mode-definition": "安裝媒體會啟動一個唯讀版本的發行版，以便您可以在安裝前進行測試。"
+    "glossary-live-mode-definition": "安裝媒體會啟動一個唯讀版本的發行版，以便您可以在安裝前進行測試。",
+    "glossary-immutable-system-approach-definition": "具有此概念的Linux發行版可確保其核心操作系統元件不被篡改。這使得系統更新可靠且安全。",
+    "glossary-immutable-system-approach": "'immutable system' 方法"
 }

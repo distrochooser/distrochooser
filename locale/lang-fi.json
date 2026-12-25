@@ -77,7 +77,7 @@
     "desktop-pantheon-description": "\"Pantheon\" Työpöytä: Klassinen konfiguraatio: Yläreunan tilapalkki, Dock.",
     "desktop-xfce-description": "Työpöytä \"XFCE\": Klassinen konfiguraatio: Ylempi tehtäväpalkki, Dock.",
     "devuan-description": "Devuan on Debian-klooni ilman systemd-työkaluja",
-    "distro-with-immutable-design-description": "Linux-jakelun tulisi noudattaa muuttumattoman järjestelmän periaatetta",
+    "distro-with-immutable-design-description": "Linux-jakelu tulisi hyödyntää glossary:glossary-immutable-system-approach.",
     "distro_age": "Jakelu on ollut olemassa vähintään:",
     "elementary-no-data-statement-description": "Kehittäjät sanovat, että järjestelmä ei kerää tietoja, ellei käyttäjä jaa niitä palvelujen avulla",
     "elementary-os-pay-what-you-can-description": "Jos haluat, projektia voi tukea kertamaksulla ('maksa mitä voit').",
@@ -414,5 +414,7 @@
     "zorinos-census-description": "Jos 'zorin-os-census' ei poisteta asennuksesta eikä sitä ole suljettu pois asennuksen aikana, työkalu 'zorin-os-census' lähettää pingi valmistajan palvelimille tilastollisten tarkoituksiin.",
     "zorinos-description": "Zorin OS on aloittelijoille suunnattu jakelu jossa on Windows tyyppinen käyttöliittymä",
     "glossary-live-mode": "Live-tila",
-    "glossary-live-mode-definition": "Asennusväline käynnistää lukutilan version, jotta voit testata sen ennen asennusta."
+    "glossary-live-mode-definition": "Asennusväline käynnistää lukutilan version, jotta voit testata sen ennen asennusta.",
+    "glossary-immutable-system-approach-definition": "Tämän konseptin Linux-jakelut varmistavat, ettei niiden ydinajoneita muokata. Tämä mahdollistaa luotettavat ja turvalliset järjestelmäpäivitykset.",
+    "glossary-immutable-system-approach": "'immutable system' lähestymistapa"
 }

@@ -77,7 +77,7 @@
     "desktop-pantheon-description": "Desktop \"Pantheon\": Konfigurasi Klasik: Bilah Status Atas, Dock.",
     "desktop-xfce-description": "Desktop \"XFCE\": Konfigurasi klasik: Taskbar atas, Dock.",
     "devuan-description": "Devuan adalah tiruan Debian tanpa penggunaan systemd",
-    "distro-with-immutable-design-description": "Distribusi Linux sebaiknya menerapkan pendekatan sistem yang tidak dapat diubah",
+    "distro-with-immutable-design-description": "Distribusi Linux harus menggunakan glossary:glossary-immutable-system-approach.",
     "distro_age": "Distribusi Linux harus didirikan lebih dari:",
     "elementary-no-data-statement-description": "Para pengembang bilang sistem tidak mengumpulkan data kecuali pengguna membaginya melalui layanan",
     "elementary-os-pay-what-you-can-description": "Jika diinginkan, proyek ini dapat didukung dengan biaya satu kali ('bayar sesuai kemampuanmu').",
@@ -414,5 +414,7 @@
     "zorinos-census-description": "Jika tidak dihapus atau dikecualikan selama pemasangan, alat 'zorin-os-census' akan mem-ping server produsen untuk tujuan statistik.",
     "zorinos-description": "Zorin OS adalah distribusi yang berfokus pada pemula dengan tampilan antarmuka pengguna mirip Windows",
     "glossary-live-mode": "Mode Live",
-    "glossary-live-mode-definition": "Media instalasi akan menjalankan versi baca-saja agar kamu bisa mengujinya sebelum menginstalnya."
+    "glossary-live-mode-definition": "Media instalasi akan menjalankan versi baca-saja agar kamu bisa mengujinya sebelum menginstalnya.",
+    "glossary-immutable-system-approach-definition": "Distribusi Linux dengan konsep ini memastikan komponen operasional intinya tidak diubah. Ini memungkinkan pembaruan sistem yang andal dan aman.",
+    "glossary-immutable-system-approach": "pendekatan 'immutable system'"
 }

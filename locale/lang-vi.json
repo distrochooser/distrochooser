@@ -77,7 +77,7 @@
     "desktop-pantheon-description": "Màn hình \"Pantheon\": Cấu hình cổ điển: Thanh trạng thái trên, Dock.",
     "desktop-xfce-description": "Desktop \"XFCE\": Cấu hình cổ điển: Thanh tác vụ phía trên, Dock.",
     "devuan-description": "Devuan là một bản sao của Debian mà không sử dụng bộ công cụ systemd",
-    "distro-with-immutable-design-description": "Bản phân phối Linux nên áp dụng phương pháp hệ thống bất biến",
+    "distro-with-immutable-design-description": "Bản phân phối Linux nên sử dụng glossary:glossary-immutable-system-approach.",
     "distro_age": "Phân phối phải được thiết lập nhiều hơn:",
     "elementary-no-data-statement-description": "Các nhà phát triển nói rằng hệ thống sẽ không thu thập dữ liệu trừ khi người dùng chia sẻ nó thông qua các dịch vụ",
     "elementary-os-pay-what-you-can-description": "Nếu muốn, dự án có thể được hỗ trợ bằng một khoản phí một lần ('trả bao nhiêu tùy ý').",
@@ -414,5 +414,7 @@
     "zorinos-census-description": "Nếu không gỡ cài đặt hoặc loại trừ trong quá trình cài đặt, công cụ 'zorin-os-census' sẽ ping các máy chủ của nhà sản xuất cho các mục đích thống kê.",
     "zorinos-description": "Zorin OS là bản phân phối tập trung cho người mới bắt đầu với giao diện người dùng giống Windows",
     "glossary-live-mode": "Chế độ Live",
-    "glossary-live-mode-definition": "Phương tiện cài đặt sẽ khởi động phiên bản chỉ đọc để bạn có thể kiểm tra trước khi cài đặt."
+    "glossary-live-mode-definition": "Phương tiện cài đặt sẽ khởi động phiên bản chỉ đọc để bạn có thể kiểm tra trước khi cài đặt.",
+    "glossary-immutable-system-approach-definition": "Các bản phân phối Linux với khái niệm này đảm bảo rằng các thành phần vận hành cốt lõi của chúng không bị thao túng. Điều này cho phép cập nhật hệ thống đáng tin cậy và an toàn.",
+    "glossary-immutable-system-approach": "cách tiếp cận 'immutable system'"
 }
