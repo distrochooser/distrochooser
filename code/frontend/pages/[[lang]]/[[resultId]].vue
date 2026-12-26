@@ -53,13 +53,10 @@ along with this program.  If not, see <http://www.gnu.org/licenses/>.
             <RenderField />
           </div>
           <div class="text-center">
-            <div id="ad-slot-1" class="ad-container test-container">
-              <!-- See ADR-0034 -->
-            </div>
+            <ContainerTest v-if="sessionStore.session" />
           </div>
         </div>
       </div>
-
     </main>
   </div>
 </template>
@@ -76,6 +73,7 @@ import SideNavigation from "../../components/SideNavigation.vue";
 import LogoContainer from "../../components/LogoContainer.vue";
 import DarkMode from "../../components/DarkMode.vue";
 import HardSessionFail from "../../components/HardSessionFail.vue";
+import ContainerTest from "../../components/ContainerTest.vue";
 
 const { start, finish } = useLoadingIndicator()
 const router = useRoute();
@@ -93,12 +91,6 @@ onMounted(async () => {
   } else {
     if (!sessionStore.session) {
       await sessionStore.createSession(lang, EntryPointEnum.Startpage, id);
-    }
-    if (sessionStore.session) {
-      setTimeout(() => {
-        sessionStore.containerVisible = document.querySelector("#ad-slot-1").getBoundingClientRect().height > 0
-        sessionStore.updateSession(sessionStore.session.version, false)
-      }, 1000)
     }
   }
 });

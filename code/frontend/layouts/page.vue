@@ -38,6 +38,7 @@ along with this program.  If not, see <http://www.gnu.org/licenses/>.
             <div class="row mb-3 m-3">
                 <slot />
             </div>
+            <ContainerTest />
         </div>
     </main>
 </template>
@@ -48,6 +49,7 @@ import { useRoute } from 'vue-router';
 import { useSessionStore } from '../states/session';
 import { EntryPointEnum } from '../sdk';
 import HardSessionFail from '../components/HardSessionFail.vue';
+import ContainerTest from '../components/ContainerTest.vue';
 
 const sessionStore = useSessionStore();
 const router = useRoute();
