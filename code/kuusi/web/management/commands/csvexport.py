@@ -46,8 +46,6 @@ class Command(BaseCommand):
 
     def add_arguments(self, parser: CommandParser):
         parser.add_argument("--csv", action="store_true", default=False)
-        parser.add_argument("--crawler_csv", action="store_true", default=False)
-        parser.add_argument("--os_csv", action="store_true", default=False)
 
         # Backlinks options
         parser.add_argument("--backlinks_csv", action="store_true", default=False)
@@ -55,19 +53,50 @@ class Command(BaseCommand):
             "--unique_backlinks_csv", action="store_true", default=False
         )
         parser.add_argument("--base_url", type=str, nargs="?")
-
-        parser.add_argument("--lang_csv", action="store_true", default=False)
-        parser.add_argument("--browser_csv", action="store_true", default=False)
+        parser.add_argument("--threshold", type=float, nargs="?")
 
         parser.add_argument("--only_ack", action="store_true", default=False)
-        parser.add_argument("--omit_threshold", action="store_true", default=False)
-
         # days only
         parser.add_argument("--days", action="store_true", default=False)
         parser.add_argument("--filter_referrer", type=str, nargs="?")
         parser.add_argument("--only_unique", action="store_true", default=False)
 
         parser.add_argument("--only_referrer", action="store_true", default=False)
+
+        parser.add_argument("--share_csv", type=str, nargs="?")
+
+    def generate_share_csv(
+        self,
+        row_type: TimeFrameRow.TimeFrameRowType,
+        only_ack: bool,
+        threshold: float,
+        base_url: str,
+    ):
+        print(self.row_key_csv(row_type, only_ack, threshold, base_url))
+
+    def _overwrites(self, key: str):
+        overwrites = {
+            "BSD": ["FreeBSD", "NetBSD", "OpenBSD"],
+            "Linux": [
+                "Fedora",
+                "openSUSE",
+                "Debian",
+                "Slackware",
+                "Gentoo",
+                "Linux Mint",
+                "Arch Linux",
+                "Ubuntu",
+            ],
+            "Safari": [
+                "Safari UI/WKWebView",
+            ],
+            "Opera": ["Opera GX", "Opera Touch"],
+        }
+        for overwrite_key, values in overwrites.items():
+            if key in values:
+                key = overwrite_key
+                break
+        return key
 
     def generate_csv(self):
         frames = TimeFrame.objects.filter(
@@ -91,7 +120,7 @@ class Command(BaseCommand):
         self,
         row_type: TimeFrame.TimeFrameType,
         only_ack: bool = False,
-        threshold: bool = True,
+        threshold: float = 0.0005,
         base_url: str = "distrochooser.de",
     ) -> str:
         frames = TimeFrame.objects.filter(
@@ -100,11 +129,7 @@ class Command(BaseCommand):
 
         keys = {}
 
-        ignore_keys = [
-            "unknown",
-            "127.0.0.1",
-            "localhost",
-        ]
+        ignore_keys = ["unknown", "127.0.0.1", "localhost"]
 
         columns = []
         for frame in frames:
@@ -148,6 +173,17 @@ class Command(BaseCommand):
                         if not key:
                             key = "Other"
                     elif (
+                        key != "Other" and row_type == TimeFrameRow.TimeFrameRowType.OS
+                    ):
+                        try:
+                            ua = parse(key)
+                            key = ua.os.family
+                            key = self._overwrites(key)
+
+                        except:
+                            ignore_it = True
+
+                    elif (
                         key != "Other"
                         and row_type == TimeFrameRow.TimeFrameRowType.USER_AGENT
                     ):
@@ -155,15 +191,20 @@ class Command(BaseCommand):
                             ua = parse(key)
                             key = ua.browser.family
                             # Ignore any "bot" user agent and merge Mobile and desktop together
-                            if ua.is_bot or "bot" in key:
+                            if (
+                                ua.is_bot
+                                or "bot" in key.lower()
+                                or "spider" in key.lower()  # baidu-spider
+                                or "headless" in key.lower()  # Headless chrome
+                            ):
                                 ignore_it = True
                             else:
-                                if ua.is_mobile:
-                                    key = key.replace("Mobile", "").strip()
+                                key = key.replace("Mobile", "").strip()
                                 for needle in ["iOS", "Android"]:
                                     if needle in key:
                                         key = key.replace(needle, "").strip()
 
+                                key = self._overwrites(key)
                         except:
                             ignore_it = True
                     if not ignore_it:
@@ -177,54 +218,56 @@ class Command(BaseCommand):
                         else:
                             month_results[key] = row_key_sum
             keys[month_str] = month_results
-
         # get rid of small ones
         return self._get_content(keys, threshold)
 
-    def _get_content(self, haystack: dict, threshold: bool) -> str:
+    def _get_content(self, haystack: dict, threshold: float = None) -> str:
 
         others = []
 
         top = {}
 
+        sums = {}
+
+        for month_str, month_results in haystack.items():
+            for key, count in month_results.items():
+                if key not in sums:
+                    sums[key] = 0
+                sums[key] += count
+
         all_sum = 0
-
-        for month_str, month_results in haystack.items():
-            for key, count in month_results.items():
-                all_sum += count
-
-        for month_str, month_results in haystack.items():
-            for key, count in month_results.items():
-                percentage = count / all_sum
-                top[key] = percentage
+        for _, value in sums.items():
+            all_sum += value
+        top = {}
+        for key, value in sums.items():
+            top[key] = (value / all_sum) * 100 if all_sum > 0 else 0
         top = {k: v for k, v in sorted(top.items(), key=lambda item: -item[1])}
-        ignore_list = []
-        for key, value in top.items():
-            if threshold and value < 0.00005:
-                ignore_list.append(key)
-        other_count = {}
+        below_threshold_keys = []
         columns = []
+        for key, value in top.items():
+            if threshold and value < threshold:
+                below_threshold_keys.append(key)
+                # If a "Other" column was collected, append it
+                if "Other" not in columns:
+                    columns.append("Other")
 
         for month_str, month_results in haystack.items():
+            other_count = 0
             key: str
             for key, value in month_results.items():
-                if key not in ignore_list:
+                if key not in below_threshold_keys:
                     if key not in columns:
                         columns.append(key)
                 else:
-                    if month_str not in other_count:
-                        other_count[month_str] = 0
-                    other_count[month_str] += value
-        columns.append("Other")
+                    other_count += value
+            haystack[month_str]["Other"] = other_count
         content = "month;" + ";".join(columns) + "\n"
-
         for month, key_stats in haystack.items():
-            key_stats["Other"] = other_count[month] if month in other_count else 0
             row = [month]
             for column in columns:
                 appened = False
-                for crawler, count in key_stats.items():
-                    if column == crawler:
+                for key, count in key_stats.items():
+                    if column == key:
                         row.append(str(count))
                         appened = True
                         break
@@ -232,32 +275,6 @@ class Command(BaseCommand):
                     row.append("0")
             content += ";".join(row) + "\n"
         return content
-
-    def generate_crawler_csv(self, threshold):
-        print(
-            self.row_key_csv(
-                TimeFrameRow.TimeFrameRowType.CRAWLER, False, not threshold
-            )
-        )
-
-    def generate_os_csv(self, only_ack: bool):
-        print(self.row_key_csv(TimeFrameRow.TimeFrameRowType.OS, only_ack))
-
-    def generate_backlinks_csv(self, only_ack: bool, threshold: bool, base_url: str):
-        print(
-            self.row_key_csv(
-                TimeFrameRow.TimeFrameRowType.REFERRER,
-                only_ack,
-                not threshold,
-                base_url,
-            )
-        )
-
-    def generate_browser_csv(self, only_ack: bool):
-        print(self.row_key_csv(TimeFrameRow.TimeFrameRowType.USER_AGENT, only_ack))
-
-    def generate_lang_csv(self, only_ack: bool):
-        print(self.row_key_csv(TimeFrameRow.TimeFrameRowType.LANGUAGE, only_ack, False))
 
     def generate_unique_backlinks_csv(self, only_ack: bool):
         frames = TimeFrame.objects.all().order_by("date")
@@ -327,11 +344,20 @@ class Command(BaseCommand):
         print(content)
 
     def handle(self, *args, **options):
+        if options["share_csv"]:
+            threshold = 0.00005
+            if options["threshold"]:
+                threshold = float(options["threshold"])
+
+            self.generate_share_csv(
+                options["share_csv"],
+                options["only_ack"],
+                threshold,
+                options["base_url"],
+            )
+            return
         if options["csv"]:
             self.generate_csv()
-            return
-        if options["crawler_csv"]:
-            self.generate_crawler_csv(options["omit_threshold"])
             return
         if options["days"]:
             self.generate_days(
@@ -343,20 +369,6 @@ class Command(BaseCommand):
             )
             return
 
-        if options["os_csv"]:
-            self.generate_os_csv(options["only_ack"])
-            return
-        if options["lang_csv"]:
-            self.generate_lang_csv(options["only_ack"])
-            return
-        if options["backlinks_csv"]:
-            self.generate_backlinks_csv(
-                options["only_ack"], options["omit_threshold"], options["base_url"]
-            )
-            return
         if options["unique_backlinks_csv"]:
             self.generate_unique_backlinks_csv(options["only_ack"])
-            return
-        if options["browser_csv"]:
-            self.generate_browser_csv(options["only_ack"])
             return
