@@ -119,6 +119,10 @@
     "general-remark-additional-eula-facette-privacy-no-connections-unless-wanted-description": "A política de privacidade da distribuição deve ser lida cuidadosamente durante a instalação",
     "gentoo-description": "Gentoo é uma distribuição flexível para usuários avançados",
     "give_your_feedback": "Tem algum comentário para nós?",
+    "glossary-immutable-system-approach": "abordagem de 'immutable system'",
+    "glossary-immutable-system-approach-definition": "As distribuições Linux com este conceito garantem que seus componentes operacionais centrais não são manipulados. Isso permite atualizações de sistema confiáveis e seguras.",
+    "glossary-live-mode": "Modo Live",
+    "glossary-live-mode-definition": "A mídia de instalação inicia uma versão somente leitura para que você possa testá-la antes de instalar.",
     "glossary-page-title": "Glossário",
     "glossary-point-release": "lançamento pontual",
     "glossary-point-release-definition": "Grandes atualizações são reunidas em um pacote de versão (por exemplo, de 1.0 para 2.0) e serão entregues em uma data de lançamento.",
@@ -290,6 +294,7 @@
     "privacy-usage-description": "Quero usar Linux para a navegação da web com anonimato.",
     "privacy_page_external_link": "Link Externo",
     "professional-usage-description": "Posso solucionar a maioria dos problemas do meu computador sozinho",
+    "project-information": "Informações do Projeto",
     "proprietary-okay-when-working-description": "Estou bem com licenças não livres desde que meu sistema funcione",
     "qubesos-description": "Qubes OS executa processos em máquinas virtuais em favor da segurança",
     "read-eula-description": "Considere ler os acordos de usuário final e as declarações de privacidade antes de usar a distribuição",
@@ -412,9 +417,5 @@
     "years_old": "anos",
     "zorin-pro-description": "Existe uma variante 'Zorin Pro' com layouts de interface de usuário adicionais e suporte técnico.",
     "zorinos-census-description": "Se 'zorin-os-census' não for desinstalado ou excluído durante a instalação, a ferramenta 'zorin-os-census' fará ping nos servidores do fabricante para fins estatísticos.",
-    "zorinos-description": "Zorin OS é uma distribuição com foco em iniciantes com uma interface de usuário similar ao Windows",
-    "glossary-live-mode": "Modo Live",
-    "glossary-live-mode-definition": "A mídia de instalação inicia uma versão somente leitura para que você possa testá-la antes de instalar.",
-    "glossary-immutable-system-approach-definition": "As distribuições Linux com este conceito garantem que seus componentes operacionais centrais não são manipulados. Isso permite atualizações de sistema confiáveis e seguras.",
-    "glossary-immutable-system-approach": "abordagem de 'immutable system'"
+    "zorinos-description": "Zorin OS é uma distribuição com foco em iniciantes com uma interface de usuário similar ao Windows"
 }

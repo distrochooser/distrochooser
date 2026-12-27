@@ -119,6 +119,10 @@
     "general-remark-additional-eula-facette-privacy-no-connections-unless-wanted-description": "Podczas instalacji należy dokładnie zapoznać się z polityką prywatności dystrybucji",
     "gentoo-description": "Gentoo to elastyczna dystrybucja dla zaawansowanych użytkowników",
     "give_your_feedback": "Jakieś opinie dla nas?",
+    "glossary-immutable-system-approach": "podejście 'immutable system'",
+    "glossary-immutable-system-approach-definition": "Dystrybucje Linux z tym konceptem gwarantują, że ich główne komponenty operacyjne nie są manipulowane. Pozwala to na niezawodne i bezpieczne aktualizacje systemu.",
+    "glossary-live-mode": "Tryb Live",
+    "glossary-live-mode-definition": "Nośnik instalacyjny uruchamia wersję tylko do odczytu, abyś mógł ją przetestować przed instalacją.",
     "glossary-page-title": "Słownik",
     "glossary-point-release": "wydanie punktowe",
     "glossary-point-release-definition": "Duże aktualizacje są zbierane w pakiecie wersji (np. z 1.0 na 2.0) i zostaną udostępnione w określonym dniu wydania.",
@@ -290,6 +294,7 @@
     "privacy-usage-description": "Chcę używać Linuksa do anonimowego przeglądania internetu.",
     "privacy_page_external_link": "link zewnętrzny",
     "professional-usage-description": "Potrafię samodzielnie rozwiązać większość lub wszystkie problemy z komputerem",
+    "project-information": "Informacje o projekcie",
     "proprietary-okay-when-working-description": "Nie przeszkadzają mi niewolne licencje, o ile mój system działa",
     "qubesos-description": "Qubes OS uruchamia procesy w maszynach wirtualnych na rzecz bezpieczeństwa",
     "read-eula-description": "Rozważ przeczytanie umów użytkownika końcowego i oświadczeń o prywatności przed użyciem dystrybucji",
@@ -412,9 +417,5 @@
     "years_old": "lat",
     "zorin-pro-description": "Istnieje wariant 'Zorin Pro' z dodatkowymi układami interfejsu użytkownika i wsparciem technicznym.",
     "zorinos-census-description": "Jeśli narzędzie 'zorin-os-census' nie zostanie odinstalowane lub wykluczone podczas instalacji, będzie wysyłać ping do serwerów producenta w celach statystycznych.",
-    "zorinos-description": "Zorin OS to dystrybucja dla początkujących z interfejsem użytkownika przypominającym Windows",
-    "glossary-live-mode": "Tryb Live",
-    "glossary-live-mode-definition": "Nośnik instalacyjny uruchamia wersję tylko do odczytu, abyś mógł ją przetestować przed instalacją.",
-    "glossary-immutable-system-approach-definition": "Dystrybucje Linux z tym konceptem gwarantują, że ich główne komponenty operacyjne nie są manipulowane. Pozwala to na niezawodne i bezpieczne aktualizacje systemu.",
-    "glossary-immutable-system-approach": "podejście 'immutable system'"
+    "zorinos-description": "Zorin OS to dystrybucja dla początkujących z interfejsem użytkownika przypominającym Windows"
 }

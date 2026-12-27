@@ -119,6 +119,10 @@
     "general-remark-additional-eula-facette-privacy-no-connections-unless-wanted-description": "安装过程中，请仔细阅读 Linux 发行版的隐私政策$",
     "gentoo-description": "Gentoo 是一款面向高级用户的灵活 Linux 发行版$",
     "give_your_feedback": "有什么反馈意见吗？$",
+    "glossary-immutable-system-approach": "'immutable system' 方法",
+    "glossary-immutable-system-approach-definition": "具有此概念的Linux发行版可确保其核心操作系统组件不被篡改。这使得系统更新可靠且安全。",
+    "glossary-live-mode": "实时模式",
+    "glossary-live-mode-definition": "安装介质会启动一个只读版本的发行版，以便你可以在安装前进行测试。",
     "glossary-page-title": "词汇表",
     "glossary-point-release": "点发布版",
     "glossary-point-release-definition": "重大升级会收集到版本包中（例如：从 1.0 到 2.0），并在特定的发布日期交付。",
@@ -290,6 +294,7 @@
     "privacy-usage-description": "我想使用 Linux 进行匿名网页浏览。$",
     "privacy_page_external_link": "外部链接$",
     "professional-usage-description": "我可以自行解决大多数或所有计算机问题$",
+    "project-information": "项目信息",
     "proprietary-okay-when-working-description": "只要我的系统能正常工作，我可以使用非免费许可证$",
     "qubesos-description": "Qubes OS 在虚拟机中执行进程，以提高安全性$",
     "read-eula-description": "在使用发行版之前，请考虑阅读最终用户协议和隐私声明",
@@ -412,9 +417,5 @@
     "years_old": "岁",
     "zorin-pro-description": "有一个名为“Zorin Pro”的变体，它提供额外的用户界面布局和技术支持。",
     "zorinos-census-description": "如果未在安装过程中卸载或排除，工具 'zorin-os-census' 将会向制造商服务器发送 ping 以进行统计目的。",
-    "zorinos-description": "Zorin OS 是一款面向初学者的 Linux 发行版，拥有类似 Windows 的用户界面$",
-    "glossary-live-mode": "实时模式",
-    "glossary-live-mode-definition": "安装介质会启动一个只读版本的发行版，以便你可以在安装前进行测试。",
-    "glossary-immutable-system-approach-definition": "具有此概念的Linux发行版可确保其核心操作系统组件不被篡改。这使得系统更新可靠且安全。",
-    "glossary-immutable-system-approach": "'immutable system' 方法"
+    "zorinos-description": "Zorin OS 是一款面向初学者的 Linux 发行版，拥有类似 Windows 的用户界面$"
 }

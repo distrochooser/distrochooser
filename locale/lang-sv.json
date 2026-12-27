@@ -119,6 +119,10 @@
     "general-remark-additional-eula-facette-privacy-no-connections-unless-wanted-description": "Integritetspolicyn för distributionen bör läsas noggrant under installationen",
     "gentoo-description": "Gentoo är en flexibel distribution för avancerade användare",
     "give_your_feedback": "Någon feedback till oss?",
+    "glossary-immutable-system-approach": "'immutable system' strategi",
+    "glossary-immutable-system-approach-definition": "Linux-distributioner med detta koncept ser till att deras kärnoperativa komponenter inte manipuleras. Detta möjliggör tillförlitliga och säkra systemuppdateringar.",
+    "glossary-live-mode": "Live-läge",
+    "glossary-live-mode-definition": "Installationsmediet startar en läs-skyddad version av distributionen så att du kan testa den innan du installerar.",
     "glossary-page-title": "Glosarium",
     "glossary-point-release": "punktutgivning",
     "glossary-point-release-definition": "Stora uppgraderingar samlas i ett versionspaket (t.ex. 1.0 till 2.0) och släpps vid ett specificerat utgivningsdatum.",
@@ -290,6 +294,7 @@
     "privacy-usage-description": "Jag vill använda Linux för att surfa anonymt.",
     "privacy_page_external_link": "extern länk",
     "professional-usage-description": "Jag kan felsöka de flesta eller alla problem med datorn själv",
+    "project-information": "Projektinformation",
     "proprietary-okay-when-working-description": "Jag klarar mig bra med icke-fria licenser så länge mitt system fungerar",
     "qubesos-description": "Qubes OS exekverar processer i virtuella maskiner till förmån för säkerheten",
     "read-eula-description": "Överväg att läsa användaravtal och integritetsuttalanden innan du använder distributionen",
@@ -412,9 +417,5 @@
     "years_old": "år",
     "zorin-pro-description": "Det finns en variant som heter 'Zorin Pro' med ytterligare användargränssnittslayouts och tekniskt stöd.",
     "zorinos-census-description": "Om 'zorin-os-census' inte avinstalleras eller exkluderas under installationen, kommer verktyget 'zorin-os-census' att pinga till tillverkarens servrar för statistikändamål.",
-    "zorinos-description": "Zorin OS är en nybörjarfokuserad distribution med ett Windows-liknande användargränssnitt",
-    "glossary-live-mode": "Live-läge",
-    "glossary-live-mode-definition": "Installationsmediet startar en läs-skyddad version av distributionen så att du kan testa den innan du installerar.",
-    "glossary-immutable-system-approach-definition": "Linux-distributioner med detta koncept ser till att deras kärnoperativa komponenter inte manipuleras. Detta möjliggör tillförlitliga och säkra systemuppdateringar.",
-    "glossary-immutable-system-approach": "'immutable system' strategi"
+    "zorinos-description": "Zorin OS är en nybörjarfokuserad distribution med ett Windows-liknande användargränssnitt"
 }

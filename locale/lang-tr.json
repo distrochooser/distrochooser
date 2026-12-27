@@ -119,6 +119,10 @@
     "general-remark-additional-eula-facette-privacy-no-connections-unless-wanted-description": "Kurulum sırasında dağıtımın gizlilik politikası dikkatlice okunmalıdır",
     "gentoo-description": "Gentoo, ileri düzey kullanıcılar için esnek bir dağıtımdır",
     "give_your_feedback": "Bizim için herhangi bir geri bildiriminiz var mı?",
+    "glossary-immutable-system-approach": "'immutable system' yaklaşımı",
+    "glossary-immutable-system-approach-definition": "Bu konseptteki Linux dağıtımları, temel işletim sistemi bileşenlerinin değiştirilmediğinden emin olur. Bu, güvenilir ve emniyetli sistem güncellemelerine olanak tanır.",
+    "glossary-live-mode": "Canlı Mod",
+    "glossary-live-mode-definition": "Kurulum ortamı, kurmadan önce test etmen için dağıtımın salt okunur bir sürümünü başlatır.",
     "glossary-page-title": "Sözlük",
     "glossary-point-release": "nokta sürümü",
     "glossary-point-release-definition": "Büyük güncellemeler bir sürüm paketinde toplanır (örneğin, 1.0'dan 2.0'a) ve belirli bir yayın tarihinde teslim edilir.",
@@ -290,6 +294,7 @@
     "privacy-usage-description": "Anonim bir şekilde Internet'te gezebilmek için Linux kullanmak istiyorum.",
     "privacy_page_external_link": "dış bağlantı",
     "professional-usage-description": "Bilgisayarımdaki sorunların çoğunu ya da tamamını kendi başıma çözebiliyorum",
+    "project-information": "Proje bilgileri",
     "proprietary-okay-when-working-description": "Sistemim çalıştığı sürece özgür olmayan yazılımlarla ilgili bir sorunum yok",
     "qubesos-description": "Qubes OS, işlemleri güvenlik adına sanal makinelerde yürütür",
     "read-eula-description": "Dağıtımı kullanmadan önce son kullanıcı anlaşmalarını ve gizlilik bildirimlerini okumayı düşün",
@@ -412,9 +417,5 @@
     "years_old": "yaş",
     "zorin-pro-description": "Ek kullanıcı arayüzü düzenleri ve teknik destek ile 'Zorin Pro' adında bir varyant var.",
     "zorinos-census-description": "'zorin-os-census' kaldırılmaz veya kurulum sırasında hariç tutulmazsa, araç 'zorin-os-census' istatistiksel amaçlar için üretici sunucularına ping gönderecektir.",
-    "zorinos-description": "Zorin OS, Windows benzeri bir kullanıcı arayüzü ile başlangıç odaklı bir dağıtımdır",
-    "glossary-live-mode": "Canlı Mod",
-    "glossary-live-mode-definition": "Kurulum ortamı, kurmadan önce test etmen için dağıtımın salt okunur bir sürümünü başlatır.",
-    "glossary-immutable-system-approach-definition": "Bu konseptteki Linux dağıtımları, temel işletim sistemi bileşenlerinin değiştirilmediğinden emin olur. Bu, güvenilir ve emniyetli sistem güncellemelerine olanak tanır.",
-    "glossary-immutable-system-approach": "'immutable system' yaklaşımı"
+    "zorinos-description": "Zorin OS, Windows benzeri bir kullanıcı arayüzü ile başlangıç odaklı bir dağıtımdır"
 }

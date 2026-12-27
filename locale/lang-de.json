@@ -119,6 +119,10 @@
     "general-remark-additional-eula-facette-privacy-no-connections-unless-wanted-description": "Die Datenschutzerklärung der Distribution sollte bei der Installation sorgfältig gelesen werden",
     "gentoo-description": "Gentoo ist eine flexible Distribution für erfahrene Nutzer",
     "give_your_feedback": "Hast Du Feedback für uns?",
+    "glossary-immutable-system-approach": "'immutable system' Ansatz",
+    "glossary-immutable-system-approach-definition": "Linux-Distributionen mit diesem Konzept stellen sicher, dass ihre Kern-Betriebskomponenten nicht verändert werden. Das ermöglicht zuverlässige und sichere System-Updates.",
+    "glossary-live-mode": "Live-Modus",
+    "glossary-live-mode-definition": "Das Installationsmedium startet eine schreibgeschützte Version, damit du es testen kannst, bevor du es installierst.",
     "glossary-page-title": "Glossar",
     "glossary-point-release": "Punkt-Release",
     "glossary-point-release-definition": "Große Upgrades werden in einem Versionspaket gesammelt (z. B. von 1.0 auf 2.0) und zu einem festen Erscheinungsdatum veröffentlicht.",
@@ -290,6 +294,7 @@
     "privacy-usage-description": "Ich möchte Linux für Zwecke der Anonymisierung nutzen.",
     "privacy_page_external_link": "externer Link",
     "professional-usage-description": "Ich kann mir bei den meisten Problemen mit dem Computer selbst helfen.",
+    "project-information": "Projektinformationen",
     "proprietary-okay-when-working-description": "Wenn mein System damit funktioniert, benutze ich auch unfreie Treiber. ",
     "qubesos-description": "QubesOS setzt einen höheren Sicherheitsstandard durch Isolation der genutzten Programme",
     "read-eula-description": "Bevor du die Distribution nutzt, lies dir die Endbenutzervereinbarungen und Datenschutzbestimmungen durch",
@@ -412,9 +417,5 @@
     "years_old": "Jahre alt",
     "zorin-pro-description": "Es gibt eine Variante namens 'Zorin Pro' mit zusätzlichen Benutzeroberflächen-Layouts und technischem Support.",
     "zorinos-census-description": "Wenn 'zorin-os-census' nicht deinstalliert oder bei der Installation ausgeschlossen wird, sendet das Tool 'zorin-os-census' zu statistischen Zwecken Anfragen an die Hersteller-Server.",
-    "zorinos-description": "ZorinOS ist eine benutzerfreundliche Distribution mit an Windows erinnernder Oberfläche",
-    "glossary-live-mode": "Live-Modus",
-    "glossary-live-mode-definition": "Das Installationsmedium startet eine schreibgeschützte Version, damit du es testen kannst, bevor du es installierst.",
-    "glossary-immutable-system-approach-definition": "Linux-Distributionen mit diesem Konzept stellen sicher, dass ihre Kern-Betriebskomponenten nicht verändert werden. Das ermöglicht zuverlässige und sichere System-Updates.",
-    "glossary-immutable-system-approach": "'immutable system' Ansatz"
+    "zorinos-description": "ZorinOS ist eine benutzerfreundliche Distribution mit an Windows erinnernder Oberfläche"
 }

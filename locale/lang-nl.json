@@ -119,6 +119,10 @@
     "general-remark-additional-eula-facette-privacy-no-connections-unless-wanted-description": "Het privacybeleid van de distributie moet zorgvuldig worden gelezen tijdens de installatie",
     "gentoo-description": "Gentoo is een flexibele distributie voor gevorderde gebruikers",
     "give_your_feedback": "Heeft u feedback voor ons?",
+    "glossary-immutable-system-approach": "'immutable system' benadering",
+    "glossary-immutable-system-approach-definition": "Linux-distributies met dit concept zorgen ervoor dat hun kernbedrijfscomponenten niet worden gemanipuleerd. Dit maakt betrouwbare en veilige systeemupdates mogelijk.",
+    "glossary-live-mode": "Live modus",
+    "glossary-live-mode-definition": "Het installatiemedia start een alleen-lezen versie van de distributie, zodat je het kunt testen voordat je het installeert.",
     "glossary-page-title": "Glossarium",
     "glossary-point-release": "puntuitgave",
     "glossary-point-release-definition": "Grote updates worden verzameld in een versiepakket (bijv. van 1.0 naar 2.0) en worden op een specifieke releasedatum beschikbaar.",
@@ -290,6 +294,7 @@
     "privacy-usage-description": "Ik wil Linux gebruiken om anoniem op het web te surfen.",
     "privacy_page_external_link": "externe link",
     "professional-usage-description": "Ik kan de meeste of alle computerproblemen zelfstandig oplossen",
+    "project-information": "Projectinformatie",
     "proprietary-okay-when-working-description": "Ik vind het prima met niet-vrije licenties zolang mijn systeem maar werkt",
     "qubesos-description": "Qubes OS voert processen uit in virtuele machines ten gunste van beveiliging",
     "read-eula-description": "Overweeg de eindgebruikersovereenkomsten en privacyverklaringen te lezen voordat je de distributie gebruikt",
@@ -412,9 +417,5 @@
     "years_old": "jaar oud",
     "zorin-pro-description": "Er is een variant genaamd 'Zorin Pro' met extra gebruikersinterface-lay-outs en technische ondersteuning.",
     "zorinos-census-description": "Als 'zorin-os-census' niet wordt gedeïnstalleerd of uitgesloten tijdens de installatie, zal de tool 'zorin-os-census' pingen naar de fabrikantenservers voor statistische doeleinden.",
-    "zorinos-description": "Zorin OS is een op beginners gerichte distributie met een Windows-achtige gebruikersinterface",
-    "glossary-live-mode": "Live modus",
-    "glossary-live-mode-definition": "Het installatiemedia start een alleen-lezen versie van de distributie, zodat je het kunt testen voordat je het installeert.",
-    "glossary-immutable-system-approach-definition": "Linux-distributies met dit concept zorgen ervoor dat hun kernbedrijfscomponenten niet worden gemanipuleerd. Dit maakt betrouwbare en veilige systeemupdates mogelijk.",
-    "glossary-immutable-system-approach": "'immutable system' benadering"
+    "zorinos-description": "Zorin OS is een op beginners gerichte distributie met een Windows-achtige gebruikersinterface"
 }

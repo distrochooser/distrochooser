@@ -119,6 +119,10 @@
     "general-remark-additional-eula-facette-privacy-no-connections-unless-wanted-description": "Med namestitvijo natančno preberite politiko zasebnosti distribucije Linuxa",
     "gentoo-description": "Gentoo je prilagodljiva distribucija Linuxa za napredne uporabnike",
     "give_your_feedback": "Imate kakšne povratne informacije za nas?",
+    "glossary-immutable-system-approach": "'immutable system' pristop",
+    "glossary-immutable-system-approach-definition": "Linux distribucije z tem konceptom zagotovojo, da jih osnovni operativni komponenti ne bodo manipulirani. To omogoča zanesljive in varno posodabljanje sistema.",
+    "glossary-live-mode": "Live način",
+    "glossary-live-mode-definition": "Medij za namestitev zažene luknjevno različico, da lahko preizkusiš pred namestitvijo.",
     "glossary-page-title": "Glasnik",
     "glossary-point-release": "točka izdaje",
     "glossary-point-release-definition": "Veliki nadgradnji se zbirajo v paket versije (npr. z 1.0 na 2.0) in bodo izdani v določenem dnu izdaje.",
@@ -290,6 +294,7 @@
     "privacy-usage-description": "Želim uporabljati Linux za anonimno brskanje po spletu.",
     "privacy_page_external_link": "zunanja povezava",
     "professional-usage-description": "Večino ali vse težave z računalnikom lahko odpravim sam",
+    "project-information": "Informacije o projektu",
     "proprietary-okay-when-working-description": "Strinjam se z neprostimi licencami, dokler moj sistem deluje",
     "qubesos-description": "Qubes OS izvaja procese v virtualnih strojih zaradi varnosti",
     "read-eula-description": "Razmisli, ali prebrani pogodbe za končnega uporabnika in izjave o zasebnosti, preden uporabiš distribucijo",
@@ -412,9 +417,5 @@
     "years_old": "let",
     "zorin-pro-description": "Obstaja variant 'Zorin Pro' z dodatnimi zasloni interfejsa in tehnično podporo.",
     "zorinos-census-description": "Če storitev 'zorin-os-census' ne odstranite ali izključite med namestitvijo, bo orodje 'zorin-os-census' pošiljal ping na serverje proizvajalca za statistične namene.",
-    "zorinos-description": "Zorin OS je distribucija Linuxa, osredotočena na začetnike, z uporabniškim vmesnikom, podobnim sistemu Windows",
-    "glossary-live-mode": "Live način",
-    "glossary-live-mode-definition": "Medij za namestitev zažene luknjevno različico, da lahko preizkusiš pred namestitvijo.",
-    "glossary-immutable-system-approach-definition": "Linux distribucije z tem konceptom zagotovojo, da jih osnovni operativni komponenti ne bodo manipulirani. To omogoča zanesljive in varno posodabljanje sistema.",
-    "glossary-immutable-system-approach": "'immutable system' pristop"
+    "zorinos-description": "Zorin OS je distribucija Linuxa, osredotočena na začetnike, z uporabniškim vmesnikom, podobnim sistemu Windows"
 }

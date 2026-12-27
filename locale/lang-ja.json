@@ -119,6 +119,10 @@
     "general-remark-additional-eula-facette-privacy-no-connections-unless-wanted-description": "Linuxディストリビューションのプライバシーポリシーはインストール時に注意深く読む必要があります。",
     "gentoo-description": "Gentoo は、上級ユーザー向けの柔軟なディストリビューションです。",
     "give_your_feedback": "フィードバックをしていただけますか？",
+    "glossary-immutable-system-approach": "'immutable system' アプローチ",
+    "glossary-immutable-system-approach-definition": "このコンセプトのLinuxディストリビューションは、コアのオペレーティングコンポーネントが操作されないことを保証します。これにより、信頼性の高い安全なシステムアップデートが可能になります。",
+    "glossary-live-mode": "ライブモード",
+    "glossary-live-mode-definition": "インストールメディアは、インストール前に試せるように、読み取り専用のバージョンを起動します。",
     "glossary-page-title": "用語集",
     "glossary-point-release": "ポイントリリース",
     "glossary-point-release-definition": "メジャーアップデートはバージョンパッケージにまとめられ（例：1.0から2.0）、指定されたリリース日に提供されます。",
@@ -290,6 +294,7 @@
     "privacy-usage-description": "匿名での Web ブラウジングに Linux を使用したいと思っています。",
     "privacy_page_external_link": "外部リンク",
     "professional-usage-description": "コンピュータの問題のほとんど、またはすべてを自分でトラブルシューティングできます。",
+    "project-information": "プロジェクト情報",
     "proprietary-okay-when-working-description": "システムが動作する限り、非フリーのライセンスでも構わない",
     "qubesos-description": "Qubes OS は、セキュリティを重視して仮想マシンでプロセスを実行します。",
     "read-eula-description": "ディストリビューションを使用する前に、エンドユーザーライセンスとプライバシーポリシーを読むことを検討してください",
@@ -412,9 +417,5 @@
     "years_old": "歳",
     "zorin-pro-description": "「Zorin Pro」というバリアントがあり、追加のユーザーインターフェースレイアウトと技術サポートが付属しています。",
     "zorinos-census-description": "インストール時にアンインストールまたは除外されない限り、ツール「zorin-os-census」は統計目的でメーカーのサーバーにpingを送信します。",
-    "zorinos-description": "Zorin OS は、Windows ライクなユーザーインターフェースを備えた、初心者向けのディストリビューションです。",
-    "glossary-live-mode": "ライブモード",
-    "glossary-live-mode-definition": "インストールメディアは、インストール前に試せるように、読み取り専用のバージョンを起動します。",
-    "glossary-immutable-system-approach-definition": "このコンセプトのLinuxディストリビューションは、コアのオペレーティングコンポーネントが操作されないことを保証します。これにより、信頼性の高い安全なシステムアップデートが可能になります。",
-    "glossary-immutable-system-approach": "'immutable system' アプローチ"
+    "zorinos-description": "Zorin OS は、Windows ライクなユーザーインターフェースを備えた、初心者向けのディストリビューションです。"
 }

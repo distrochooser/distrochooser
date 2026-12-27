@@ -119,6 +119,10 @@
     "general-remark-additional-eula-facette-privacy-no-connections-unless-wanted-description": "Jakelun tietosuojakäytäntö on luettava huolellisesti asennuksen aikana.",
     "gentoo-description": "Gentoo on monipuolisesti mukautettava Linux-jakelu kokeneille käyttäjille",
     "give_your_feedback": "Palautetta meille?",
+    "glossary-immutable-system-approach": "'immutable system' lähestymistapa",
+    "glossary-immutable-system-approach-definition": "Tämän konseptin Linux-jakelut varmistavat, ettei niiden ydinajoneita muokata. Tämä mahdollistaa luotettavat ja turvalliset järjestelmäpäivitykset.",
+    "glossary-live-mode": "Live-tila",
+    "glossary-live-mode-definition": "Asennusväline käynnistää lukutilan version, jotta voit testata sen ennen asennusta.",
     "glossary-page-title": "Sanasto",
     "glossary-point-release": "pistejulkaisu",
     "glossary-point-release-definition": "Suuret päivitykset kerätään versiopakettiin (esim. 1.0 -> 2.0) ja ne julkaistaan tietyllä julkaisupäivänä.",
@@ -290,6 +294,7 @@
     "privacy-usage-description": "Haluan käyttää Linuxia nimettömään internetin selaamiseen.",
     "privacy_page_external_link": "ulkoinen linkki",
     "professional-usage-description": "Selvitän useimmat tai jopa kaikki tietokoneongelmat itse",
+    "project-information": "Projektitiedot",
     "proprietary-okay-when-working-description": "Suljetut lisenssit sopivat minulle, kunhan järjestelmä toimii",
     "qubesos-description": "Qubes OS ajaa ohjelmaprosessit virtuaalikoneissa turvallisuutta lisäten",
     "read-eula-description": "Mieti, että lue lopulliset käyttäjäsopimukset ja tietosuojalausekkeet ennen jakelun käyttöä",
@@ -412,9 +417,5 @@
     "years_old": "vuotta",
     "zorin-pro-description": "On olemassa variantti nimeltä 'Zorin Pro'",
     "zorinos-census-description": "Jos 'zorin-os-census' ei poisteta asennuksesta eikä sitä ole suljettu pois asennuksen aikana, työkalu 'zorin-os-census' lähettää pingi valmistajan palvelimille tilastollisten tarkoituksiin.",
-    "zorinos-description": "Zorin OS on aloittelijoille suunnattu jakelu jossa on Windows tyyppinen käyttöliittymä",
-    "glossary-live-mode": "Live-tila",
-    "glossary-live-mode-definition": "Asennusväline käynnistää lukutilan version, jotta voit testata sen ennen asennusta.",
-    "glossary-immutable-system-approach-definition": "Tämän konseptin Linux-jakelut varmistavat, ettei niiden ydinajoneita muokata. Tämä mahdollistaa luotettavat ja turvalliset järjestelmäpäivitykset.",
-    "glossary-immutable-system-approach": "'immutable system' lähestymistapa"
+    "zorinos-description": "Zorin OS on aloittelijoille suunnattu jakelu jossa on Windows tyyppinen käyttöliittymä"
 }

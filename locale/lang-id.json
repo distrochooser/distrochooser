@@ -119,6 +119,10 @@
     "general-remark-additional-eula-facette-privacy-no-connections-unless-wanted-description": "Kebijakan privasi distribusi harus dicermati selama instalasi",
     "gentoo-description": "Gentoo adalah distribusi yang fleksibel untuk pengguna handal",
     "give_your_feedback": "Ada masukan untuk kami?",
+    "glossary-immutable-system-approach": "pendekatan 'immutable system'",
+    "glossary-immutable-system-approach-definition": "Distribusi Linux dengan konsep ini memastikan komponen operasional intinya tidak diubah. Ini memungkinkan pembaruan sistem yang andal dan aman.",
+    "glossary-live-mode": "Mode Live",
+    "glossary-live-mode-definition": "Media instalasi akan menjalankan versi baca-saja agar kamu bisa mengujinya sebelum menginstalnya.",
     "glossary-page-title": "Glosarium",
     "glossary-point-release": "rilis titik",
     "glossary-point-release-definition": "Pembaruan besar dikumpulkan ke dalam paket versi (misalnya, dari 1.0 ke 2.0) dan akan dirilis pada tanggal rilis tertentu.",
@@ -290,6 +294,7 @@
     "privacy-usage-description": "Saya ingin menggunakan Linux untuk penjelajahan web secara anonim.",
     "privacy_page_external_link": "tautan eksternal",
     "professional-usage-description": "Saya mampu mengatasi sebagian besar atau semua masalah komputer sendiri",
+    "project-information": "Informasi proyek",
     "proprietary-okay-when-working-description": "Saya tidak keberatan dengan lisensi tidak bebas selama sistem saya bekerja",
     "qubesos-description": "Qubes OS menjalankan proses dalam virtual machine demi keamanan",
     "read-eula-description": "Pertimbangkan untuk membaca perjanjian pengguna akhir dan pernyataan privasi sebelum menggunakan distribusi",
@@ -412,9 +417,5 @@
     "years_old": "tahun",
     "zorin-pro-description": "Ada varian 'Zorin Pro' dengan tata letak antarmuka pengguna tambahan dan dukungan teknis.",
     "zorinos-census-description": "Jika tidak dihapus atau dikecualikan selama pemasangan, alat 'zorin-os-census' akan mem-ping server produsen untuk tujuan statistik.",
-    "zorinos-description": "Zorin OS adalah distribusi yang berfokus pada pemula dengan tampilan antarmuka pengguna mirip Windows",
-    "glossary-live-mode": "Mode Live",
-    "glossary-live-mode-definition": "Media instalasi akan menjalankan versi baca-saja agar kamu bisa mengujinya sebelum menginstalnya.",
-    "glossary-immutable-system-approach-definition": "Distribusi Linux dengan konsep ini memastikan komponen operasional intinya tidak diubah. Ini memungkinkan pembaruan sistem yang andal dan aman.",
-    "glossary-immutable-system-approach": "pendekatan 'immutable system'"
+    "zorinos-description": "Zorin OS adalah distribusi yang berfokus pada pemula dengan tampilan antarmuka pengguna mirip Windows"
 }

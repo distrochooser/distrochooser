@@ -119,6 +119,10 @@
     "general-remark-additional-eula-facette-privacy-no-connections-unless-wanted-description": "Η πολιτική απορρήτου της διανομής θα πρέπει να διαβαστεί προσεκτικά κατά την εγκατάσταση",
     "gentoo-description": "Το Gentoo είναι μια ευέλικτη διανομή για προχωρημένους χρήστες",
     "give_your_feedback": "Κάποια σχόλια για εμάς;",
+    "glossary-immutable-system-approach": "'immutable system' προσέγγιση",
+    "glossary-immutable-system-approach-definition": "Οι διανομές Linux με αυτό το concept διασφαλίζουν ότι οι βασικές λειτουργικές συνιστώλες δεν έχουν παραβιαστεί. Αυτό επιτρέπει αξιόπιστες και ασφαλείς ενημερώσεις του συστήματος.",
+    "glossary-live-mode": "Ζωντανός λειτουργία",
+    "glossary-live-mode-definition": "Το μέσο εγκατάστασης ξεκινά μια έκδοση μόνο για ανάγνωση για να μπορείς να την δοκιμάσεις πριν την εγκαταστήσεις.",
     "glossary-page-title": "Γλωσσάρι",
     "glossary-point-release": "Πunktική έκδοση",
     "glossary-point-release-definition": "Οι μεγάλες αναβαθμίσεις συλλέγονται σε ένα πακέτο έκδοσης (π.χ. από 1.0 σε 2.0) και θα κυκλοφορήσουν σε μια ημερομηνία κυκλοφορίας.",
@@ -290,6 +294,7 @@
     "privacy-usage-description": "Θέλω να χρησιμοποιήσω το Linux για ανώνυμη περιήγηση στο διαδίκτυο.",
     "privacy_page_external_link": "εξωτερικός σύνδεσμος",
     "professional-usage-description": "Μπορώ να επιλύσω τα περισσότερα ή όλα τα προβλήματα του υπολογιστή μόνος μου",
+    "project-information": "Información del proyecto",
     "proprietary-okay-when-working-description": "Είμαι εντάξει με μη-ελεύθερες άδειες εφόσον το σύστημά μου λειτουργεί",
     "qubesos-description": "Το Qubes OS εκτελεί διεργασίες σε εικονικές μηχανές υπέρ της ασφάλειας",
     "read-eula-description": "Πριν χρησιμοποιήσεις την διανομή, σκέψου να διαβάσεις τις συμφωνίες τελικού χρήστη και τις δηλώσεις ιδιωτικότητας",
@@ -412,9 +417,5 @@
     "years_old": "χρονών",
     "zorin-pro-description": "Υπάρχει μια διαμόρφωση 'Zorin Pro' με επιπλέον bố cục διεπαφής χρήστη και τεχνική υποστήριξη.",
     "zorinos-census-description": "Εάν δεν αποσυλλαστεί ή αποκλειστεί κατά την εγκατάσταση, το εργαλείο 'zorin-os-census' θα στέλνει ping στους διακομιστές του κατασκευαστή για στατιστικούς σκοπούς.",
-    "zorinos-description": "Το Zorin OS είναι μια διανομή που εστιάζει σε αρχάριους που μοιάζει με τα Windows",
-    "glossary-live-mode": "Ζωντανός λειτουργία",
-    "glossary-live-mode-definition": "Το μέσο εγκατάστασης ξεκινά μια έκδοση μόνο για ανάγνωση για να μπορείς να την δοκιμάσεις πριν την εγκαταστήσεις.",
-    "glossary-immutable-system-approach-definition": "Οι διανομές Linux με αυτό το concept διασφαλίζουν ότι οι βασικές λειτουργικές συνιστώλες δεν έχουν παραβιαστεί. Αυτό επιτρέπει αξιόπιστες και ασφαλείς ενημερώσεις του συστήματος.",
-    "glossary-immutable-system-approach": "'immutable system' προσέγγιση"
+    "zorinos-description": "Το Zorin OS είναι μια διανομή που εστιάζει σε αρχάριους που μοιάζει με τα Windows"
 }

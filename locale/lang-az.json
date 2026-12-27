@@ -119,6 +119,10 @@
     "general-remark-additional-eula-facette-privacy-no-connections-unless-wanted-description": "Quraşdırma zamanı paylanmanın məxfilik siyasəti diqqətlə oxunmalıdır",
     "gentoo-description": "Gentoo qabaqcıl istifadəçilər üçün çevik paylanmadır",
     "give_your_feedback": "Bizim üçün hər hansı rəy?",
+    "glossary-immutable-system-approach": "'immutable system' yanaşması",
+    "glossary-immutable-system-approach-definition": "Linux paylanmaları bu konseptlə əsas əməliyyat komponentləri dəyişdirilmədiyini təmin edir. Bu, etibarlı və təhlükəsiz sistem yeniləmələrinə imkan verir.",
+    "glossary-live-mode": "Canlı rejim",
+    "glossary-live-mode-definition": "Quraşdırma vasitəsi paylanma nüsxiyasının oxunmasız versiyasını başlatır, beləliklə quraşdırmadan əvvəl sınaqdan keçirə bilərsiniz.",
     "glossary-page-title": "Lüğət",
     "glossary-point-release": "Nüqtə buraxılışı",
     "glossary-point-release-definition": "Əsas yeniləmələr bir versiya paketi daxilində toplanır (məsələn, 1.0-dan 2.0-a) və buraxılış tarixində çatdırılacaq.",
@@ -290,6 +294,7 @@
     "privacy-usage-description": "Mən anonim olaraq internetdə gəzmək üçün Linuxdan istifadə etmək istəyirəm.",
     "privacy_page_external_link": "xarici keçid",
     "professional-usage-description": "Kompüter problemlərinin çoxunu və ya hamısını özüm həll edə bilərəm",
+    "project-information": "Layihə məlumatı",
     "proprietary-okay-when-working-description": "Sistemim işlədiyi müddətcə qeyri-azad lisenziyalardan razıyam",
     "qubesos-description": "Qubes OS təhlükəsizlik lehinə virtual maşınlarda prosesləri həyata keçirir",
     "read-eula-description": "İstifadə etməzdən əvvəl son istifadəçi müqavilələrini və məxfilik bəyanatlarını oxumağı nəzərdən keçirə bilərsən",
@@ -412,9 +417,5 @@
     "years_old": "yaşındadır",
     "zorin-pro-description": "“Zorin Pro” adlı bir variant var",
     "zorinos-census-description": "Əgər uninstall olunmasa və ya quraşdırma zamanı istisna edilməsə, 'zorin-os-census' aləti statistik məqsədlər üçün istehsalçı serverlərinə ping göndərəcək.",
-    "zorinos-description": "Zorin OS, Windows-a bənzər istifadəçi interfeysi ilə yeni başlayanlar mərkəzli paylanmadır",
-    "glossary-live-mode": "Canlı rejim",
-    "glossary-live-mode-definition": "Quraşdırma vasitəsi paylanma nüsxiyasının oxunmasız versiyasını başlatır, beləliklə quraşdırmadan əvvəl sınaqdan keçirə bilərsiniz.",
-    "glossary-immutable-system-approach-definition": "Linux paylanmaları bu konseptlə əsas əməliyyat komponentləri dəyişdirilmədiyini təmin edir. Bu, etibarlı və təhlükəsiz sistem yeniləmələrinə imkan verir.",
-    "glossary-immutable-system-approach": "'immutable system' yanaşması"
+    "zorinos-description": "Zorin OS, Windows-a bənzər istifadəçi interfeysi ilə yeni başlayanlar mərkəzli paylanmadır"
 }

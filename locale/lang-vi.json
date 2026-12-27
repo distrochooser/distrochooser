@@ -119,6 +119,10 @@
     "general-remark-additional-eula-facette-privacy-no-connections-unless-wanted-description": "Chính sách bảo mật của bản phân phối nên được đọc kỹ trong quá trình cài đặt",
     "gentoo-description": "Gentoo là một bản phân phối linh hoạt cho người dùng nâng cao",
     "give_your_feedback": "Bạn có phản hồi nào cho chúng tôi không?",
+    "glossary-immutable-system-approach": "cách tiếp cận 'immutable system'",
+    "glossary-immutable-system-approach-definition": "Các bản phân phối Linux với khái niệm này đảm bảo rằng các thành phần vận hành cốt lõi của chúng không bị thao túng. Điều này cho phép cập nhật hệ thống đáng tin cậy và an toàn.",
+    "glossary-live-mode": "Chế độ Live",
+    "glossary-live-mode-definition": "Phương tiện cài đặt sẽ khởi động phiên bản chỉ đọc để bạn có thể kiểm tra trước khi cài đặt.",
     "glossary-page-title": "Thuật ngữ",
     "glossary-point-release": "bản phát hành điểm",
     "glossary-point-release-definition": "Các bản nâng cấp lớn được thu thập vào một gói phiên bản (ví dụ: từ 1.0 đến 2.0) và sẽ được phát hành vào ngày ra mắt.",
@@ -290,6 +294,7 @@
     "privacy-usage-description": "Tôi muốn sử dụng Linux để duyệt web ẩn danh.",
     "privacy_page_external_link": "liên kết ngoài",
     "professional-usage-description": "Tôi có thể tự mình khắc phục hầu hết hoặc tất cả các sự cố máy tính",
+    "project-information": "Thông tin dự án",
     "proprietary-okay-when-working-description": "Tôi ổn với giấy phép không tự do, miễn là hệ thống của tôi hoạt động",
     "qubesos-description": "Qubes OS thực thi các quy trình trong máy ảo cho mục đích bảo mật",
     "read-eula-description": "Hãy xem xét đọc thỏa thuận người dùng cuối và tuyên bố quyền riêng tư trước khi sử dụng bản phân phối",
@@ -412,9 +417,5 @@
     "years_old": "tuổi",
     "zorin-pro-description": "Có một phiên bản 'Zorin Pro' với các bố cục giao diện người dùng bổ sung và hỗ trợ kỹ thuật.",
     "zorinos-census-description": "Nếu không gỡ cài đặt hoặc loại trừ trong quá trình cài đặt, công cụ 'zorin-os-census' sẽ ping các máy chủ của nhà sản xuất cho các mục đích thống kê.",
-    "zorinos-description": "Zorin OS là bản phân phối tập trung cho người mới bắt đầu với giao diện người dùng giống Windows",
-    "glossary-live-mode": "Chế độ Live",
-    "glossary-live-mode-definition": "Phương tiện cài đặt sẽ khởi động phiên bản chỉ đọc để bạn có thể kiểm tra trước khi cài đặt.",
-    "glossary-immutable-system-approach-definition": "Các bản phân phối Linux với khái niệm này đảm bảo rằng các thành phần vận hành cốt lõi của chúng không bị thao túng. Điều này cho phép cập nhật hệ thống đáng tin cậy và an toàn.",
-    "glossary-immutable-system-approach": "cách tiếp cận 'immutable system'"
+    "zorinos-description": "Zorin OS là bản phân phối tập trung cho người mới bắt đầu với giao diện người dùng giống Windows"
 }

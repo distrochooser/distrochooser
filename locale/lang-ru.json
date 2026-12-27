@@ -119,6 +119,10 @@
     "general-remark-additional-eula-facette-privacy-no-connections-unless-wanted-description": "При установке следует внимательно ознакомиться с политикой конфиденциальности дистрибутива",
     "gentoo-description": "Gentoo — гибкий дистрибутив для продвинутых пользователей",
     "give_your_feedback": "Какие-нибудь отзывы?",
+    "glossary-immutable-system-approach": "'immutable system' подход",
+    "glossary-immutable-system-approach-definition": "Дистрибутивы Linux с этой концепцией гарантируют, что их основные операционные компоненты не изменяются. Это позволяет надежно и безопасно обновлять систему.",
+    "glossary-live-mode": "Режим Live",
+    "glossary-live-mode-definition": "Носитель установки запускает доступную только для чтения версию, чтобы ты мог протестировать ее до установки.",
     "glossary-page-title": "Глоссарий",
     "glossary-point-release": "точечный релиз",
     "glossary-point-release-definition": "Крупные обновления собираются в пакет версии (например, с 1.0 до 2.0) и будут выпущены в определенную дату.",
@@ -290,6 +294,7 @@
     "privacy-usage-description": "Я хочу использовать Linux для анонимного пользования Интернетом.",
     "privacy_page_external_link": "внешняя ссылка",
     "professional-usage-description": "Я могу искать и исправлять большинство неисправностей с компьютером сам",
+    "project-information": "Информация о проекте",
     "proprietary-okay-when-working-description": "Меня устраивают несвободные лицензии до тех пор, пока моя система работает",
     "qubesos-description": "Qubes OS выполняет процессы в виртуальных машинах ради безопасности",
     "read-eula-description": "Подумай о прочтении соглашений конечного пользователя и заявлений о конфиденциальности перед использованием дистрибутива",
@@ -412,9 +417,5 @@
     "years_old": "лет",
     "zorin-pro-description": "Есть вариант 'Zorin Pro' с дополнительными макетами пользовательского интерфейса и технической поддержкой.",
     "zorinos-census-description": "Если 'zorin-os-census' не удален и не исключен во время установки, инструмент 'zorin-os-census' будет пинговать серверы производителя в статистических целях.",
-    "zorinos-description": "Zorin OS — дистрибутив с пользовательским интерфейсом как в Windows для начинающих",
-    "glossary-live-mode": "Режим Live",
-    "glossary-live-mode-definition": "Носитель установки запускает доступную только для чтения версию, чтобы ты мог протестировать ее до установки.",
-    "glossary-immutable-system-approach-definition": "Дистрибутивы Linux с этой концепцией гарантируют, что их основные операционные компоненты не изменяются. Это позволяет надежно и безопасно обновлять систему.",
-    "glossary-immutable-system-approach": "'immutable system' подход"
+    "zorinos-description": "Zorin OS — дистрибутив с пользовательским интерфейсом как в Windows для начинающих"
 }
