@@ -55,7 +55,7 @@ const computedValue = computed(() => sessionStore.__i(props.translationKey))
 
 const computedValueWithGlossary = computed((): TextPart[] => {
   let parts = getTextPartsWithGlossary(computedValue.value, null, [])
-  if (sessionStore.session.glossary.length == 0) {
+  if (!sessionStore.session || sessionStore.session.glossary.length == 0) {
     return parts
   }
   return getTextPartsWithGlossary(computedValue.value, new RegExp(/glossary:[a-z\-]+/, "gm"), sessionStore.session.glossary)

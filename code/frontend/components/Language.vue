@@ -16,7 +16,7 @@ You should have received a copy of the GNU Affero General Public License
 along with this program.  If not, see <http://www.gnu.org/licenses/>.
 -->
 <template>
-    <ul class="dropdown-menu">
+    <ul class="dropdown-menu w-100">
         <li v-for="(key, index) in Object.keys(store.session.languageCodes)" :key="index">
             <a class="dropdown-item" href="#" v-on:click.prevent="store.changeLanguage(key)">
                 {{ store.session.languageCodes[key] }}
