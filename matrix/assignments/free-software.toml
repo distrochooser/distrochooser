@@ -78,7 +78,8 @@ facettes = ["license-open-source", "proprietary-okay-when-working"]
 choosables = [
     "mxlinux",
     "manjaro",
-    "zorinos"
+    "zorinos",
+    "emmabuntus"
 ]
 how = "positive"
 sources = [
@@ -87,6 +88,7 @@ sources = [
     "manjaro;https://wiki.manjaro.org/index.php?title=Manjaro_Settings_Manager",
     "mxlinux;https://mxlinux.org/wiki/antix/help-amd-ati-and-nvidia-installers/",
     "zorinos;https://help.zorin.com/docs/hardware/activate-nvidia-drivers/",
+    "emmabuntus;https://emmabuntus.org/emmabuntus-debian-edition-5-installation-guide/#Installing_non-free_software"
 ]
 
 [assignment.nonfree-option-runtime-level]
@@ -95,7 +97,8 @@ choosables = [
     "mint",
     "manjaro",
     "mxlinux",
-    "zorinos"
+    "zorinos",
+    "emmabuntus"
 ]
 how = "positive"
 sources = [
@@ -103,7 +106,8 @@ sources = [
     "mint;https://linuxmint-installation-guide.readthedocs.io/en/latest/codecs.html",
     "manjaro;https://wiki.manjaro.org/index.php?title=Manjaro_Settings_Manager",
     "mxlinux;https://mxlinux.org/wiki/antix/help-amd-ati-and-nvidia-installers/",
-    "zorinos;https://help.zorin.com/docs/hardware/activate-nvidia-drivers/"
+    "zorinos;https://help.zorin.com/docs/hardware/activate-nvidia-drivers/",
+    "emmabuntus;https://emmabuntus.org/emmabuntus-debian-edition-5-installation-guide/#Installing_non-free_software"
 ]
 
 # Distros requiring "manual" actions
