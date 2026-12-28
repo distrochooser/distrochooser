@@ -1,0 +1,44 @@
+# distrochooser
+# Copyright (C) 2014-2026 Christoph Müller <distrochooser@chmr.eu>
+# 
+# This program is free software: you can redistribute it and/or modify
+# it under the terms of the GNU Affero General Public License as published by
+# the Free Software Foundation, either version 3 of the License, or
+# (at your option) any later version.
+# 
+# This program is distributed in the hope that it will be useful,
+# but WITHOUT ANY WARRANTY; without even the implied warranty of
+# MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+# GNU Affero General Public License for more details.
+# 
+# You should have received a copy of the GNU Affero General Public License
+# along with this program.  If not, see <http://www.gnu.org/licenses/>.
+
+# Base list: echo $(ls  *.json | grep "lang-" | sed "s/.json//g" | sed "s/lang-//g") | sed "s/ /,/g"
+
+[[meta]]
+choosable="ubuntu"
+meta_name = "languages"
+meta_value = "az,de,el,en,es,fi,fr,he,id,it,ja,nl,pl,pt,ru,sl,sv,th,tr,vi,zh-hans,zh-hant"
+
+# We orient here on the approach
+# of the Wikipedia page
+# which uses the installer languages 
+# https://en.wikipedia.org/wiki/Debian#cite_note-4
+[[meta]]
+choosable="debian"
+meta_name = "languages"
+meta_value = "az,de,el,en,es,fi,fr,he,it,ja,nl,pl,pt,ru,sl,sv,th,tr,vi,zh-hans,zh-hant"
+meta_source [
+    "https://d-i.debian.org/doc/languages.html"
+]
+
+# Even as there might be a "more", I will stick to available information here
+[[meta]]
+choosable="tails"
+meta_name = "languages"
+meta_value = "en,fr,de,id,pt,ru,zh-hans,tr,es"
+meta_source  = [
+    "https://tails.net/doc/about/features/#index6h1",
+    "https://tails.net/contribute/how/translate/"
+]

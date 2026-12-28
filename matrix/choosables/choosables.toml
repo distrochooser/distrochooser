@@ -48,11 +48,6 @@ choosable="ubuntu"
 meta_name = "operational_center"
 meta_value = "gb"
 
-[[meta]]
-choosable="ubuntu"
-meta_name = "languages"
-meta_value = "en"
-
 # https://documentation.ubuntu.com/project/how-ubuntu-is-made/concepts/supported-architectures/
 # i386 is ommitted due to https://documentation.ubuntu.com/project/how-ubuntu-is-made/concepts/supported-architectures/#id3
 [[meta]]
@@ -96,11 +91,6 @@ choosable="debian"
 meta_name = "operational_center"
 meta_value = "us"
 
-[[meta]]
-choosable="debian"
-meta_name = "languages"
-meta_value = "en"
-
 
 
 [choosable.tails]
@@ -137,11 +127,6 @@ meta_value = "2009-06-23"
 choosable="tails"
 meta_name = "operational_center"
 meta_value = "us"
-
-[[meta]]
-choosable="tails"
-meta_name = "languages"
-meta_value = "en"
 
 
 
@@ -1330,6 +1315,11 @@ meta_value = "amd64,x86"
 
 [choosable.parrot]
 name = "Parrot OS"
+
+[[meta]]
+choosable="parrot"
+meta_name = "variant"
+meta_value = "Security Edition, Home Edition"
 
 [[meta]]
 choosable="parrot"
