@@ -42,3 +42,15 @@ meta_source  = [
     "https://tails.net/doc/about/features/#index6h1",
     "https://tails.net/contribute/how/translate/"
 ]
+
+# Deriving the list of languages from the translation teams
+[[meta]]
+choosable="opensuse"
+meta_name = "languages"
+meta_value = "de,el,en,es,fi,fr,he,id,it,ja,nl,pl,pt,ru,sl,sv,th,tr,vi,zh-hans,zh-hant"
+meta_source  = [
+    "https://en.opensuse.org/openSUSE:Localization_team",
+    "https://doc.opensuse.org/documentation/leap/archive/42.2/startup/html/book.opensuse.startup/cha.inst.html"
+]
+
+
