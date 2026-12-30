@@ -142,7 +142,7 @@ class Command(BaseCommand):
             f"Created/ updated {len(new_behaviours)} behaviours. In DB={FacetteBehaviour.objects.all().count()}"
         )
         logger.info(
-            f"Created/ updated {len(new_glossaries)} glosssaries. In DB={Glossary.objects.all().count()}"
+            f"Created/ updated {len(new_glossaries)} glossaries. In DB={Glossary.objects.all().count()}"
         )
 
     def get_or_default(self, prop: str, raw: Dict) -> Any:
