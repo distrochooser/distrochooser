@@ -990,11 +990,6 @@ choosable="deepin"
 meta_name = "operational_center"
 meta_value = "cn"
 
-[[meta]]
-choosable="deepin"
-meta_name = "languages"
-meta_value = "en"
-
 [choosable.asahi]
 name = "Asahi"
 
@@ -1183,12 +1178,6 @@ meta_value = "amd64"
 choosable="parrot"
 meta_name = "operational_center"
 meta_value = "it"
-
-[[meta]]
-choosable="parrot"
-meta_name = "languages"
-meta_value = "en"
-
 [choosable.slackware]
 name = "Slackware"
 
