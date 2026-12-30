@@ -68,9 +68,9 @@ class MetaFilterWidgetElement:
     ) -> FacetteAssignment | None:
         if "LANGUAGES" not in obj.meta:
             return None
-        matches = (
-            "LANGUAGES" in obj.meta
-            and session.language_code in obj.meta["LANGUAGES"].meta_value
+        matches = "LANGUAGES" in obj.meta and (
+            session.language_code in obj.meta["LANGUAGES"].meta_value
+            or obj.meta["LANGUAGES"].meta_value == "__all__"
         )
         result = FacetteAssignment(
             catalogue_id=f"{self.cell_name}_{obj.catalogue_id}",
