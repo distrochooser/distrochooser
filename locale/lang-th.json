@@ -172,6 +172,7 @@
     "installation-facettes-shell-facette-many-preselections-description": "จำนวนซอฟต์แวร์ที่ติดตั้งขึ้นอยู่กับการเลือกผ่านการติดตั้งแบบเทอร์มินัล",
     "installation-guiding-page-text": "บางการแจกจ่ายใช้โปรแกรมตั้งค่าสำหรับการติดตั้ง ในขณะที่บางโปรแกรมอนุญาตให้ผู้ใช้กำหนดค่าระบบได้อย่างอิสระ คุณต้องการอะไร?",
     "installation-guiding-page-title": "การติดตั้ง: ความช่วยเหลือ",
+    "installation-presets-gui-facette-many-choices-gui-description": "ตัวติดตั้งรองรับค่าที่ตั้งไว้ล่วงหน้าในระหว่างกระบวนการติดตั้งแบบกราฟิก",
     "installation-presets-page-gui-facette-many-choices-gui-description": "การตั้งค่าจำนวนมากสามารถทำได้ผ่านส่วนติดต่อแบบกราฟิก",
     "installation-presets-page-help": "มีหลายแนวทางในการติดตั้ง Linux distribution บางตัวอาจต้องใช้ความเชี่ยวชาญใน Linux มากกว่า ในขณะที่บางตัวมีวิธีที่ง่ายกว่าและเหมาะสำหรับผู้ใช้ใหม่",
     "installation-presets-page-text": "คุณต้องการปรับแต่งการตั้งค่าด้วยตัวเองมากแค่ไหนระหว่างการติดตั้ง? และค่าการตั้งค่าควรถูกเติมด้วยค่าเริ่มต้นมากน้อยเพียงใด?",

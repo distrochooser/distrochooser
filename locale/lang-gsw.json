@@ -172,6 +172,7 @@
     "installation-facettes-shell-facette-many-preselections-description": "D Menge a installierte Software isch basierend uf de Uswahl, wo bi de terminalbasierte Installatión gmacht worde isch.",
     "installation-guiding-page-text": "Einige Linux-Distributione bruuched Installationsprogramm für d'Installierig, anderi lünd de Benutzer de System frei konfiguriere. Was bruuched Sie?",
     "installation-guiding-page-title": "Installation: Hilf",
+    "installation-presets-gui-facette-many-choices-gui-description": "De Installer unterstützt bi de grafische Installazion mit Presets",
     "installation-presets-page-gui-facette-many-choices-gui-description": "Vill Iistellige chönd über en grafische Interface gmacht werde",
     "installation-presets-page-help": "Es git mehri Aasätz, wie mer Linux Distributione installiert. Manche bruched meh Sachchändnis in Linux, wärend anderi eifacher sind und bsunders nöie Nutzer passet.",
     "installation-presets-page-text": "Wie vill Iistellige wötsch Du sälber bi de Installation aapasse? Wie vill Konfigurationsvariable sötted mit Standardwärte gfüllet werde?",

@@ -170,6 +170,7 @@
     "installation-facettes-shell-facette-many-preselections-description": "Jumlah perangkat lunak yang terinstal didasarkan pada pilihan yang dibuat dari instalasi berbasis terminal",
     "installation-guiding-page-text": "Beberapa distribusi menggunakan program pengaturan untuk instalasi, sementara yang lain memungkinkan pengguna untuk mengkonfigurasi sistem secara bebas. Apa yang kamu butuhkan?",
     "installation-guiding-page-title": "Instalasi: Bantuan",
+    "installation-presets-gui-facette-many-choices-gui-description": "Instaler mendukung prasetel selama proses instalasi grafis",
     "installation-presets-page-gui-facette-many-choices-gui-description": "Banyak pengaturan yang dapat dilakukan dengan tampilan antarmuka grafis",
     "installation-presets-page-help": "Ada beberapa pendekatan tentang cara menginstal distribusi Linux. Beberapa mungkin memerlukan keahlian lebih dalam Linux sementara yang lain menghasilkan cara yang lebih sederhana dan lebih cocok untuk pengguna baru.",
     "installation-presets-page-text": "Berapa banyak pengaturan yang ingin anda lakukan sendiri selama instalasi? Berapa banyak pengaturan variabel yang harus diisi dengan nilai awal?",

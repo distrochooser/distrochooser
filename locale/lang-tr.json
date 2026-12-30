@@ -170,6 +170,7 @@
     "installation-facettes-shell-facette-many-preselections-description": "Yüklenen yazılım miktarı, terminal tabanlı kurulumdan yapılan bir seçime dayanmaktadır",
     "installation-guiding-page-text": "Bazı dağıtımlar kurulum için kurulum programları kullanır, diğerleri kullanıcının sistemi serbestçe yapılandırmasına izin verir. Ne ihtiyacın var?",
     "installation-guiding-page-title": "Kurulum: Yardım",
+    "installation-presets-gui-facette-many-choices-gui-description": "Kurulum arayüzü, grafiksel kurulum işlemi sırasında ön ayarları destekler",
     "installation-presets-page-gui-facette-many-choices-gui-description": "Grafik arayüzü üzerinden birçok ayar yapılabilir",
     "installation-presets-page-help": "Linux dağıtımlarını nasıl kuracağınıza dair birden fazla yaklaşım vardır. Bazıları Linux konusunda daha fazla uzmanlık gerektirebilirken diğerleri yeni kullanıcılar için daha uygun, daha basit bir yolla sonuçlanabilir.",
     "installation-presets-page-text": "Kurulum sırasında kendi başınıza kaç ayar yapmak istersiniz? Varsayılan değerlerle kaç yapılandırma değişkeni doldurulmalıdır?",

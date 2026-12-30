@@ -170,6 +170,7 @@
     "installation-facettes-shell-facette-many-preselections-description": "Mängden installerad programvara baseras på ett val som görs från den terminalbaserade installationen.",
     "installation-guiding-page-text": "Vissa distributioner använder installationsprogram för installationen, andra låter användaren konfigurera systemet fritt. Vad behöver du?",
     "installation-guiding-page-title": "Installation: Hjälp",
+    "installation-presets-gui-facette-many-choices-gui-description": "Installatorn stöder förinställningar under den grafiska installationsprocessen",
     "installation-presets-page-gui-facette-many-choices-gui-description": "Många inställningar kan göras via ett grafiskt gränssnitt",
     "installation-presets-page-help": "Det finns flera sätt att installera Linux-distributioner. Vissa kan kräva mer expertis inom Linux medan andra är enklare och mer lämpliga för nya användare.",
     "installation-presets-page-text": "Hur många inställningar vill du anpassa själv under installationen? Hur många konfigurationsvariabler ska fyllas med standardvärden?",

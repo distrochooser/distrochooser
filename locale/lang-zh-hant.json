@@ -170,6 +170,7 @@
     "installation-facettes-shell-facette-many-preselections-description": "安裝的軟體數量取決於終端安裝的選擇",
     "installation-guiding-page-text": "有些發行版使用設定程序進行安裝，而另一些則允許用戶自由配置系統。你需要什麼？",
     "installation-guiding-page-title": "安裝：協助",
+    "installation-presets-gui-facette-many-choices-gui-description": "安裝程式在圖形安裝過程中支援使用預設配置",
     "installation-presets-page-gui-facette-many-choices-gui-description": "許多設定可以透過圖形介面完成",
     "installation-presets-page-help": "安裝 Linux Linux 發行版有多種方法。有些可能需要更多 Linux 專業知識，而有些則更適合新用戶採用更簡單的方法。",
     "installation-presets-page-text": "在安裝過程中您希望自己調整多少設定？多少個配置變數應該填充預設值？",

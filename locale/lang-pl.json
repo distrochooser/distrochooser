@@ -170,6 +170,7 @@
     "installation-facettes-shell-facette-many-preselections-description": "Ilość zainstalowanego oprogramowania jest oparta na wyborze dokonanym podczas instalacji na terminalu",
     "installation-guiding-page-text": "Niektóre dystrybucje używają programów instalacyjnych, inne pozwalają użytkownikowi swobodnie skonfigurować system. Czego potrzebujesz?",
     "installation-guiding-page-title": "Instalacja: Pomoc",
+    "installation-presets-gui-facette-many-choices-gui-description": "Instalator wspiera ustawienia wstępne podczas graficznego procesu instalacji.",
     "installation-presets-page-gui-facette-many-choices-gui-description": "Wiele ustawień można wykonać za pomocą interfejsu graficznego",
     "installation-presets-page-help": "Istnieje wiele podejść do instalacji dystrybucji Linuksa. Niektóre z nich mogą wymagać większej wiedzy na temat Linuksa, podczas gdy inne skutkują prostszym sposobem, bardziej odpowiednim dla nowych użytkowników.",
     "installation-presets-page-text": "Ile ustawień chcesz zmienić samodzielnie podczas instalacji? A ile ustawień powinno być skonfigurowanych domyślnie?",

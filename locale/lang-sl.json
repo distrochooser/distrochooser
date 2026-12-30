@@ -170,6 +170,7 @@
     "installation-facettes-shell-facette-many-preselections-description": "Količina nameščene programske opreme temelji na izbiri, opravljeni med namestitvijo v terminalu",
     "installation-guiding-page-text": "Nekatere distribucije uporabljajo namestitvena programa, druge pa uporabniku dovolijo brezplačno konfiguriranje sistema. Kaj potrebuješ?",
     "installation-guiding-page-title": "Namestitev: Pomoč",
+    "installation-presets-gui-facette-many-choices-gui-description": "Namestilnik podpira prednastavitve med grafičnim procesom namestitve.",
     "installation-presets-page-gui-facette-many-choices-gui-description": "Številne nastavitve je mogoče izvesti prek grafičnega vmesnika",
     "installation-presets-page-help": "Obstaja več pristopov k namestitvi distribucij Linuxa. Nekateri morda zahtevajo več strokovnega znanja o Linuxu, medtem ko drugi ponujajo preprostejši način, ki je bolj primeren za nove uporabnike.",
     "installation-presets-page-text": "Koliko nastavitev želite sami prilagoditi med namestitvijo? Koliko spremenljivk konfiguracije je treba napolniti s privzetimi vrednostmi?",

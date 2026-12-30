@@ -170,6 +170,7 @@
     "installation-facettes-shell-facette-many-preselections-description": "Asennettava ohjelmistovalikoima määräytyy päätteessä tehtävien valintojen mukaan",
     "installation-guiding-page-text": "Jotkin jakauma käyttää asennusohjelmia, toiset sallivat käyttäjän konfiguroida järjestelmä vapaasti. Mitä tarvitset?",
     "installation-guiding-page-title": "Asennus: Apua",
+    "installation-presets-gui-facette-many-choices-gui-description": "Asennusohjelma tukee esiasetuksia graafisen asennusprosessin aikana",
     "installation-presets-page-gui-facette-many-choices-gui-description": "Monet asetukset voidaan tehdä graafisen käyttöliittymän kautta",
     "installation-presets-page-help": "Linux-jakelun voi asentaa monin eri tavoin. Jotkin jakelut vaativat aiempaa osaamista, kun taas toiset asentuvat helposti ja sopivat paremmin uusille käyttäjille.",
     "installation-presets-page-text": "Kuinka monia asetuksia toivot säätäväsi itse asennuksen aikana? Kuinka monia asetuksia tulisi olla täytettynä valmiiksi vakioasetuksin?",

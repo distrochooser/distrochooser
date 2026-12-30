@@ -170,6 +170,7 @@
     "installation-facettes-shell-facette-many-preselections-description": "Der Umfang an installierter Software hängt von den Entscheidungen in der konsolenbasierten Installation ab.",
     "installation-guiding-page-text": "Manche Distributionen nutzen Installationsprogramme, andere lassen den Benutzer das System frei konfigurieren. Was brauchst du?",
     "installation-guiding-page-title": "Installation: Hilfe",
+    "installation-presets-gui-facette-many-choices-gui-description": "Der Installer unterstützt bei dem grafischen Installationsprozess mit voreingestellten Werten.",
     "installation-presets-page-gui-facette-many-choices-gui-description": "Viele Einstellungen können in einer Systemsteuerung festgelegt werden.",
     "installation-presets-page-help": "Es gibt verschiedene Ansätze, wie man Linux-Distributionen installiert. Einige erfordern mehr Linux-Kenntnisse, während andere einen einfacheren Weg bieten, der für neue Benutzer besser geeignet ist.",
     "installation-presets-page-text": "Wie viele der Einstellungsmöglichkeiten bei der Installation sollten vorbelegt sein?",

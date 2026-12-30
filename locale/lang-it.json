@@ -170,6 +170,7 @@
     "installation-facettes-shell-facette-many-preselections-description": "La quantità di software installato si basa su una selezione effettuata dall'installazione basata sul terminale.",
     "installation-guiding-page-text": "Alcune distribuzioni usano programmi di installazione, altre permettono all'utente di configurare liberamente il sistema. Di cosa hai bisogno?",
     "installation-guiding-page-title": "Installazione: Aiuto",
+    "installation-presets-gui-facette-many-choices-gui-description": "L'installer supporta i preset durante il processo di installazione grafica",
     "installation-presets-page-gui-facette-many-choices-gui-description": "Molte impostazioni possono essere eseguite tramite un'interfaccia grafica",
     "installation-presets-page-help": "Esistono diversi approcci su come installare le distribuzioni Linux. Alcuni potrebbero richiedere una maggiore esperienza in Linux, mentre altri risultano più semplici e adatti ai nuovi utenti.",
     "installation-presets-page-text": "Quante impostazioni desideri modificare da solo durante l'installazione? Quante variabili di configurazione devono essere riempite con valori predefiniti?",

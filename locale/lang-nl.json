@@ -170,6 +170,7 @@
     "installation-facettes-shell-facette-many-preselections-description": "De hoeveelheid geïnstalleerde software is gebaseerd op een selectie die is gemaakt tijdens de terminalinstallatie",
     "installation-guiding-page-text": "Sommige distributies gebruiken installatieprogramma's, andere laten de gebruiker het systeem vrij configureren. Wat heb je nodig?",
     "installation-guiding-page-title": "Installatie: Hulp",
+    "installation-presets-gui-facette-many-choices-gui-description": "De installator ondersteunt presets tijdens het grafische installatieproces",
     "installation-presets-page-gui-facette-many-choices-gui-description": "Veel instellingen kunnen via een grafische interface worden gedaan",
     "installation-presets-page-help": "Er zijn verschillende manieren om Linux-distributies te installeren. Sommige vereisen mogelijk meer Linux-expertise, terwijl andere een eenvoudigere manier opleveren die geschikter is voor nieuwe gebruikers.",
     "installation-presets-page-text": "Hoeveel instellingen wilt je zelf aanpassen tijdens de installatie? Hoeveel configuratievariabelen zouden al ingevuld moeten zijn met standaardwaarden?",
