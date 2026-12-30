@@ -16,10 +16,11 @@
 
 # Base list: echo $(ls  *.json | grep "lang-" | sed "s/.json//g" | sed "s/lang-//g") | sed "s/ /,/g"
 
+# FIXME: Assumption All
 [[meta]]
 choosable="ubuntu"
 meta_name = "languages"
-meta_value = "az,de,el,en,es,fi,fr,he,id,it,ja,nl,pl,pt,ru,sl,sv,th,tr,vi,zh-hans,zh-hant"
+meta_value = "__all__"
 
 # We orient here on the approach
 # of the Wikipedia page
@@ -28,8 +29,8 @@ meta_value = "az,de,el,en,es,fi,fr,he,id,it,ja,nl,pl,pt,ru,sl,sv,th,tr,vi,zh-han
 [[meta]]
 choosable="debian"
 meta_name = "languages"
-meta_value = "az,de,el,en,es,fi,fr,he,it,ja,nl,pl,pt,ru,sl,sv,th,tr,vi,zh-hans,zh-hant"
-meta_source [
+meta_value = "de,el,en,es,fi,fr,he,it,ja,nl,pl,pt,ru,sl,sv,th,tr,vi,zh-hans,zh-hant"
+meta_source = [
     "https://d-i.debian.org/doc/languages.html"
 ]
 
@@ -53,4 +54,168 @@ meta_source  = [
     "https://doc.opensuse.org/documentation/leap/archive/42.2/startup/html/book.opensuse.startup/cha.inst.html"
 ]
 
+# FIXME: Assumption like Ubuntu: All
+[[meta]]
+choosable="debian"
+meta_name = "languages"
+meta_value = "__all__"
+meta_source  = [
+    "https://d-i.debian.org/doc/languages.html"
+]
 
+[[meta]]
+choosable="devuan"
+meta_name = "languages"
+meta_value = "__all__"
+meta_source  = [
+]
+
+# Deriving the list of languages fromt he manuals available
+[[meta]]
+choosable="mxlinux"
+meta_name = "languages"
+meta_value = "en,nl,de,el,id,es,fr,it,ja,pl,pt,ru,tr,zh-hans"
+meta_source  = [
+    "https://mxlinux.org/manuals/"
+]
+
+# Building blocks distro's are mapped with all here
+# Arch's Language support depends highly on what the user installs
+[[meta]]
+choosable="arch"
+meta_name = "languages"
+meta_value = "__all__"
+meta_source  = [
+    "https://mxlinux.org/manuals/"
+]
+
+[[meta]]
+choosable="gentoo"
+meta_name = "languages"
+meta_value = "__all__"
+
+[[meta]]
+choosable="nixos"
+meta_name = "languages"
+meta_value = "__all__"
+
+[[meta]]
+choosable="artix"
+meta_name = "languages"
+meta_value = "__all__"
+
+# Below mapped choosables are in doubt mapped with __all__ unless something else is known
+
+
+[[meta]]
+choosable="mint"
+meta_name = "languages"
+meta_value = "__all__"
+
+[[meta]]
+choosable="manjaro"
+meta_name = "languages"
+meta_value = "__all__"
+
+[[meta]]
+choosable="solus"
+meta_name = "languages"
+meta_value = "__all__"
+
+[[meta]]
+choosable="pclinuxos"
+meta_name = "languages"
+meta_value = "__all__"
+
+[[meta]]
+choosable="rocky"
+meta_name = "languages"
+meta_value = "__all__"
+
+[[meta]]
+choosable="rhel"
+meta_name = "languages"
+meta_value = "__all__"
+
+[[meta]]
+choosable="fedora"
+meta_name = "languages"
+meta_value = "__all__"
+
+[[meta]]
+choosable="knoppix"
+meta_name = "languages"
+meta_value = "__all__"
+
+[[meta]]
+choosable="cruxlinux"
+meta_name = "languages"
+meta_value = "__all__"
+
+[[meta]]
+choosable="zorinos"
+meta_name = "languages"
+meta_value = "__all__"
+
+[[meta]]
+choosable="elementaryos"
+meta_name = "languages"
+meta_value = "__all__"
+
+[[meta]]
+choosable="qubesos"
+meta_name = "languages"
+meta_value = "__all__"
+
+[[meta]]
+choosable="qubesos"
+meta_name = "languages"
+meta_value = "__all__"
+
+[[meta]]
+choosable="xubuntu"
+meta_name = "languages"
+meta_value = "__all__"
+
+[[meta]]
+choosable="xubuntu"
+meta_name = "languages"
+meta_value = "__all__"
+
+[[meta]]
+choosable="lubuntu"
+meta_name = "languages"
+meta_value = "__all__"
+
+[[meta]]
+choosable="ubuntumate"
+meta_name = "languages"
+meta_value = "__all__"
+
+[[meta]]
+choosable="void"
+meta_name = "languages"
+meta_value = "__all__"
+meta_source = [
+    "https://docs.voidlinux.org/config/locales.html"
+]
+
+[[meta]]
+choosable="kubuntu"
+meta_name = "languages"
+meta_value = "__all__"
+
+[[meta]]
+choosable="popos"
+meta_name = "languages"
+meta_value = "__all__"
+
+[[meta]]
+choosable="parrot"
+meta_name = "languages"
+meta_value = "__all__"
+
+[[meta]]
+choosable="deepin"
+meta_name = "languages"
+meta_value = "__all__"

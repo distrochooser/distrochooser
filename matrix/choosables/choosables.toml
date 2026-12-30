@@ -109,7 +109,7 @@ meta_value = "white"
 
 # https://tails.net/doc/about/requirements/
 [[meta]]
-choosable="debian"
+choosable="tails"
 meta_name = "archs"
 meta_value = "amd64"
 
@@ -159,13 +159,6 @@ choosable="devuan"
 meta_name = "age"
 meta_value = "2016-05-03"
 
-[[meta]]
-choosable="devuan"
-meta_name = "languages"
-meta_value = "en"
-
-
-
 [choosable.arch]
 name = "Arch"
 
@@ -194,12 +187,6 @@ meta_value = "https://www.archlinux.org/"
 choosable="arch"
 meta_name = "age"
 meta_value = "2002-03-11"
-
-[[meta]]
-choosable="arch"
-meta_name = "languages"
-meta_value = "en"
-
 
 
 [choosable.mint]
@@ -236,13 +223,6 @@ choosable="mint"
 meta_name = "operational_center"
 meta_value = "fr"
 
-[[meta]]
-choosable="mint"
-meta_name = "languages"
-meta_value = "en"
-
-
-
 [choosable.opensuse]
 name = "openSUSE"
 
@@ -267,11 +247,6 @@ meta_value = "1993-03-01"
 choosable="opensuse"
 meta_name = "operational_center"
 meta_value = "lu"
-
-[[meta]]
-choosable="opensuse"
-meta_name = "languages"
-meta_value = "en"
 
 [[meta]]
 choosable="opensuse"
@@ -331,13 +306,6 @@ choosable="solus"
 meta_name = "age"
 meta_value = "2015-12-27"
 
-[[meta]]
-choosable="solus"
-meta_name = "languages"
-meta_value = "en"
-
-
-
 [choosable.manjaro]
 name = "Manjaro"
 
@@ -371,12 +339,6 @@ meta_value = "2011-06-11"
 choosable="manjaro"
 meta_name = "operational_center"
 meta_value = "de"
-
-[[meta]]
-choosable="manjaro"
-meta_name = "languages"
-meta_value = "en"
-
 
 
 [choosable.pclinuxos]
@@ -414,13 +376,6 @@ choosable="pclinuxos"
 meta_name = "operational_center"
 meta_value = "us"
 
-[[meta]]
-choosable="pclinuxos"
-meta_name = "languages"
-meta_value = "en"
-
-
-
 [choosable.rocky]
 name = "Rocky Linux"
 
@@ -454,13 +409,6 @@ meta_value = "2021-03-01"
 choosable="rocky"
 meta_name = "operational_center"
 meta_value = "us"
-
-[[meta]]
-choosable="rocky"
-meta_name = "languages"
-meta_value = "en"
-
-
 
 [choosable.rhel]
 name = "Red Hat Enterprise Linux (RHEL)"
@@ -497,13 +445,6 @@ choosable="rhel"
 meta_name = "operational_center"
 meta_value = "us"
 
-[[meta]]
-choosable="rhel"
-meta_name = "languages"
-meta_value = "en"
-
-
-
 [choosable.mxlinux]
 name = "MX Linux"
 
@@ -532,13 +473,6 @@ meta_value = "https://mxlinux.org/"
 choosable="mxlinux"
 meta_name = "age"
 meta_value = "2003-11-04"
-
-[[meta]]
-choosable="mxlinux"
-meta_name = "languages"
-meta_value = "en"
-
-
 
 [choosable.fedora]
 name = "Fedora"
@@ -575,13 +509,6 @@ choosable="fedora"
 meta_name = "operational_center"
 meta_value = "us"
 
-[[meta]]
-choosable="fedora"
-meta_name = "languages"
-meta_value = "en"
-
-
-
 [choosable.gentoo]
 name = "Gentoo"
 
@@ -615,13 +542,6 @@ meta_value = "2002-03-31"
 choosable="gentoo"
 meta_name = "operational_center"
 meta_value = "us"
-
-[[meta]]
-choosable="gentoo"
-meta_name = "languages"
-meta_value = "en"
-
-
 
 [choosable.knoppix]
 name = "Knoppix"
@@ -657,13 +577,6 @@ choosable="knoppix"
 meta_name = "operational_center"
 meta_value = "de"
 
-[[meta]]
-choosable="knoppix"
-meta_name = "languages"
-meta_value = "en"
-
-
-
 [choosable.cruxlinux]
 name = "Crux Linux"
 
@@ -687,11 +600,6 @@ meta_value = "amd64"
 choosable="cruxlinux"
 meta_name = "website"
 meta_value = "https://crux.nu/"
-
-[[meta]]
-choosable="cruxlinux"
-meta_name = "languages"
-meta_value = "en"
 
 
 
@@ -729,13 +637,6 @@ choosable="zorinos"
 meta_name = "operational_center"
 meta_value = "ie"
 
-[[meta]]
-choosable="zorinos"
-meta_name = "languages"
-meta_value = "en"
-
-
-
 [choosable.elementaryos]
 name = "elementary OS"
 
@@ -770,13 +671,6 @@ choosable="elementaryos"
 meta_name = "operational_center"
 meta_value = "us"
 
-[[meta]]
-choosable="elementaryos"
-meta_name = "languages"
-meta_value = "en"
-
-
-
 [choosable.qubesos]
 name = "Qubes OS"
 
@@ -805,13 +699,6 @@ meta_value = "https://www.qubes-os.org/"
 choosable="qubesos"
 meta_name = "age"
 meta_value = "2012-09-03"
-
-[[meta]]
-choosable="qubesos"
-meta_name = "languages"
-meta_value = "en"
-
-
 
 [choosable.nixos]
 name = "NixOS"
@@ -842,13 +729,6 @@ choosable="nixos"
 meta_name = "age"
 meta_value = "2003-06-03"
 
-[[meta]]
-choosable="nixos"
-meta_name = "languages"
-meta_value = "en"
-
-
-
 [choosable.xubuntu]
 name = "Xubuntu"
 
@@ -877,13 +757,6 @@ meta_value = "https://xubuntu.org/"
 choosable="xubuntu"
 meta_name = "age"
 meta_value = "2006-06-23"
-
-[[meta]]
-choosable="xubuntu"
-meta_name = "languages"
-meta_value = "en"
-
-
 
 # Xubuntu has a Council
 # According to the docs, Xubuntu is trademarked by Canonical Ltd.
@@ -925,13 +798,6 @@ choosable="lubuntu"
 meta_name = "age"
 meta_value = "2008-10-01"
 
-[[meta]]
-choosable="lubuntu"
-meta_name = "languages"
-meta_value = "en"
-
-
-
 [choosable.ubuntumate]
 name = "Ubuntu MATE"
 
@@ -963,13 +829,6 @@ choosable="ubuntumate"
 meta_name = "age"
 meta_value = "2014-10-23"
 
-[[meta]]
-choosable="ubuntumate"
-meta_name = "languages"
-meta_value = "en"
-
-
-
 [choosable.void]
 name = "Void Linux"
 
@@ -999,13 +858,6 @@ choosable="void"
 meta_name = "age"
 meta_value = "2008-01-01"
 
-[[meta]]
-choosable="void"
-meta_name = "languages"
-meta_value = "en"
-
-
-
 [choosable.artix]
 name = "Artix"
 
@@ -1034,13 +886,6 @@ meta_value = "https://artixlinux.org/"
 choosable="artix"
 meta_name = "age"
 meta_value = "2017-01-01"
-
-[[meta]]
-choosable="artix"
-meta_name = "languages"
-meta_value = "en"
-
-
 
 [choosable.kubuntu]
 name = "Kubuntu"
@@ -1076,13 +921,6 @@ choosable="kubuntu"
 meta_name = "operational_center"
 meta_value = "us,de"
 
-[[meta]]
-choosable="kubuntu"
-meta_name = "languages"
-meta_value = "en"
-
-
-
 [choosable.popos]
 name = "Pop!_OS"
 
@@ -1117,13 +955,6 @@ meta_value = "2017-10-27"
 choosable="popos"
 meta_name = "operational_center"
 meta_value = "us"
-
-[[meta]]
-choosable="popos"
-meta_name = "languages"
-meta_value = "en"
-
-
 
 [choosable.deepin]
 name = "Deepin"
