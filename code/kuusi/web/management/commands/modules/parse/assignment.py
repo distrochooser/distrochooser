@@ -52,7 +52,7 @@ def create_assignments(
                 f"There is an old assignment with catalogue_id={element}. Attempting re-use"
             )
             new_assignment.pk = old_assignment.first().pk
-
+        new_assignment.variants = data["variants"] if "variants" in data else None
         new_assignment.save()
 
         # Allow shortcut with using "__all__" as a magic number to use all choosables
