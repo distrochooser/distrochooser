@@ -401,10 +401,15 @@ class ResultListWidgetSerializer(WidgetSerializer):
                 # as the assignments mapped by the choosable myight not be selected at all
                 if assignment.pk in user_selected_assignments:
                     is_variant_specific = assignment.variants is not None
-                    ignore_assignment = (
+                    ignore_assignment = False
+                    if is_variant_specific and choosable.virtual_variant is None:
+                        ignore_assignment = True
+                    if (
                         is_variant_specific
-                        and choosable.virtual_variant not in choosable.virtual_variant
-                    )
+                        and choosable.virtual_variant
+                        and choosable.virtual_variant not in assignment.variants
+                    ):
+                        ignore_assignment = True
                     # Make sure that there is not a assignments twice in the list per choosable
                     # But only if not already ignored
                     is_already_seen = False
