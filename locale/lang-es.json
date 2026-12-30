@@ -94,6 +94,8 @@
     "facette-no-guiding-cli-setup-description": "Prefiero configurar mi sistema sin un asistente de instalación directamente en la línea de comandos.",
     "fedora-description": "Fedora es una distribución respaldada por Red Hat con un gran enfoque en el software libre",
     "fedora-dnf-countme-description": "El sistema transmite información sobre la antigüedad de la instalación al actualizar paquetes",
+    "fedora_silverblue-description": "Fedora Silverblue es un enfoque de diseño atómico y contenedorizado para una distribución centrada en la estabilidad.",
+    "fedora_workstation-description": "Fedora es una distribución de Linux respaldada por Red Hat con un gran enfoque en el software libre",
     "feedback-page-bug": "Reporte de error",
     "feedback-page-feedback": "Comentarios de usuario",
     "feedback-page-help": "Compartimos aquí las actualizaciones sobre el feedback de los usuarios. Solo compartimos el feedback si el autor estuvo de acuerdo.",

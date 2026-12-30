@@ -96,6 +96,8 @@
     "facette-no-guiding-cli-setup-description": "Ich zieh vor, mini System ohni en Installations-Assistent direkt i de Befehls-Linie ufzsetze.",
     "fedora-description": "Fedora isch en vo Red Hat gstützti Linux-Distribution mit em grosse Fokus uf freii Software",
     "fedora-dnf-countme-description": "S System übermittlet d'Information über d'Installationszit bi Paket-Aktualisierige",
+    "fedora_silverblue-description": "Fedora Silverblue isch en Stabilitäts-fokussierti Linux-Distribution mit atomischem und containerisiertem Design-Aasatz.",
+    "fedora_workstation-description": "Fedora isch e Linux Distribution, wo vo Red Hat gstützt wird, und setzt stark uf freii Software.",
     "feedback-page-bug": "Fehlerbericht",
     "feedback-page-feedback": "Nutzer-Feedback",
     "feedback-page-help": "Mir teiled hie Updates zu em Feedback vo de User. Mir teiled Feedback nume, wänn de Ursprungsautor drdezue igwillt het.",

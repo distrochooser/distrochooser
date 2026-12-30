@@ -1,760 +1,786 @@
 # distrochooser
 # Copyright (C) 2014-2026 Christoph Müller <distrochooser@chmr.eu>
-# 
+#
 # This program is free software: you can redistribute it and/or modify
 # it under the terms of the GNU Affero General Public License as published by
 # the Free Software Foundation, either version 3 of the License, or
 # (at your option) any later version.
-# 
+#
 # This program is distributed in the hope that it will be useful,
 # but WITHOUT ANY WARRANTY; without even the implied warranty of
 # MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
 # GNU Affero General Public License for more details.
-# 
+#
 # You should have received a copy of the GNU Affero General Public License
 # along with this program.  If not, see <http://www.gnu.org/licenses/>.
-
-
-
-
 
 [choosable.ubuntu]
 name = "Ubuntu"
 
+[choosable.debian]
+name = "Debian"
+
+[choosable.tails]
+name = "Tails"
+
+[choosable.devuan]
+name = "Devuan"
+
+[choosable.arch]
+name = "Arch"
+
+[choosable.mint]
+name = "Linux Mint"
+
+[choosable.opensuse]
+name = "openSUSE"
+
+[choosable.solus]
+name = "Solus OS"
+
+[choosable.manjaro]
+name = "Manjaro"
+
+[choosable.pclinuxos]
+name = "PCLinuxOS"
+
+[choosable.rocky]
+name = "Rocky Linux"
+
+[choosable.rhel]
+name = "Red Hat Enterprise Linux (RHEL)"
+
+[choosable.mxlinux]
+name = "MX Linux"
+
+[choosable.fedora]
+name = "Fedora"
+
+[choosable.gentoo]
+name = "Gentoo"
+
+[choosable.knoppix]
+name = "Knoppix"
+
+[choosable.cruxlinux]
+name = "Crux Linux"
+
+[choosable.zorinos]
+name = "Zorin OS"
+
+[choosable.elementaryos]
+name = "elementary OS"
+
+[choosable.qubesos]
+name = "Qubes OS"
+
+[choosable.nixos]
+name = "NixOS"
+
+[choosable.xubuntu]
+name = "Xubuntu"
+
+[choosable.lubuntu]
+name = "Lubuntu"
+
+[choosable.ubuntumate]
+name = "Ubuntu MATE"
+
+[choosable.void]
+name = "Void Linux"
+
+[choosable.artix]
+name = "Artix"
+
+[choosable.kubuntu]
+name = "Kubuntu"
+
+[choosable.popos]
+name = "Pop!_OS"
+
+[choosable.deepin]
+name = "Deepin"
+
+[choosable.asahi]
+name = "Asahi"
+
+[choosable.bazzite]
+name = "Bazzite"
+
+[choosable.cachyos]
+name = "CachyOS"
+
+[choosable.nobara]
+name = "Nobara Linux"
+
+[choosable.emmabuntus]
+name = "Emmabuntüs"
+
+[choosable.parrot]
+name = "Parrot OS"
+
+[choosable.slackware]
+name = "Slackware"
+
 [[meta]]
-choosable="ubuntu"
+choosable = "ubuntu"
 meta_name = "bg_color"
 meta_value = "#E95420"
 
 [[meta]]
-choosable="ubuntu"
+choosable = "ubuntu"
 meta_name = "fg_color"
 meta_value = "white"
 
 [[meta]]
-choosable="ubuntu"
+choosable = "ubuntu"
 meta_name = "website"
 meta_value = "https://ubuntu.com"
 
-
 [[meta]]
-choosable="ubuntu"
+choosable = "ubuntu"
 meta_name = "age"
 meta_value = "2004-10-20"
 
-
 [[meta]]
-choosable="ubuntu"
+choosable = "ubuntu"
 meta_name = "operational_center"
 meta_value = "gb"
 
 # https://documentation.ubuntu.com/project/how-ubuntu-is-made/concepts/supported-architectures/
 # i386 is ommitted due to https://documentation.ubuntu.com/project/how-ubuntu-is-made/concepts/supported-architectures/#id3
 [[meta]]
-choosable="ubuntu"
+choosable = "ubuntu"
 meta_name = "archs"
 meta_value = "amd64,arm64,armhf,ppc64el,s390x,riscv64"
 
-
-
-[choosable.debian]
-name = "Debian"
-
 [[meta]]
-choosable="debian"
+choosable = "debian"
 meta_name = "bg_color"
 meta_value = "#d70a53"
 
 [[meta]]
-choosable="debian"
+choosable = "debian"
 meta_name = "fg_color"
 meta_value = "white"
 
 # https://www.debian.org/ports/#portlist-released
 [[meta]]
-choosable="debian"
+choosable = "debian"
 meta_name = "archs"
 meta_value = "amd64,arm64,armhf,i386,ppc64el,s390x,riscv64"
 
 [[meta]]
-choosable="debian"
+choosable = "debian"
 meta_name = "website"
 meta_value = "https://debian.org"
 
 [[meta]]
-choosable="debian"
+choosable = "debian"
 meta_name = "age"
 meta_value = "1993-09-15"
 
 [[meta]]
-choosable="debian"
+choosable = "debian"
 meta_name = "operational_center"
 meta_value = "us"
 
-
-
-[choosable.tails]
-name = "Tails"
-
 [[meta]]
-choosable="tails"
+choosable = "tails"
 meta_name = "bg_color"
 meta_value = "#56347c"
 
 [[meta]]
-choosable="tails"
+choosable = "tails"
 meta_name = "fg_color"
 meta_value = "white"
 
-
 # https://tails.net/doc/about/requirements/
 [[meta]]
-choosable="tails"
+choosable = "tails"
 meta_name = "archs"
 meta_value = "amd64"
 
 [[meta]]
-choosable="tails"
+choosable = "tails"
 meta_name = "website"
 meta_value = "https://tails.boum.org/"
 
 [[meta]]
-choosable="tails"
+choosable = "tails"
 meta_name = "age"
 meta_value = "2009-06-23"
 
 [[meta]]
-choosable="tails"
+choosable = "tails"
 meta_name = "operational_center"
 meta_value = "us"
 
-
-
-[choosable.devuan]
-name = "Devuan"
-
 [[meta]]
-choosable="devuan"
+choosable = "devuan"
 meta_name = "bg_color"
 meta_value = "#E5EDB0"
 
 [[meta]]
-choosable="devuan"
+choosable = "devuan"
 meta_name = "fg_color"
 meta_value = "#662984"
 
 # https://www.devuan.org/os/
 [[meta]]
-choosable="devuan"
+choosable = "devuan"
 meta_name = "archs"
 meta_value = "amd64,arm64,armel,armhf,ppc64el"
 
 [[meta]]
-choosable="devuan"
+choosable = "devuan"
 meta_name = "website"
 meta_value = "https://devuan.org/"
 
 [[meta]]
-choosable="devuan"
+choosable = "devuan"
 meta_name = "age"
 meta_value = "2016-05-03"
 
-[choosable.arch]
-name = "Arch"
-
 [[meta]]
-choosable="arch"
+choosable = "arch"
 meta_name = "bg_color"
 meta_value = "#08c"
 
 [[meta]]
-choosable="arch"
+choosable = "arch"
 meta_name = "fg_color"
 meta_value = "white"
 
 # https://wiki.archlinux.org/title/Frequently_asked_questions#What_architectures_does_Arch_support?
 [[meta]]
-choosable="arch"
+choosable = "arch"
 meta_name = "archs"
 meta_value = "amd64"
 
 [[meta]]
-choosable="arch"
+choosable = "arch"
 meta_name = "website"
 meta_value = "https://www.archlinux.org/"
 
 [[meta]]
-choosable="arch"
+choosable = "arch"
 meta_name = "age"
 meta_value = "2002-03-11"
 
-
-[choosable.mint]
-name = "Linux Mint"
-
 [[meta]]
-choosable="mint"
+choosable = "mint"
 meta_name = "bg_color"
 meta_value = "#a4e265"
 
 [[meta]]
-choosable="mint"
+choosable = "mint"
 meta_name = "fg_color"
 meta_value = "white"
 
 # https://en.wikipedia.org/wiki/Linux_Mint (in lack of a better source)
 [[meta]]
-choosable="mint"
+choosable = "mint"
 meta_name = "archs"
 meta_value = "amd64"
 
 [[meta]]
-choosable="mint"
+choosable = "mint"
 meta_name = "website"
 meta_value = "https://www.linuxmint.com/"
 
 [[meta]]
-choosable="mint"
+choosable = "mint"
 meta_name = "age"
 meta_value = "2006-08-27"
 
 [[meta]]
-choosable="mint"
+choosable = "mint"
 meta_name = "operational_center"
 meta_value = "fr"
-
-[choosable.opensuse]
-name = "openSUSE"
 
 # https://en.wikipedia.org/wiki/OpenSUSE
 # i386 excluded as this choosable is not equals tumbleweed
 [[meta]]
-choosable="opensuse"
+choosable = "opensuse"
 meta_name = "archs"
 meta_value = "amd64,aarch64,armv6hl,armv7hl,s390,riscv64,ppc64,ppc64le"
 
 [[meta]]
-choosable="opensuse"
+choosable = "opensuse"
 meta_name = "website"
 meta_value = "https://www.opensuse.org/"
 
 [[meta]]
-choosable="opensuse"
+choosable = "opensuse"
 meta_name = "age"
 meta_value = "1993-03-01"
 
 [[meta]]
-choosable="opensuse"
+choosable = "opensuse"
 meta_name = "operational_center"
 meta_value = "lu"
 
 [[meta]]
-choosable="opensuse"
+choosable = "opensuse"
 meta_name = "bg_color"
 meta_value = "#173f4f"
 
 [[meta]]
-choosable="opensuse"
+choosable = "opensuse"
 meta_name = "fg_color"
 meta_value = "#35b9ab"
 
 [[meta]]
-choosable="opensuse"
+choosable = "opensuse"
 meta_name = "variant"
 meta_value = "Leap,Tumbleweed"
 
 [[meta]]
-choosable="opensuse"
+choosable = "opensuse"
 meta_name = "bg_color"
 meta_variants = "tumbleweed"
 meta_value = "#17a2b8"
 
 [[meta]]
-choosable="opensuse"
+choosable = "opensuse"
 meta_name = "fg_color"
 meta_variants = "tumbleweed"
 meta_value = "white"
 
-
-
-[choosable.solus]
-name = "Solus OS"
-
 [[meta]]
-choosable="solus"
+choosable = "solus"
 meta_name = "bg_color"
 meta_value = "#5294E2"
 
 [[meta]]
-choosable="solus"
+choosable = "solus"
 meta_name = "fg_color"
 meta_value = "white"
 
 # https://en.wikipedia.org/wiki/Solus_(operating_system)
 [[meta]]
-choosable="solus"
+choosable = "solus"
 meta_name = "archs"
 meta_value = "amd64"
 
 [[meta]]
-choosable="solus"
+choosable = "solus"
 meta_name = "website"
 meta_value = "https://getsol.us/home/"
 
 [[meta]]
-choosable="solus"
+choosable = "solus"
 meta_name = "age"
 meta_value = "2015-12-27"
 
-[choosable.manjaro]
-name = "Manjaro"
-
 [[meta]]
-choosable="manjaro"
+choosable = "manjaro"
 meta_name = "bg_color"
 meta_value = "#34be5b"
 
 [[meta]]
-choosable="manjaro"
+choosable = "manjaro"
 meta_name = "fg_color"
 meta_value = "white"
 
 # https://manjaro.org/products
 [[meta]]
-choosable="manjaro"
+choosable = "manjaro"
 meta_name = "archs"
 meta_value = "amd64"
 
 [[meta]]
-choosable="manjaro"
+choosable = "manjaro"
 meta_name = "website"
 meta_value = "https://manjaro.org"
 
 [[meta]]
-choosable="manjaro"
+choosable = "manjaro"
 meta_name = "age"
 meta_value = "2011-06-11"
 
 [[meta]]
-choosable="manjaro"
+choosable = "manjaro"
 meta_name = "operational_center"
 meta_value = "de"
 
-
-[choosable.pclinuxos]
-name = "PCLinuxOS"
-
 [[meta]]
-choosable="pclinuxos"
+choosable = "pclinuxos"
 meta_name = "bg_color"
 meta_value = "black"
 
 [[meta]]
-choosable="pclinuxos"
+choosable = "pclinuxos"
 meta_name = "fg_color"
 meta_value = "white"
 
-
 # https://pclosusers.com/wiki/index.php?title=Hardware_recommendations
 [[meta]]
-choosable="pclinuxos"
+choosable = "pclinuxos"
 meta_name = "archs"
 meta_value = "amd64"
 
 [[meta]]
-choosable="pclinuxos"
+choosable = "pclinuxos"
 meta_name = "website"
 meta_value = "http://www.pclinuxos.com/"
 
 [[meta]]
-choosable="pclinuxos"
+choosable = "pclinuxos"
 meta_name = "age"
 meta_value = "2003-10-24"
 
 [[meta]]
-choosable="pclinuxos"
+choosable = "pclinuxos"
 meta_name = "operational_center"
 meta_value = "us"
 
-[choosable.rocky]
-name = "Rocky Linux"
-
 [[meta]]
-choosable="rocky"
+choosable = "rocky"
 meta_name = "bg_color"
 meta_value = "#10b981"
 
 [[meta]]
-choosable="rocky"
+choosable = "rocky"
 meta_name = "fg_color"
 meta_value = "white"
 
 # https://docs.rockylinux.org/10/guides/minimum_hardware_requirements/
 [[meta]]
-choosable="pclinuxos"
+choosable = "pclinuxos"
 meta_name = "archs"
 meta_value = "amd64,aarch64,ppc64le,s390x,riscv64"
 
 [[meta]]
-choosable="rocky"
+choosable = "rocky"
 meta_name = "website"
 meta_value = "https://rockylinux.org/"
 
 [[meta]]
-choosable="rocky"
+choosable = "rocky"
 meta_name = "age"
 meta_value = "2021-03-01"
 
 [[meta]]
-choosable="rocky"
+choosable = "rocky"
 meta_name = "operational_center"
 meta_value = "us"
 
-[choosable.rhel]
-name = "Red Hat Enterprise Linux (RHEL)"
-
 [[meta]]
-choosable="rhel"
+choosable = "rhel"
 meta_name = "bg_color"
 meta_value = "#cf0000"
 
 [[meta]]
-choosable="rhel"
+choosable = "rhel"
 meta_name = "fg_color"
 meta_value = "white"
 
-# https://en.wikipedia.org/wiki/Red_Hat_Enterprise_Linux 
+# https://en.wikipedia.org/wiki/Red_Hat_Enterprise_Linux
 # (not full list)
 [[meta]]
-choosable="rhel"
+choosable = "rhel"
 meta_name = "archs"
 meta_value = "amd64,arm64"
 
 [[meta]]
-choosable="rhel"
+choosable = "rhel"
 meta_name = "website"
 meta_value = "https://www.redhat.com/de/technologies/linux-platforms/enterprise-linux"
 
 [[meta]]
-choosable="rhel"
+choosable = "rhel"
 meta_name = "age"
 meta_value = "2000-02-22"
 
 [[meta]]
-choosable="rhel"
+choosable = "rhel"
 meta_name = "operational_center"
 meta_value = "us"
 
-[choosable.mxlinux]
-name = "MX Linux"
-
 [[meta]]
-choosable="mxlinux"
+choosable = "mxlinux"
 meta_name = "bg_color"
 meta_value = "#134452"
 
 [[meta]]
-choosable="mxlinux"
+choosable = "mxlinux"
 meta_name = "fg_color"
 meta_value = "white"
 
 # https://en.wikipedia.org/wiki/MX_Linux
 [[meta]]
-choosable="mxlinux"
+choosable = "mxlinux"
 meta_name = "archs"
 meta_value = "amd64"
 
 [[meta]]
-choosable="mxlinux"
+choosable = "mxlinux"
 meta_name = "website"
 meta_value = "https://mxlinux.org/"
 
 [[meta]]
-choosable="mxlinux"
+choosable = "mxlinux"
 meta_name = "age"
 meta_value = "2003-11-04"
 
-[choosable.fedora]
-name = "Fedora"
-
 [[meta]]
-choosable="fedora"
+choosable = "fedora"
 meta_name = "bg_color"
 meta_value = "#3c6eb4"
 
 [[meta]]
-choosable="fedora"
+choosable = "fedora"
 meta_name = "fg_color"
 meta_value = "white"
 
-
 # https://www.fedoraproject.org/workstation/download
 [[meta]]
-choosable="fedora"
+choosable = "fedora"
 meta_name = "archs"
 meta_value = "amd64,aarch64,ppc64le"
 
 [[meta]]
-choosable="fedora"
+choosable = "fedora"
 meta_name = "website"
 meta_value = "https://getfedora.org/"
 
 [[meta]]
-choosable="fedora"
+choosable = "fedora"
 meta_name = "age"
 meta_value = "2014-03-24"
 
 [[meta]]
-choosable="fedora"
+choosable = "fedora"
 meta_name = "operational_center"
 meta_value = "us"
 
-[choosable.gentoo]
-name = "Gentoo"
+[[meta]]
+choosable = "fedora"
+meta_name = "variant"
+meta_value = "Workstation,Silverblue"
 
 [[meta]]
-choosable="gentoo"
+choosable = "gentoo"
 meta_name = "bg_color"
 meta_value = "#4d4270"
 
 [[meta]]
-choosable="gentoo"
+choosable = "gentoo"
 meta_name = "fg_color"
 meta_value = "white"
 
 # https://wiki.gentoo.org/wiki/Handbook:Main_Page#Viewing_the_Handbook
 [[meta]]
-choosable="gentoo"
+choosable = "gentoo"
 meta_name = "archs"
 meta_value = "amd64,arm,arm64,hppa,ia64,mips,ppc64,riscv64,sparc,i486,i686"
 
 [[meta]]
-choosable="gentoo"
+choosable = "gentoo"
 meta_name = "website"
 meta_value = "https://www.gentoo.org/"
 
 [[meta]]
-choosable="gentoo"
+choosable = "gentoo"
 meta_name = "age"
 meta_value = "2002-03-31"
 
 [[meta]]
-choosable="gentoo"
+choosable = "gentoo"
 meta_name = "operational_center"
 meta_value = "us"
 
-[choosable.knoppix]
-name = "Knoppix"
-
 [[meta]]
-choosable="knoppix"
+choosable = "knoppix"
 meta_name = "bg_color"
 meta_value = "#dddddd"
 
 [[meta]]
-choosable="knoppix"
+choosable = "knoppix"
 meta_name = "fg_color"
 meta_value = "blue"
 
 # https://de.wikipedia.org/wiki/Knoppix
 [[meta]]
-choosable="knoppix"
+choosable = "knoppix"
 meta_name = "archs"
 meta_value = "amd64,x86"
 
 [[meta]]
-choosable="knoppix"
+choosable = "knoppix"
 meta_name = "website"
 meta_value = "https://knopper.net/knoppix/"
 
 [[meta]]
-choosable="knoppix"
+choosable = "knoppix"
 meta_name = "age"
 meta_value = "2000-09-30"
 
 [[meta]]
-choosable="knoppix"
+choosable = "knoppix"
 meta_name = "operational_center"
 meta_value = "de"
 
-[choosable.cruxlinux]
-name = "Crux Linux"
-
 [[meta]]
-choosable="cruxlinux"
+choosable = "cruxlinux"
 meta_name = "bg_color"
 meta_value = "#dfeeee"
 
 [[meta]]
-choosable="cruxlinux"
+choosable = "cruxlinux"
 meta_name = "fg_color"
 meta_value = "black"
 
 # https://crux.nu/Main/Handbook3-8-Install
 [[meta]]
-choosable="cruxlinux"
+choosable = "cruxlinux"
 meta_name = "archs"
 meta_value = "amd64"
 
 [[meta]]
-choosable="cruxlinux"
+choosable = "cruxlinux"
 meta_name = "website"
 meta_value = "https://crux.nu/"
 
-
-
-[choosable.zorinos]
-name = "Zorin OS"
-
 [[meta]]
-choosable="zorinos"
+choosable = "zorinos"
 meta_name = "bg_color"
 meta_value = "#15a6f0"
 
 [[meta]]
-choosable="zorinos"
+choosable = "zorinos"
 meta_name = "fg_color"
 meta_value = "white"
 
 # https://help.zorin.com/docs/getting-started/system-requirements/
 [[meta]]
-choosable="zorinos"
+choosable = "zorinos"
 meta_name = "archs"
 meta_value = "amd64"
 
 [[meta]]
-choosable="zorinos"
+choosable = "zorinos"
 meta_name = "website"
 meta_value = "https://zorin.com/os/"
 
 [[meta]]
-choosable="zorinos"
+choosable = "zorinos"
 meta_name = "age"
 meta_value = "2009-01-01"
 
 [[meta]]
-choosable="zorinos"
+choosable = "zorinos"
 meta_name = "operational_center"
 meta_value = "ie"
 
-[choosable.elementaryos]
-name = "elementary OS"
-
 [[meta]]
-choosable="elementaryos"
+choosable = "elementaryos"
 meta_name = "bg_color"
 meta_value = "#555761"
 
 [[meta]]
-choosable="elementaryos"
+choosable = "elementaryos"
 meta_name = "fg_color"
 meta_value = "white"
 
 # https://elementary.io/docs/installation#installation
 [[meta]]
-choosable="elementaryos"
+choosable = "elementaryos"
 meta_name = "archs"
 meta_value = "amd64"
 
 [[meta]]
-choosable="elementaryos"
+choosable = "elementaryos"
 meta_name = "website"
 meta_value = "https://elementary.io/"
 
 [[meta]]
-choosable="elementaryos"
+choosable = "elementaryos"
 meta_name = "age"
 meta_value = "2011-03-31"
 
 [[meta]]
-choosable="elementaryos"
+choosable = "elementaryos"
 meta_name = "operational_center"
 meta_value = "us"
 
-[choosable.qubesos]
-name = "Qubes OS"
-
 [[meta]]
-choosable="qubesos"
+choosable = "qubesos"
 meta_name = "bg_color"
 meta_value = "#f5f5f5"
 
 [[meta]]
-choosable="qubesos"
+choosable = "qubesos"
 meta_name = "fg_color"
 meta_value = "black"
 
 # https://doc.qubes-os.org/en/latest/user/hardware/system-requirements.html
 [[meta]]
-choosable="qubesos"
+choosable = "qubesos"
 meta_name = "archs"
 meta_value = "amd64"
 
 [[meta]]
-choosable="qubesos"
+choosable = "qubesos"
 meta_name = "website"
 meta_value = "https://www.qubes-os.org/"
 
 [[meta]]
-choosable="qubesos"
+choosable = "qubesos"
 meta_name = "age"
 meta_value = "2012-09-03"
 
-[choosable.nixos]
-name = "NixOS"
-
 [[meta]]
-choosable="nixos"
+choosable = "nixos"
 meta_name = "bg_color"
 meta_value = "#3b5487"
 
 [[meta]]
-choosable="nixos"
+choosable = "nixos"
 meta_name = "fg_color"
 meta_value = "#e8effc"
 
 # https://en.wikipedia.org/wiki/NixOS
 [[meta]]
-choosable="nixos"
+choosable = "nixos"
 meta_name = "archs"
 meta_value = "amd64,aarch64,i686"
 
 [[meta]]
-choosable="nixos"
+choosable = "nixos"
 meta_name = "website"
 meta_value = "https://nixos.org/"
 
 [[meta]]
-choosable="nixos"
+choosable = "nixos"
 meta_name = "age"
 meta_value = "2003-06-03"
 
-[choosable.xubuntu]
-name = "Xubuntu"
-
 [[meta]]
-choosable="xubuntu"
+choosable = "xubuntu"
 meta_name = "bg_color"
 meta_value = "#0c72b7"
 
 [[meta]]
-choosable="xubuntu"
+choosable = "xubuntu"
 meta_name = "fg_color"
 meta_value = "white"
 
 # https://xubuntu.org/download/
 [[meta]]
-choosable="xubuntu"
+choosable = "xubuntu"
 meta_name = "archs"
 meta_value = "amd64"
 
 [[meta]]
-choosable="xubuntu"
+choosable = "xubuntu"
 meta_name = "website"
 meta_value = "https://xubuntu.org/"
 
 [[meta]]
-choosable="xubuntu"
+choosable = "xubuntu"
 meta_name = "age"
 meta_value = "2006-06-23"
 
@@ -762,453 +788,404 @@ meta_value = "2006-06-23"
 # According to the docs, Xubuntu is trademarked by Canonical Ltd.
 # Therefore we map it here like ubuntu
 [[meta]]
-choosable="ubuntu"
+choosable = "ubuntu"
 meta_name = "operational_center"
 meta_value = "gb"
-meta_source = [
-    "https://docs.xubuntu.org/contributor/C/"
-]
-
-[choosable.lubuntu]
-name = "Lubuntu"
+meta_source = ["https://docs.xubuntu.org/contributor/C/"]
 
 [[meta]]
-choosable="lubuntu"
+choosable = "lubuntu"
 meta_name = "bg_color"
 meta_value = "#3e2e53"
 
 [[meta]]
-choosable="lubuntu"
+choosable = "lubuntu"
 meta_name = "fg_color"
 meta_value = "white"
 
 # https://manual.lubuntu.me/stable/1/1.1/retrieving_the_image.html
 [[meta]]
-choosable="lubuntu"
+choosable = "lubuntu"
 meta_name = "archs"
 meta_value = "amd64"
 
 [[meta]]
-choosable="lubuntu"
+choosable = "lubuntu"
 meta_name = "website"
 meta_value = "https://lubuntu.me/"
 
 [[meta]]
-choosable="lubuntu"
+choosable = "lubuntu"
 meta_name = "age"
 meta_value = "2008-10-01"
 
-[choosable.ubuntumate]
-name = "Ubuntu MATE"
-
 [[meta]]
-choosable="ubuntumate"
+choosable = "ubuntumate"
 meta_name = "bg_color"
 meta_value = "#87a556"
 
 [[meta]]
-choosable="ubuntumate"
+choosable = "ubuntumate"
 meta_name = "fg_color"
 meta_value = "white"
 
 # https://ubuntu-mate.org/about/requirements/
 # there might be arm support, but this will kept out for now
 [[meta]]
-choosable="ubuntumate"
+choosable = "ubuntumate"
 meta_name = "archs"
 meta_value = "amd64"
 
-
 [[meta]]
-choosable="ubuntumate"
+choosable = "ubuntumate"
 meta_name = "website"
 meta_value = "https://ubuntu-mate.org/"
 
 [[meta]]
-choosable="ubuntumate"
+choosable = "ubuntumate"
 meta_name = "age"
 meta_value = "2014-10-23"
 
-[choosable.void]
-name = "Void Linux"
-
 [[meta]]
-choosable="void"
+choosable = "void"
 meta_name = "bg_color"
 meta_value = "#478061"
 
 [[meta]]
-choosable="void"
+choosable = "void"
 meta_name = "fg_color"
 meta_value = "white"
 
 # https://docs.voidlinux.org/installation/index.html
 [[meta]]
-choosable="void"
+choosable = "void"
 meta_name = "archs"
 meta_value = "amd64,i686,aarch64,armv7l,armv6l"
 
 [[meta]]
-choosable="void"
+choosable = "void"
 meta_name = "website"
 meta_value = "https://voidlinux.org/"
 
 [[meta]]
-choosable="void"
+choosable = "void"
 meta_name = "age"
 meta_value = "2008-01-01"
 
-[choosable.artix]
-name = "Artix"
-
 [[meta]]
-choosable="artix"
+choosable = "artix"
 meta_name = "bg_color"
 meta_value = "black"
 
 [[meta]]
-choosable="artix"
+choosable = "artix"
 meta_name = "fg_color"
 meta_value = "#8bf"
 
 # https://en.wikipedia.org/wiki/Artix_Linux
 [[meta]]
-choosable="artix"
+choosable = "artix"
 meta_name = "archs"
 meta_value = "amd64,arm64"
 
 [[meta]]
-choosable="artix"
+choosable = "artix"
 meta_name = "website"
 meta_value = "https://artixlinux.org/"
 
 [[meta]]
-choosable="artix"
+choosable = "artix"
 meta_name = "age"
 meta_value = "2017-01-01"
 
-[choosable.kubuntu]
-name = "Kubuntu"
-
 [[meta]]
-choosable="kubuntu"
+choosable = "kubuntu"
 meta_name = "bg_color"
 meta_value = "#0079C1"
 
 [[meta]]
-choosable="kubuntu"
+choosable = "kubuntu"
 meta_name = "fg_color"
 meta_value = "white"
 
 # https://en.wikipedia.org/wiki/Kubuntu
 [[meta]]
-choosable="kubuntu"
+choosable = "kubuntu"
 meta_name = "archs"
 meta_value = "amd64,arm64"
 
 [[meta]]
-choosable="kubuntu"
+choosable = "kubuntu"
 meta_name = "website"
 meta_value = "https://kubuntu.org/"
 
 [[meta]]
-choosable="kubuntu"
+choosable = "kubuntu"
 meta_name = "age"
 meta_value = "2005-04-08"
 
 [[meta]]
-choosable="kubuntu"
+choosable = "kubuntu"
 meta_name = "operational_center"
 meta_value = "us,de"
 
-[choosable.popos]
-name = "Pop!_OS"
-
 [[meta]]
-choosable="popos"
+choosable = "popos"
 meta_name = "bg_color"
 meta_value = "#48b9c7"
 
 [[meta]]
-choosable="popos"
+choosable = "popos"
 meta_name = "fg_color"
 meta_value = "white"
 
-
 # https://system76.com/pop/download/
 [[meta]]
-choosable="popos"
+choosable = "popos"
 meta_name = "archs"
 meta_value = "amd64"
 
 [[meta]]
-choosable="popos"
+choosable = "popos"
 meta_name = "website"
 meta_value = "https://pop.system76.com/"
 
 [[meta]]
-choosable="popos"
+choosable = "popos"
 meta_name = "age"
 meta_value = "2017-10-27"
 
 [[meta]]
-choosable="popos"
+choosable = "popos"
 meta_name = "operational_center"
 meta_value = "us"
 
-[choosable.deepin]
-name = "Deepin"
-
 [[meta]]
-choosable="deepin"
+choosable = "deepin"
 meta_name = "bg_color"
 meta_value = "#2fc6ff"
 
 [[meta]]
-choosable="deepin"
+choosable = "deepin"
 meta_name = "fg_color"
 meta_value = "white"
 
 # https://simple.wikipedia.org/wiki/Deepin
 [[meta]]
-choosable="deepin"
+choosable = "deepin"
 meta_name = "archs"
 meta_value = "amd64"
 
 [[meta]]
-choosable="deepin"
+choosable = "deepin"
 meta_name = "website"
 meta_value = "https://www.deepin.org/en/"
 
 [[meta]]
-choosable="deepin"
+choosable = "deepin"
 meta_name = "age"
 meta_value = "2004-02-28"
 
 [[meta]]
-choosable="deepin"
+choosable = "deepin"
 meta_name = "operational_center"
 meta_value = "cn"
 
-[choosable.asahi]
-name = "Asahi"
-
 [[meta]]
-choosable="asahi"
+choosable = "asahi"
 meta_name = "bg_color"
 meta_value = "#d3506f"
 
 [[meta]]
-choosable="asahi"
+choosable = "asahi"
 meta_name = "fg_color"
 meta_value = "white"
 
 [[meta]]
-choosable="asahi"
+choosable = "asahi"
 meta_name = "website"
 meta_value = "https://asahilinux.org/"
 
 [[meta]]
-choosable="asahi"
+choosable = "asahi"
 meta_name = "age"
 meta_value = "2020-03-01"
 
 [[meta]]
-choosable="asahi"
+choosable = "asahi"
 meta_name = "archs"
 meta_value = "apple-silicon"
 
-[choosable.bazzite]
-name = "Bazzite"
-
 [[meta]]
-choosable="bazzite"
+choosable = "bazzite"
 meta_name = "bg_color"
 meta_value = "#5934cf"
 
 [[meta]]
-choosable="bazzite"
+choosable = "bazzite"
 meta_name = "fg_color"
 meta_value = "#e0e0f5"
 
 [[meta]]
-choosable="bazzite"
+choosable = "bazzite"
 meta_name = "age"
 meta_value = "2023-11-01"
 
 [[meta]]
-choosable="bazzite"
+choosable = "bazzite"
 meta_name = "website"
 meta_value = "https://bazzite.gg/"
 
 [[meta]]
-choosable="bazzite"
+choosable = "bazzite"
 meta_name = "archs"
 meta_value = "amd64"
 
-[choosable.cachyos]
-name = "CachyOS"
-
 [[meta]]
-choosable="cachyos"
+choosable = "cachyos"
 meta_name = "bg_color"
 meta_value = "#40bfbf"
 
 [[meta]]
-choosable="cachyos"
+choosable = "cachyos"
 meta_name = "fg_color"
 meta_value = "#020202"
 
 [[meta]]
-choosable="cachyos"
+choosable = "cachyos"
 meta_name = "age"
 meta_value = "2024-04-01"
 
 [[meta]]
-choosable="cachyos"
+choosable = "cachyos"
 meta_name = "website"
 meta_value = "https://cachyos.org/"
 
 [[meta]]
-choosable="cachyos"
+choosable = "cachyos"
 meta_name = "archs"
 meta_value = "x86-64-v3,x86-64-v4"
 
-[choosable.nobara]
-name = "Nobara Linux"
-
 [[meta]]
-choosable="nobara"
+choosable = "nobara"
 meta_name = "bg_color"
 meta_value = "#4a2995"
 
 [[meta]]
-choosable="nobara"
+choosable = "nobara"
 meta_name = "fg_color"
 meta_value = "#c4cad4"
 
-
 # https://en.wikipedia.org/wiki/Nobara_%28operating_system%29#cite_note-nobara_initial_release-1
 [[meta]]
-choosable="nobara"
+choosable = "nobara"
 meta_name = "age"
 meta_value = "2022-07-10"
 
 [[meta]]
-choosable="nobara"
+choosable = "nobara"
 meta_name = "website"
 meta_value = "https://nobaraproject.org/"
-
 
 # https://en.wikipedia.org/wiki/Nobara_%28operating_system
 # Sticking here to a set of archs matching the ones of fedora
 # As it's an Fedora based system
 [[meta]]
-choosable="nobara"
+choosable = "nobara"
 meta_name = "archs"
 meta_value = "amd64,aarch64,ppc64le"
 
-[choosable.emmabuntus]
-name = "Emmabuntüs"
-
 [[meta]]
-choosable="emmabuntus"
+choosable = "emmabuntus"
 meta_name = "bg_color"
 meta_value = "#0c5580"
 
 [[meta]]
-choosable="emmabuntus"
+choosable = "emmabuntus"
 meta_name = "fg_color"
 meta_value = "#dfe7e9"
 
 [[meta]]
-choosable="emmabuntus"
+choosable = "emmabuntus"
 meta_name = "age"
 meta_value = "2011-05-01"
 
 [[meta]]
-choosable="emmabuntus"
+choosable = "emmabuntus"
 meta_name = "website"
 meta_value = "https://emmabuntus.org/"
 
 # https://emmabuntus.org/download/
 [[meta]]
-choosable="emmabuntus"
+choosable = "emmabuntus"
 meta_name = "archs"
 meta_value = "amd64,x86"
 
-
-
-[choosable.parrot]
-name = "Parrot OS"
-
 [[meta]]
-choosable="parrot"
+choosable = "parrot"
 meta_name = "variant"
 meta_value = "Security Edition, Home Edition"
 
 [[meta]]
-choosable="parrot"
+choosable = "parrot"
 meta_name = "bg_color"
 meta_value = "#0b1421"
 
 [[meta]]
-choosable="parrot"
+choosable = "parrot"
 meta_name = "fg_color"
 meta_value = "#4dc6e6"
 
 # https://www.parrotsec.org/about/
 [[meta]]
-choosable="parrot"
+choosable = "parrot"
 meta_name = "age"
 meta_value = "2013-04-10"
 
 [[meta]]
-choosable="parrot"
+choosable = "parrot"
 meta_name = "website"
 meta_value = "https://www.parrotsec.org/"
 
 # https://www.parrotsec.org/download/
 [[meta]]
-choosable="parrot"
+choosable = "parrot"
 meta_name = "archs"
 meta_value = "amd64"
 
 [[meta]]
-choosable="parrot"
+choosable = "parrot"
 meta_name = "operational_center"
 meta_value = "it"
-[choosable.slackware]
-name = "Slackware"
 
 [[meta]]
-choosable="slackware"
+choosable = "slackware"
 meta_name = "bg_color"
 meta_value = "white"
 
 [[meta]]
-choosable="slackware"
+choosable = "slackware"
 meta_name = "fg_color"
 meta_value = "black"
 
 # http://www.slackware.com/info/
 [[meta]]
-choosable="slackware"
+choosable = "slackware"
 meta_name = "age"
 meta_value = "1993-04-01"
 
 [[meta]]
-choosable="slackware"
+choosable = "slackware"
 meta_name = "website"
 meta_value = "http://www.slackware.com"
 
 [[meta]]
-choosable="slackware"
+choosable = "slackware"
 meta_name = "archs"
 meta_value = "arm,i586,s390,x86_64"
 
 # http://www.slackware.com/trademark/trademark.php
 [[meta]]
-choosable="slackware"
+choosable = "slackware"
 meta_name = "operational_center"
 meta_value = "us"

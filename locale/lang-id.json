@@ -94,6 +94,8 @@
     "facette-no-guiding-cli-setup-description": "Saya lebih suka menyiapkan sistem saya tanpa asisten instalasi langsung di baris perintah.",
     "fedora-description": "Fedora adalah distribusi yang disokong Red Hat dengan fokus pada perangkat lunak bebas",
     "fedora-dnf-countme-description": "Sistem mengirimkan informasi tentang usia instalasi saat memperbarui paket",
+    "fedora_silverblue-description": "Fedora Silverblue adalah distribusi Linux yang berfokus pada stabilitas dengan pendekatan desain atomik dan terwadahi",
+    "fedora_workstation-description": "Fedora adalah Linux Distribution yang didukung Red Hat dengan fokus besar pada perangkat lunak bebas",
     "feedback-page-bug": "Laporan kesalahan",
     "feedback-page-feedback": "Umpan balik pengguna",
     "feedback-page-help": "Kami membagikan tindak lanjut umpan balik pengguna di sini. Kami hanya membagikan umpan balik pengguna jika penulis setuju.",

@@ -94,6 +94,8 @@
     "facette-no-guiding-cli-setup-description": "我喜歡在命令列中不使用安裝助手來設定我的系統。",
     "fedora-description": "Fedora 是 Red Hat 支援的 Linux 發行版，主要專注於免費軟體",
     "fedora-dnf-countme-description": "系統在更新套件時會傳輸安裝年齡的資訊",
+    "fedora_silverblue-description": "Fedora Silverblue 是一個專注於穩定性的 Linux 發行版，採用原子式和容器化的設計方法",
+    "fedora_workstation-description": "Fedora 是一個受 Red Hat 支持的 Linux 發行版，專注於自由軟體。",
     "feedback-page-bug": "錯誤報告",
     "feedback-page-feedback": "用戶反饋",
     "feedback-page-help": "我們在這裡分享用戶回饋的後續跟進。只有當作者同意時，我們才會分享用戶回饋。",

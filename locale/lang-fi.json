@@ -94,6 +94,8 @@
     "facette-no-guiding-cli-setup-description": "Haluan asentaa järjestelmäni ilman asennusavustajaa suoraan komentoriviltä.",
     "fedora-description": "Fedora on Red Hatin tukema Linux-jakelu, joka panostaa vahvasti vapaisiin ohjelmistoihin",
     "fedora-dnf-countme-description": "Järjestelmä lähettää tietoa asennusajasta pakettien päivityksen yhteydessä",
+    "fedora_silverblue-description": "Fedora Silverblue on stabiilisuuteen keskittynyt Linux-jakelu, jossa on atominen ja kontaineroitu suunnittelutapa.",
+    "fedora_workstation-description": "Fedora on Red Hatin tukema Linux-jakelu, joka keskittyy suuresti vapaaseen ohjelmistoon.",
     "feedback-page-bug": "Virheilmoitus",
     "feedback-page-feedback": "Käyttäjäpalautteet",
     "feedback-page-help": "Jaamme täällä päivityksiä käyttäjäpalautteesta. Jaamme käyttäjäpalautteen vain, jos alkuperäinen kirjoittaja on siihen suostunut.",

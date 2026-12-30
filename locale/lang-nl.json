@@ -94,6 +94,8 @@
     "facette-no-guiding-cli-setup-description": "Ik wil mijn systeem liever opzetten zonder een installatieassistent direct in de commandoregel.",
     "fedora-description": "Fedora is een door Red Hat ondersteunde distributie met een grote focus op vrije software",
     "fedora-dnf-countme-description": "Het systeem stuurt informatie over de installatiedatum/leeftijd door bij het updaten van pakketten",
+    "fedora_silverblue-description": "Fedora Silverblue is een stabiliteit gerichte Linux-distributie met een atomaire en containergebaseerde ontwerpbenadering",
+    "fedora_workstation-description": "Fedora is een door Red Hat gesteunde Linux-distributie met een grote focus op vrije software",
     "feedback-page-bug": "Foutrapport",
     "feedback-page-feedback": "Gebruikersfeedback",
     "feedback-page-help": "We delen hier onze opvolging van gebruikersfeedback. We delen feedback alleen als de auteur daarmee akkoord is gegaan.",

@@ -94,6 +94,8 @@
     "facette-no-guiding-cli-setup-description": "Radije namestijo svoj sistem brez pomagala za namestitev neposredno v vrstici ukazov.",
     "fedora-description": "Fedora je distribucija Linuxa, ki jo podpira Red Hat, z velikim poudarkom na prosti programski opremi",
     "fedora-dnf-countme-description": "Sistem pošilja informacije o starosti namestitve med posodobitvijo paketov",
+    "fedora_silverblue-description": "Fedora Silverblue je stabilnostno usmerjena distribucija z atomsko in kontejnerizirano načrtovalno pristopom.",
+    "fedora_workstation-description": "Fedora je Linux distribucija, podprta od strane Red Hata, z velikim fokusom na slobodno računalništvo.",
     "feedback-page-bug": "Poročilo o napaki",
     "feedback-page-feedback": "Povratne informacije uporabnikov",
     "feedback-page-help": "Tukajo tukaj svoje nadaljevanja povratnih informacij uporabnikov. Povratne informacije uporabnikov delimo le, če je avtor strinjal.",

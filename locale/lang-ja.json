@@ -94,6 +94,8 @@
     "facette-no-guiding-cli-setup-description": "コマンドラインで直接インストールアシスタントを使わずにシステムをセットアップしたいです。",
     "fedora-description": "Fedora は、Red Hat がサポートする、フリーソフトウェアに重点を置いたディストリビューションです。",
     "fedora-dnf-countme-description": "システムはパッケージを更新する際に、インストール時の情報（経過時間）を送信します",
+    "fedora_silverblue-description": "Fedora Silverblueは、安定性を重視した、アトミックかつコンテナ化された設計アプローチのLinuxディストリビューションです。",
+    "fedora_workstation-description": "Fedoraは、Red HatによってバックアップされたLinuxディストリビューションであり、フリーソフトウェアに大きな焦点を当てています。",
     "feedback-page-bug": "エラー報告",
     "feedback-page-feedback": "ユーザーフィードバック",
     "feedback-page-help": "ここでは、ユーザーフィードバックのフォローアップを共有しています。フィードバックは、元の著者が同意した場合にのみ共有します。",

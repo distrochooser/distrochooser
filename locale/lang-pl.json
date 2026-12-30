@@ -94,6 +94,8 @@
     "facette-no-guiding-cli-setup-description": "Wolałbym skonfigurować mój system bez asystenta instalacji bezpośrednio w wierszu poleceń.",
     "fedora-description": "Fedora jest dystrybucją wspieraną przez Red Hat z dużym naciskiem na wolne oprogramowanie",
     "fedora-dnf-countme-description": "System przesyła informacje o wieku instalacji podczas aktualizacji pakietów",
+    "fedora_silverblue-description": "Fedora Silverblue to podejście projektowe, atomowe i kontenerowe, nastawione na stabilność, dla dystrybucji Linuksa.",
+    "fedora_workstation-description": "Fedora to wspierana dystrybucja Linuksa przez Red Hat, z dużym naciskiem na wolne oprogramowanie",
     "feedback-page-bug": "Raport błędu",
     "feedback-page-feedback": "Opinie użytkowników",
     "feedback-page-help": "Dzielimy się tutaj naszymi aktualizacjami opartymi na informacjach zwrotnych użytkowników. Udostępniamy opinie użytkowników tylko jeśli autor się z tym zgodził.",

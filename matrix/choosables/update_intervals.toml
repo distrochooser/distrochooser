@@ -1,329 +1,264 @@
 # distrochooser
 # Copyright (C) 2014-2026 Christoph Müller <distrochooser@chmr.eu>
-# 
+#
 # This program is free software: you can redistribute it and/or modify
 # it under the terms of the GNU Affero General Public License as published by
 # the Free Software Foundation, either version 3 of the License, or
 # (at your option) any later version.
-# 
+#
 # This program is distributed in the hope that it will be useful,
 # but WITHOUT ANY WARRANTY; without even the implied warranty of
 # MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
 # GNU Affero General Public License for more details.
-# 
+#
 # You should have received a copy of the GNU Affero General Public License
 # along with this program.  If not, see <http://www.gnu.org/licenses/>.
 
 # Release / Fixed point releases
 
 [[meta]]
-choosable="ubuntu"
+choosable = "ubuntu"
 meta_name = "major_update_interval"
 meta_value = "0.5"
-meta_sources = [
-    "https://endoflife.date/ubuntu"
-]
+meta_sources = ["https://endoflife.date/ubuntu"]
 
-# We derive the half a year cycle to all 
+# We derive the half a year cycle to all
 # Ubuntu derivates also
 
 [[meta]]
-choosable="kubuntu"
+choosable = "kubuntu"
 meta_name = "major_update_interval"
 meta_value = "0.5"
-meta_sources = [
-    "https://endoflife.date/ubuntu"
-]
+meta_sources = ["https://endoflife.date/ubuntu"]
 
 [[meta]]
-choosable="ubuntumate"
+choosable = "ubuntumate"
 meta_name = "major_update_interval"
 meta_value = "0.5"
-meta_sources = [
-    "https://endoflife.date/ubuntu"
-]
+meta_sources = ["https://endoflife.date/ubuntu"]
 
 [[meta]]
-choosable="lubuntu"
+choosable = "lubuntu"
 meta_name = "major_update_interval"
 meta_value = "0.5"
-meta_sources = [
-    "https://endoflife.date/ubuntu"
-]
+meta_sources = ["https://endoflife.date/ubuntu"]
 
 [[meta]]
-choosable="xubuntu"
+choosable = "xubuntu"
 meta_name = "major_update_interval"
 meta_value = "0.5"
-meta_sources = [
-    "https://endoflife.date/ubuntu"
-]
-
+meta_sources = ["https://endoflife.date/ubuntu"]
 
 [[meta]]
-choosable="elementaryos"
+choosable = "elementaryos"
 meta_name = "major_update_interval"
 meta_value = "0.5"
-meta_sources = [
-    "https://github.com/elementary/os/wiki/Release-Upgrades"
-]
+meta_sources = ["https://github.com/elementary/os/wiki/Release-Upgrades"]
 
 [[meta]]
-choosable="popos"
+choosable = "popos"
 meta_name = "major_update_interval"
 meta_value = "0.5"
-meta_sources = [
-    "https://pop-os.github.io/docs/introduction/pop-development-roadmap.html"
-]
-
+meta_sources = ["https://pop-os.github.io/docs/introduction/pop-development-roadmap.html"]
 
 [[meta]]
-choosable="mint"
+choosable = "mint"
 meta_name = "major_update_interval"
 meta_value = "1"
-meta_sources = [
-    "https://blog.linuxmint.com/?p=5086"
-]
+meta_sources = ["https://blog.linuxmint.com/?p=5086"]
 
 [[meta]]
-choosable="debian"
+choosable = "debian"
 meta_name = "major_update_interval"
 meta_value = "2"
-meta_sources = [
-    "https://endoflife.date/debian"
-]
+meta_sources = ["https://endoflife.date/debian"]
 
 [[meta]]
-choosable="devuan"
+choosable = "devuan"
 meta_name = "major_update_interval"
 meta_value = "2"
-meta_sources = [
-    "https://www.devuan.org/os/releases"
-]
+meta_sources = ["https://www.devuan.org/os/releases"]
 
 [[meta]]
-choosable="mxlinux"
+choosable = "mxlinux"
 meta_name = "major_update_interval"
 meta_value = "2"
-meta_sources = [
-    "https://mxlinux.org/release-cycle/"
-]
+meta_sources = ["https://mxlinux.org/release-cycle/"]
 
-# Deriving from the Debian cycle here 
+# Deriving from the Debian cycle here
 
 [[meta]]
-choosable="emmabuntus"
+choosable = "emmabuntus"
 meta_name = "major_update_interval"
 meta_value = "2"
 meta_sources = []
 
 # RHEL and Rocky are bound here together
-# We will map this based on the 
+# We will map this based on the
 # ast three ELS releases of RHEL
 
 [[meta]]
-choosable="rocky"
+choosable = "rocky"
 meta_name = "major_update_interval"
 meta_value = "3"
-meta_sources = [
-    "https://docs.rockylinux.org/10/releases/#timeline-and-terminology"
-]
+meta_sources = ["https://docs.rockylinux.org/10/releases/#timeline-and-terminology"]
 
 [[meta]]
-choosable="rhel"
+choosable = "rhel"
 meta_name = "major_update_interval"
 meta_value = "3"
-meta_sources = [
-    "https://endoflife.date/rhel"
-]
+meta_sources = ["https://endoflife.date/rhel"]
 
 # Rough estimate for parrot
 [[meta]]
-choosable="parrot"
+choosable = "parrot"
 meta_name = "major_update_interval"
 meta_value = "0.25"
-meta_sources = [
-    "https://www.parrotsec.org/blog/"
-]
+meta_sources = ["https://www.parrotsec.org/blog/"]
 
 [[meta]]
-choosable="deepin"
+choosable = "deepin"
 meta_name = "major_update_interval"
 meta_value = "0.25"
-meta_sources = [
-    "https://en.wikipedia.org/wiki/Deepin#cite_note-m-deepinleaderinterview-24"
-]
+meta_sources = ["https://en.wikipedia.org/wiki/Deepin#cite_note-m-deepinleaderinterview-24"]
 
 [[meta]]
-choosable="zorinos"
+choosable = "zorinos"
 meta_name = "major_update_interval"
 meta_value = "0.5"
-meta_sources = [
-    "https://help.zorin.com/docs/system-software/when-will-the-next-version-be-released/"
-]
+meta_sources = ["https://help.zorin.com/docs/system-software/when-will-the-next-version-be-released/"]
 
 [[meta]]
-choosable="fedora"
+choosable = "fedora"
 meta_name = "major_update_interval"
 meta_value = "0.5"
-meta_sources = [
-    "https://docs.fedoraproject.org/en-US/releases/lifecycle/"
-]
+meta_sources = ["https://docs.fedoraproject.org/en-US/releases/lifecycle/"]
+
+[[meta]]
+choosable = "fedora"
+meta_name = "major_update_interval"
+meta_value = "1.083333"
+meta_variants = "silverblue"
+meta_sources = ["https://fedoraproject.org/atomic-desktops/silverblue/"]
 
 # Deriving fedora here also
 
 [[meta]]
-choosable="asahilinux"
+choosable = "asahilinux"
 meta_name = "major_update_interval"
 meta_value = "0.5"
-meta_sources = [
-]
-
+meta_sources = []
 
 # Bazzite derives the update from fedora
 
 [[meta]]
-choosable="bazzite"
+choosable = "bazzite"
 meta_name = "major_update_interval"
 meta_value = "0.5"
-meta_sources = [
-]
+meta_sources = []
 
 [[meta]]
-choosable="opensuse"
+choosable = "opensuse"
 meta_name = "major_update_interval"
 meta_variants = "leap"
 meta_value = "1"
-meta_sources = [
-    "https://en.opensuse.org/openSUSE:Roadmap"
-]
+meta_sources = ["https://en.opensuse.org/openSUSE:Roadmap"]
 
 [[meta]]
-choosable="opensuse"
+choosable = "opensuse"
 meta_name = "major_update_interval"
 meta_variants = "tumbleweed"
 meta_value = "0"
-meta_sources = [
-    "https://en.opensuse.org/openSUSE:Roadmap"
-]
+meta_sources = ["https://en.opensuse.org/openSUSE:Roadmap"]
 
 # Tails is super frequent -> TODO: Make Rolling?
 
 [[meta]]
-choosable="tails"
+choosable = "tails"
 meta_name = "major_update_interval"
 meta_value = "0.0384615384615"
-meta_sources = [
-    "https://tails.net/contribute/release_schedule/"
-]
-
+meta_sources = ["https://tails.net/contribute/release_schedule/"]
 
 # Rolling releases
 
 [[meta]]
-choosable="gentoo"
+choosable = "gentoo"
 meta_name = "major_update_interval"
 meta_value = "0"
-meta_sources = [
-    "https://en.wikipedia.org/wiki/Gentoo_Linux"
-]
+meta_sources = ["https://en.wikipedia.org/wiki/Gentoo_Linux"]
 
 [[meta]]
-choosable="arch"
+choosable = "arch"
 meta_name = "major_update_interval"
 meta_value = "0"
-meta_sources = [
-    "https://wiki.archlinux.org/title/Arch_Linux"
-]
+meta_sources = ["https://wiki.archlinux.org/title/Arch_Linux"]
 
 [[meta]]
-choosable="artix"
+choosable = "artix"
 meta_name = "major_update_interval"
 meta_value = "0"
-meta_sources = [
-    "https://artixlinux.org/"
-]
+meta_sources = ["https://artixlinux.org/"]
 
 [[meta]]
-choosable="cachyos"
+choosable = "cachyos"
 meta_name = "major_update_interval"
 meta_value = "0"
-meta_sources = [
-    "https://en.wikipedia.org/wiki/CachyOS"
-]
+meta_sources = ["https://en.wikipedia.org/wiki/CachyOS"]
 
 [[meta]]
-choosable="void"
+choosable = "void"
 meta_name = "major_update_interval"
 meta_value = "0"
-meta_sources = [
-    "https://docs.voidlinux.org/"
-]
+meta_sources = ["https://docs.voidlinux.org/"]
 
 [[meta]]
-choosable="manjaro"
+choosable = "manjaro"
 meta_name = "major_update_interval"
 meta_value = "0"
-meta_sources = [
-    "https://wiki.manjaro.org/index.php?title=Special:MyLanguage/The_Rolling_Release_Development_Model"
-]
+meta_sources = ["https://wiki.manjaro.org/index.php?title=Special:MyLanguage/The_Rolling_Release_Development_Model"]
 
 [[meta]]
-choosable="solus"
+choosable = "solus"
 meta_name = "major_update_interval"
 meta_value = "0"
-meta_sources = [
-    "https://help.getsol.us/docs/packaging/procedures/release-processes/"
-]
+meta_sources = ["https://help.getsol.us/docs/packaging/procedures/release-processes/"]
 
 [[meta]]
-choosable="pclinuxos"
+choosable = "pclinuxos"
 meta_name = "major_update_interval"
 meta_value = "0"
-meta_sources = [
-    "https://en.wikipedia.org/wiki/PCLinuxOS"
-]
+meta_sources = ["https://en.wikipedia.org/wiki/PCLinuxOS"]
 
 [[meta]]
-choosable="nobara"
+choosable = "nobara"
 meta_name = "major_update_interval"
 meta_value = "0"
-meta_sources = [
-    "https://wiki.nobaraproject.org/en/general-usage/troubleshooting/upgrade-nobara"
-]
-
+meta_sources = ["https://wiki.nobaraproject.org/en/general-usage/troubleshooting/upgrade-nobara"]
 
 # No fixed schedule
 
 [[meta]]
-choosable="slackware"
+choosable = "slackware"
 meta_name = "major_update_interval"
 meta_value = "-1"
-meta_sources = [
-    "https://docs.slackware.com/slackware:faq"
-]
+meta_sources = ["https://docs.slackware.com/slackware:faq"]
 
 [[meta]]
-choosable="qubesos"
+choosable = "qubesos"
 meta_name = "major_update_interval"
 meta_value = "-1"
-meta_sources = [
-    "https://doc.qubes-os.org/en/latest/developer/releases/version-scheme.html#release-schedule-policy"
-]
+meta_sources = ["https://doc.qubes-os.org/en/latest/developer/releases/version-scheme.html#release-schedule-policy"]
 
 [[meta]]
-choosable="cruxlinux"
+choosable = "cruxlinux"
 meta_name = "major_update_interval"
 meta_value = "-1"
-meta_sources = [
-    "https://crux.nu/Wiki/FaqGeneral"
-]
+meta_sources = ["https://crux.nu/Wiki/FaqGeneral"]
 
 # TODO: no new update since years
 
 [[meta]]
-choosable="knoppix"
+choosable = "knoppix"
 meta_name = "major_update_interval"
 meta_value = "-1"
-meta_sources = [
-]
+meta_sources = []

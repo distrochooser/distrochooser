@@ -94,6 +94,8 @@
     "facette-no-guiding-cli-setup-description": "Sistemimi birbaşa əmr sətrində quraşdırma köməkçisi olmadan qurmağı üstün tuturam.",
     "fedora-description": "Fedora, azad proqram təminatına böyük diqqət yetirən Red Hat dəstəkli paylanmadır",
     "fedora-dnf-countme-description": "Sistem paketləri yeniləyərkən quraşdırma yaşı haqqında məlumat ötürür",
+    "fedora_silverblue-description": "Fedora Silverblue, stabilitetə fokuslanmış, atomik və konteynerləşdirilmiş dizayn yanaşması olan bir Linux distribyusiyasıdır.",
+    "fedora_workstation-description": "Fedora Red Hat tərəfindən dəstəklənən və azad proqram təminatına böyük diqqət yetirən bir Linux paylanmasıdır.",
     "feedback-page-bug": "Xəta hesabatı",
     "feedback-page-feedback": "İstifadəçi rəy",
     "feedback-page-help": "Biz istifadəçi rəyinin izlənməsini burada bölüşürük. İstifadəçi rəyini yalnız müəllif razılaşdısa bölüşürük.",

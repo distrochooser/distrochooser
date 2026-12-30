@@ -20,6 +20,23 @@ choosables = ["Bazzite", "nixos"]
 how = "positive"
 sources = ["Bazzite;https://docs.bazzite.gg/Installing_and_Managing_Software/rpm-ostree/?h=rpm+os#using-rpm-ostree", "https://discourse.nixos.org/t/introduction-to-immutable-linux-systems/30460"]
 
+[assignment.uses-immutable-design-silverblue]
+description = "uses-immutable-design"
+facettes = ["distro-with-immutable-design"]
+choosables = ["fedora"]
+variants = "silverblue"
+how = "positive"
+sources = ["fedora;https://www.redhat.com/en/blog/immutability-silverblue"]
+
+# fedora has a variant mapping, so we add another for Workstation
+[assignment.uses-immutable-design-fedora-workstation]
+description = "no-immutable-design"
+facettes = ["distro-with-immutable-design"]
+choosables = ["fedora"]
+variants = "workstation"
+how = "negative"
+sources = []
+
 [assignment.no-immutable-design]
 facettes = ["distro-with-immutable-design"]
 choosables = [
@@ -43,7 +60,6 @@ choosables = [
   "cruxlinux",
   "knoppix",
   "gentoo",
-  "fedora",
   "mxlinux",
   "rhel",
   "rocky",

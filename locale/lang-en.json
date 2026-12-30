@@ -96,6 +96,8 @@
     "facette-no-guiding-cli-setup-description": "I prefer to set up my system without an installation assistant directly in the command line.",
     "fedora-description": "Fedora is a Red Hat backed Linux distribution with a large focus on free software",
     "fedora-dnf-countme-description": "The system transmits information about installation age when updating packages",
+    "fedora_silverblue-description": "Fedora Silverblue is a stability focused distribution atomic and containerized design approach",
+    "fedora_workstation-description": "Fedora is a Red Hat backed Linux distribution with a large focus on free software",
     "feedback-page-bug": "Error report",
     "feedback-page-feedback": "User feedback",
     "feedback-page-help": "We share updates on user feedback here. We only share feedback if the original author agreed to it.",

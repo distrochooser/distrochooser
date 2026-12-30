@@ -1,16 +1,16 @@
 # distrochooser
 # Copyright (C) 2014-2026 Christoph Müller <distrochooser@chmr.eu>
-# 
+#
 # This program is free software: you can redistribute it and/or modify
 # it under the terms of the GNU Affero General Public License as published by
 # the Free Software Foundation, either version 3 of the License, or
 # (at your option) any later version.
-# 
+#
 # This program is distributed in the hope that it will be useful,
 # but WITHOUT ANY WARRANTY; without even the implied warranty of
 # MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
 # GNU Affero General Public License for more details.
-# 
+#
 # You should have received a copy of the GNU Affero General Public License
 # along with this program.  If not, see <http://www.gnu.org/licenses/>.
 
@@ -27,94 +27,73 @@
 # until proven otherwise
 [assignment.no-known-telemetry]
 facettes = ["no-telemetry"]
-choosables = [
-    "artix",
-    "emmabuntus",
-    "nobara",
-    "cachyos",
-    "asahi", 
-    "popos",
-    "nixos",
-    "manjaro",
-    "pclinuxos",
-    "mint",
-    "cruxlinux",
-    "mxlinux",
-    "gentoo",
-    "knoppix"
-]
+choosables = ["artix", "emmabuntus", "nobara", "cachyos", "asahi", "popos", "nixos", "manjaro", "pclinuxos", "mint", "cruxlinux", "mxlinux", "gentoo", "knoppix"]
 how = "positive"
-sources = [
-    "cachyos;https://discuss.cachyos.org/t/cachy-os-telemetry/29429",
-    "manjaro;https://forum.manjaro.org/t/whatever-happened-to-mdd/186715/6"
-]
+sources = ["cachyos;https://discuss.cachyos.org/t/cachy-os-telemetry/29429", "manjaro;https://forum.manjaro.org/t/whatever-happened-to-mdd/186715/6"]
 
 # General mapping for privacy focused distros
 [assignment.general-privacy-focused]
 facettes = ["privacy-focused"]
 choosables = [
-    "tails",
-    "qubesos",
-    "parrot"
+  "tails",
+  "qubesos",
+  "parrot",
 ]
 how = "positive"
-sources = [
-    "tails;https://tails.net/about/index.en.html"
+sources = ["tails;https://tails.net/about/index.en.html"]
+
+[assignment.general-privacy-focused-variants]
+description = "general-privacy-focused"
+facettes = ["privacy-focused"]
+choosables = [
+  "fedora",
 ]
+how = "positive"
+variants = "silverblue"
+sources = ["fedora;https://fedoraproject.org/atomic-desktops/silverblue/"]
 
 # Distro specific mappings
 
 [assignment.elementary-no-data-statement]
 facettes = ["no-telemetry"]
 choosables = [
-    "elementaryos",
+  "elementaryos",
 ]
 how = "positive"
-sources = [
-    "elementaryos;https://elementary.io/privacy"
-]
+sources = ["elementaryos;https://elementary.io/privacy"]
+
 [assignment.solus-no-data-statement]
 facettes = ["no-telemetry"]
 choosables = [
-    "solus",
+  "solus",
 ]
 how = "positive"
-sources = [
-    "solus;https://getsol.us/privacy/"
-]
+sources = ["solus;https://getsol.us/privacy/"]
 
 [assignment.tails-tor]
 facettes = ["no-telemetry"]
 choosables = [
-    "tails",
+  "tails",
 ]
 how = "positive"
-sources = [
-    "tails;https://tails.net/about/index.en.html"
-]
+sources = ["tails;https://tails.net/about/index.en.html"]
 
 [assignment.debian-popcon]
 facettes = ["no-telemetry"]
-choosables = [
-    "debian",
-    "devuan"
-]
+choosables = ["debian", "devuan"]
 how = "positive"
 sources = [
-    "debian;https://popcon.debian.org/",
-    "devuan;https://www.devuan.org/os/documentation/install-guides/excalibur/install-devuan",
+  "debian;https://popcon.debian.org/",
+  "devuan;https://www.devuan.org/os/documentation/install-guides/excalibur/install-devuan",
 ]
-
 
 [assignment.arch-de-pkgstats]
 facettes = ["no-telemetry"]
 choosables = [
-    "arch",
+  "arch",
 ]
 how = "positive"
-sources = [
-    "arch;https://wiki.archlinux.org/title/Pkgstats"
-]
+sources = ["arch;https://wiki.archlinux.org/title/Pkgstats"]
 
 # https://fedoramagazine.org/getting-better-at-counting-rpm-ostree-based-systems/
 # https://discuss.privacyguides.net/t/bazzite-ships-with-telemetry-enabled/27283/2
@@ -123,85 +102,69 @@ sources = [
 # https://coreos.github.io/rpm-ostree/countme/
 [assignment.fedora-dnf-countme]
 facettes = ["no-telemetry"]
-choosables = [
-    "fedora",
-    "bazzite"
-]
+choosables = ["fedora", "bazzite"]
 how = "negative"
-sources = [
-    "fedora;https://fedoraproject.org/wiki/Changes/DNF_Better_Counting",
-    "bazzite;https://discuss.privacyguides.net/t/bazzite-ships-with-telemetry-enabled/27283/2",
-    "rocky;https://forums.rockylinux.org/t/the-usage-situation-of-rocky-linux/17439/26"
-]
+sources = ["fedora;https://fedoraproject.org/wiki/Changes/DNF_Better_Counting", "bazzite;https://discuss.privacyguides.net/t/bazzite-ships-with-telemetry-enabled/27283/2", "rocky;https://forums.rockylinux.org/t/the-usage-situation-of-rocky-linux/17439/26"]
 
-# Basically a similar situation as with Debian popcon, but as 
-# the popcon will ask for install, here it's enabled and the user 
+# Basically a similar situation as with Debian popcon, but as
+# the popcon will ask for install, here it's enabled and the user
 # can opt out (which is imo completely fine) - but it's no opt-in
 # therefore we will map it here as negative as this is also a persistent ping
 
 [assignment.zorinos-census]
 facettes = ["no-telemetry"]
 choosables = [
-    "zorinos",
+  "zorinos",
 ]
 how = "negative"
 sources = [
-    "zorinos;https://zorin.com/legal/privacy/",
+  "zorinos;https://zorin.com/legal/privacy/",
 ]
-
 
 [assignment.motd-parameters]
 facettes = ["no-telemetry"]
 choosables = [
-    "kubuntu",
-    "ubuntu",
-    "lubuntu",
-    "xubuntu",
-    "ubuntumate",
+  "kubuntu",
+  "ubuntu",
+  "lubuntu",
+  "xubuntu",
+  "ubuntumate",
 ]
 how = "negative"
 sources = [
-    "ubuntu;https://canonical.com/legal/motd",
+  "ubuntu;https://canonical.com/legal/motd",
 ]
 
 [assignment.opensuse-uuid]
 facettes = ["no-telemetry"]
 choosables = [
-    "opensuse",
+  "opensuse",
 ]
 how = "negative"
 sources = [
-    "opensuse;https://en.opensuse.org/openSUSE:Statistics",
+  "opensuse;https://en.opensuse.org/openSUSE:Statistics",
 ]
 
 [assignment.void-popcorn]
 facettes = ["no-telemetry"]
 choosables = [
-    "void",
+  "void",
 ]
 how = "positive"
 sources = [
-    "void;https://docs.voidlinux.org/contributing/index.html",
+  "void;https://docs.voidlinux.org/contributing/index.html",
 ]
-
 
 [assignment.read-eula]
 facettes = ["no-telemetry"]
-choosables = [
-    "deepin"
-]
+choosables = ["deepin"]
 how = "neutral"
-sources = [
-]
+sources = []
 
 [assignment.rhel-clients]
 facettes = ["no-telemetry"]
 choosables = [
-    "rhel",
+  "rhel",
 ]
 how = "negative"
-sources = [
-    "rhel;https://docs.redhat.com/en/documentation/red_hat_lightspeed/1-latest/get_started-con_client_tools_and_components"
-]
-
-
+sources = ["rhel;https://docs.redhat.com/en/documentation/red_hat_lightspeed/1-latest/get_started-con_client_tools_and_components"]
