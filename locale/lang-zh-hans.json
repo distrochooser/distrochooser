@@ -267,6 +267,7 @@
     "paid-version-existing-facette-paid-support-ok-description": "此 Linux 发行版有非免费版本$",
     "pantheon-default-description": "标准桌面环境是“Pantheon”。",
     "parrot-description": "Parrot OS 是一个基于 Debian 的欧洲 Linux 发行版。其 Home Edition 专为日常使用而设计，并高度关注隐私。它面向学生和软件开发人员。",
+    "parrot_security-edition-description": "Parrot OS 是一个欧洲的基于Debian的Linux发行版。该版本为IT安全用例带来了一套额外的工具。",
     "pc-knowledge-page-help": "某些 Linux 发行版的安装和使用比其他发行版更复杂。您如何评价自己在计算机方面的专业技能？$",
     "pc-knowledge-page-text": "您如何评价自己使用计算机的熟练程度？$",
     "pc-knowledge-page-title": "计算机知识$",

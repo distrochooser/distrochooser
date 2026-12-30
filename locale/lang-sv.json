@@ -267,6 +267,7 @@
     "paid-version-existing-facette-paid-support-ok-description": "Det finns en icke-fri version av den här distributionen",
     "pantheon-default-description": "Standarddatorgränssnittet är 'Pantheon'.",
     "parrot-description": "Parrot OS är en europeisk Debian-baserad Linux-distribution. Dess Home Edition är anpassad för daglig användning med starkt fokus på integritet. Den är avsedd för studenter och mjukvaruutvecklare.",
+    "parrot_security-edition-description": "Parrot OS är en europeisk Debian-baserad Linux-distribution. Denna variant medför ett extra set av verktyg för IT-säkerhetsanvändningsfall.",
     "pc-knowledge-page-help": "Vissa Linuxdistributioner är mer komplicerade att installera och använda än andra. Hur bedömer du din personliga datorkunskap?",
     "pc-knowledge-page-text": "Hur skulle du bedöma din förmåga att använda en dator?",
     "pc-knowledge-page-title": "Datorkunskap",

@@ -267,6 +267,7 @@
     "paid-version-existing-facette-paid-support-ok-description": "プログラムのバージョンがゲームに十分最新ではない可能性があります",
     "pantheon-default-description": "標準のデスクトップ環境は「Pantheon」です。",
     "parrot-description": "Parrot OSは、DebianベースのヨーロッパのLinuxディストリビューションです。Home Editionは、プライバシーに重点を置いて日常的な使用のために調整されています。学生やソフトウェア開発者を対象としています。",
+    "parrot_security-edition-description": "Parrot OSは、ヨーロッパのDebianベースのLinuxディストリビューションです。このバリアントは、ITセキュリティのユースケース向けの追加ツール群を提供します。",
     "pc-knowledge-page-help": "Linux ディストリビューションの中には、インストールと使用が他のディストリビューションよりも複雑なものがあります。コンピューターに関するご自身の専門知識をどのように評価しますか？",
     "pc-knowledge-page-text": "あなたはどのくらいコンピューターに慣れていますか？",
     "pc-knowledge-page-title": "コンピュータに関する知識",
