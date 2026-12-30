@@ -227,6 +227,7 @@
     "no-ai-description": "Linux dağıtımı, yapay zeka temelli katkıları reddetmek için bir kılavuz oluşturmalı ve bunu desteklemelidir.",
     "no-fixed-schedule-description": "Sabit bir sürüm takvimi yok.",
     "no-guiding-cli-setup-description": "Kurulum konsol tabanlıdır ve esnek, kullanıcı tarafından tanımlanmış bir sırayla yapılabilir.",
+    "no-immutable-design-description": "Temel işletim sistemi bileşenleri için değiştirilemez bir tasarım yaklaşımı kullanmıyor",
     "no-known-telemetry-description": "Telemetri bileşeni yok.",
     "no-linux-contact-description": "Çok az ya da hiç Linux kullanmadım",
     "no-systemd-description": "Genel olarak systemd yok",

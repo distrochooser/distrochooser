@@ -227,6 +227,7 @@
     "no-ai-description": "Linux-distributionen bör stödja och fastställa riktlinjer för att avvisa bidrag baserade på artificiell intelligens.",
     "no-fixed-schedule-description": "Det finns inget fast utgivningsschema.",
     "no-guiding-cli-setup-description": "Installationen sker i konsolen i en flexibel, användardefinierad ordning.",
+    "no-immutable-design-description": "Använder inte en oföränderlig designansats för kärnkomponenter i operativsystemet",
     "no-known-telemetry-description": "Inga telemetrikkomponenter.",
     "no-linux-contact-description": "Jag har lite eller inga kunskaper om Linux",
     "no-systemd-description": "Ingen systemd i allmänhet",

@@ -227,6 +227,7 @@
     "no-ai-description": "Linux-jakelun tulisi hyväksyä ja vahvistaa toimintaohje, joka torjuu tekoälyyn perustuvat lisäykset ja parannusehdotukset.",
     "no-fixed-schedule-description": "Vakiintunutta julkaisuaikataulua ei ole.",
     "no-guiding-cli-setup-description": "Asennus tapahtuu komentorivillä ja sen voi määrittää joustavasti käyttäjän määrittelemällä järjestyksellä.",
+    "no-immutable-design-description": "Ei käytä muuttumatonta suunnitteluperiaatetta ydinos järjestelmäkomponenteille",
     "no-known-telemetry-description": "Ei telemetrikomponentteja.",
     "no-linux-contact-description": "Minulla on vähän tai ei ollenkaan tietoa Linuxista",
     "no-systemd-description": "Ei systemdiä yleisesti",

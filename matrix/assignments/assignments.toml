@@ -132,18 +132,6 @@ choosables = [
 ]
 how = "positive"
 
-
-
-[assignment.uses-immutable-design]
-facettes = ["distro-with-immutable-design"]
-choosables = [
-    "Bazzite",
-]
-how = "positive"
-sources = [
-    "Bazzite;https://docs.bazzite.gg/Installing_and_Managing_Software/rpm-ostree/?h=rpm+os#using-rpm-ostree"
-]
-
 [assignment.stable-updates-facette-prefer-stable]
 facettes = ["prefer-stable"]
 choosables = [

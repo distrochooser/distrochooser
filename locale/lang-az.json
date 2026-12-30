@@ -227,6 +227,7 @@
     "no-ai-description": "Linux distribyutivi süni intellektə qadağa qoyan siyasəti dəstəkləməlidir və tətbiq etməlidir.",
     "no-fixed-schedule-description": "Xüsusi bir buraxılış cədvəli yoxdur.",
     "no-guiding-cli-setup-description": "Quraşdırma konsolda, fleksibl və istifadəçi tərəfindən təyin edilmiş qaydada aparılır.",
+    "no-immutable-design-description": "Əsas əməliyyat sistemi komponentləri üçün dəyişməz dizayn yanaşmasından istifadə etmir.",
     "no-known-telemetry-description": "Telemetriya komponentləri yoxdur.",
     "no-linux-contact-description": "Linux haqqında məlumatım azdır və ya heç yoxdur",
     "no-systemd-description": "Ümumiyyətlə systemd yoxdur",

@@ -227,6 +227,7 @@
     "no-ai-description": "Distribucija Linuxa bi morala podpreti in vzpostaviti smernice za zavračanje prispevkov, ki temeljijo na umetni inteligenci.",
     "no-fixed-schedule-description": "Ničja ni fiksna rasporeditev izdajanja.",
     "no-guiding-cli-setup-description": "Namestitev je konsolna in jo lahko izvedete v fleksibilnem, uporabniško določenem vrstnem redu.",
+    "no-immutable-design-description": "Ne uporablja nemenjljivega pristopa oblikovanja za osnovne komponente operacijskega sistema.",
     "no-known-telemetry-description": "Brez telemetričnih komponent.",
     "no-linux-contact-description": "Imam malo ali nič znanja o operacijskih sistemih, ki temeljijo na Linuxu",
     "no-systemd-description": "Ni sistemd v splošnem smislu",

@@ -227,6 +227,7 @@
     "no-ai-description": "Linuxディストリビューションは、人工知能に基づく貢献を拒否するガイドラインを支持し確立すべきである。",
     "no-fixed-schedule-description": "固定のリリーススケジュールはありません。",
     "no-guiding-cli-setup-description": "インストールはコンソールベースで、柔軟にユーザーが定義した順序で行えます。",
+    "no-immutable-design-description": "コアOSコンポーネントに対して不変な設計アプローチを使用していません",
     "no-known-telemetry-description": "テレメトリコンポーネントなし。",
     "no-linux-contact-description": "Linux ベースのオペレーティングシステムについての知識がほとんどないか全くない",
     "no-systemd-description": "systemdなしで全般的に",

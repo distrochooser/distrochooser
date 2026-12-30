@@ -229,6 +229,7 @@
     "no-ai-description": "De Linux-Distribuition sött zuegstimme und en Richtlini feschtlege, um Biiträg abzlehne, wo uf künstlichi Intelligenz basieret sind.",
     "no-fixed-schedule-description": "Es git kei fixe Usschigszytplan.",
     "no-guiding-cli-setup-description": "D'Installierig lauft uf Konsolebasis und isch inere flexiblä, vom Brucher definiierte Räihiigkeit möglich.",
+    "no-immutable-design-description": "Es bruucht kei unveränderlichs Design-Konzept für d'Kern-Betriebssystem-Komponänte",
     "no-known-telemetry-description": "Kei Telemetrie-Komponente.",
     "no-linux-contact-description": "Ich ha chlii oder gar kei Wüsse über Linux-basierti Betriebssyschtäm",
     "no-systemd-description": "Kei systemd generell",

@@ -227,6 +227,7 @@
     "no-ai-description": "A distribuição Linux deve apoiar e estabelecer uma diretriz para rejeitar contribuições baseadas em inteligência artificial.",
     "no-fixed-schedule-description": "Não há um cronograma de lançamento fixo.",
     "no-guiding-cli-setup-description": "A instalação é baseada em console e pode ser feita em uma ordem flexível e definida pelo usuário.",
+    "no-immutable-design-description": "Não utiliza uma abordagem de design imutável para componentes essenciais do sistema operacional",
     "no-known-telemetry-description": "Sem componentes de telemetria.",
     "no-linux-contact-description": "Tenho pouco ou nenhum conhecimento sobre Linux",
     "no-systemd-description": "Sem systemd em geral",

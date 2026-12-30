@@ -227,6 +227,7 @@
     "no-ai-description": "Linux发行版应制定并推行一项准则，拒绝基于人工智能的贡献。",
     "no-fixed-schedule-description": "没有固定的发布时间表。",
     "no-guiding-cli-setup-description": "安装基于控制台，可以按用户自定义的灵活顺序进行。",
+    "no-immutable-design-description": "核心操作系统组件不采用不可变设计方法",
     "no-known-telemetry-description": "没有遥测组件。",
     "no-linux-contact-description": "我对基于 Linux 的操作系统知之甚少或一无所知$",
     "no-systemd-description": "一般不使用 systemd",

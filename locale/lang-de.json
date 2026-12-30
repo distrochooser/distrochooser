@@ -227,6 +227,7 @@
     "no-ai-description": "Die Distribution sollte eine Richtlinie ohne KI befürworten und etablieren.",
     "no-fixed-schedule-description": "Es gibt keinen festen Veröffentlichungsplan.",
     "no-guiding-cli-setup-description": "Die Installation erfolgt über die Konsole und kann in einer flexiblen, benutzerdefinierten Reihenfolge durchgeführt werden.",
+    "no-immutable-design-description": "Verwendet keinen unveränderlichen Designansatz für Kernkomponenten des Betriebssystems",
     "no-known-telemetry-description": "Keine Telemetrie-Komponenten.",
     "no-linux-contact-description": "Ich habe noch nie mit Linux gearbeitet.",
     "no-systemd-description": "Kein systemd generell",

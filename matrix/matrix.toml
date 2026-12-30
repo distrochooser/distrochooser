@@ -56,5 +56,6 @@
 #include ./assignments/privacy.toml
 #include ./assignments/updates.toml
 #include ./assignments/deprecated-updates.toml
+#include ./assignments/immutable.toml
 
 #include ./glossary/glossary.toml

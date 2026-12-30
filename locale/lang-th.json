@@ -229,6 +229,7 @@
     "no-ai-description": "Linux distribution ควรรับรองและสร้างแนวทางปฏิบัติเพื่อปฏิเสธการสนับสนุน (Contribution) ที่มาจากปัญญาประดิษฐ์",
     "no-fixed-schedule-description": "ไม่มีกำหนดการปล่อยตัวที่ตายตัว",
     "no-guiding-cli-setup-description": "การติดตั้งใช้คอนโซล โดยมีลำดับที่ยืดหยุ่นและกำหนดโดยผู้ใช้",
+    "no-immutable-design-description": "ไม่ใช้แนวทางการออกแบบแบบไม่เปลี่ยนแปลงสำหรับส่วนประกอบหลักของระบบปฏิบัติการ",
     "no-known-telemetry-description": "ไม่มีองค์ประกอบโทรมาตร",
     "no-linux-contact-description": "ฉันมีความรู้น้อยหรือไม่มีความรู้เลยเกี่ยวกับระบบปฏิบัติการตระกูล Linux",
     "no-systemd-description": "ไม่มี systemd โดยทั่วไป",

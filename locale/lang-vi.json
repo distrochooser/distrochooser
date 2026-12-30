@@ -227,6 +227,7 @@
     "no-ai-description": "Phân phối Linux nên ủng hộ và thiết lập một hướng dẫn để từ chối các đóng góp dựa trên trí tuệ nhân tạo.",
     "no-fixed-schedule-description": "Không có lịch phát hành cố định.",
     "no-guiding-cli-setup-description": "Việc cài đặt được thực hiện trên console theo một trình tự linh hoạt và do người dùng tự định nghĩa.",
+    "no-immutable-design-description": "Không sử dụng phương pháp thiết kế bất biến cho các thành phần cốt lõi của hệ điều hành",
     "no-known-telemetry-description": "Không có thành phần telemetry.",
     "no-linux-contact-description": "Tôi có ít hoặc không có kiến thức về Linux",
     "no-systemd-description": "Nói chung không có systemd",

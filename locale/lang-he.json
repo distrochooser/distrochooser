@@ -227,6 +227,7 @@
     "no-ai-description": "הפצת לינוקס צריכה לאמץ ולקבוע קווים מנחים לדחיית תרומות המבוססות על בינה מלאכותית.",
     "no-fixed-schedule-description": "אין לוח זמנים קבוע להשחרור.",
     "no-guiding-cli-setup-description": "ההתקנה היא מבוססת קונסולה ובסדר גמיש המוגדר על ידי המשתמש.",
+    "no-immutable-design-description": "Verwendet keinen unveränderlichen Designansatz für Kernkomponenten des Betriebssystems",
     "no-known-telemetry-description": "ללא רכיבי טלמטריה.",
     "no-linux-contact-description": "יש לי ידע קטן או אפסי בלינוקס",
     "no-systemd-description": "בלי systemd בכלל",

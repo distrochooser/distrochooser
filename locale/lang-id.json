@@ -227,6 +227,7 @@
     "no-ai-description": "Distribusi Linux harus mendukung dan menetapkan pedoman untuk menolak kontribusi yang didasarkan pada kecerdasan buatan.",
     "no-fixed-schedule-description": "Tidak ada jadwal rilis yang tetap.",
     "no-guiding-cli-setup-description": "Instalasi berbasis konsol dalam urutan yang fleksibel dan ditentukan oleh pengguna.",
+    "no-immutable-design-description": "Tidak menggunakan pendekatan desain yang tidak dapat diubah untuk komponen sistem operasi inti",
     "no-known-telemetry-description": "Tanpa komponen telemetri.",
     "no-linux-contact-description": "Saya hampir atau tidak tahu apapun mengenai Linux",
     "no-systemd-description": "Tanpa systemd pada umumnya",
