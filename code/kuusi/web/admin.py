@@ -70,6 +70,7 @@ class SessionAdmin(admin.ModelAdmin):
         "language_code",
         "result_id",
         "user_agent",
+        "is_bot",
         "is_container_visible",
         "is_ack",
         "import_date_time",
@@ -82,6 +83,7 @@ class SessionAdmin(admin.ModelAdmin):
     list_filter = [
         "is_container_visible",
         "is_ack",
+        "is_bot",
         "language_code",
         "entry_point",
         "import_date_time",

@@ -30,6 +30,7 @@ from time import time
 from random import randint
 from os import environ
 from web.models.choosable import Choosable
+from user_agents import parse
 
 
 def get_session_result_id() -> str:
@@ -44,6 +45,7 @@ def get_session_result_id() -> str:
 class Session(models.Model):
     started = models.DateTimeField(default=timezone.now, null=False, blank=False)
     user_agent = models.CharField(default=None, null=True, blank=True, max_length=255)
+    is_bot = models.BooleanField(default=False)
     result_id = models.CharField(
         default=get_session_result_id, max_length=36, null=False, blank=False
     )
@@ -161,6 +163,13 @@ class Session(models.Model):
         cache.set(cache_key, self)
 
     def save(self, **kwargs):
+        # Let the session store it's bot flag on save
+        # If it fails, we just ignore it.
+        try:
+            user_agent_parsed = parse(self.user_agent)
+            self.is_bot = user_agent_parsed.is_bot
+        except:
+            pass
         super().save(**kwargs)
         self.cache()
 
