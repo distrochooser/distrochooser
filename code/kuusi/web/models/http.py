@@ -1,6 +1,6 @@
 """
 distrochooser
-Copyright (C) 2014-2026 Christoph Müller <distrochooser@chmr.eu>
+Copyright (C) 2014-2027 Christoph Müller <distrochooser@chmr.eu>
 
 This program is free software: you can redistribute it and/or modify
 it under the terms of the GNU Affero General Public License as published by
@@ -18,7 +18,8 @@ along with this program.  If not, see <http://www.gnu.org/licenses/>.
 
 from django.http import HttpRequest
 
+
 class WebHttpRequest(HttpRequest):
-    session_obj = None # web.models.Session
+    session_obj = None  # web.models.Session
     has_behaviour_popups: bool = False
     has_errors: bool = False

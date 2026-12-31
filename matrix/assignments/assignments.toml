@@ -1,289 +1,147 @@
 # distrochooser
-# Copyright (C) 2014-2026 Christoph Müller <distrochooser@chmr.eu>
-# 
+# Copyright (C) 2014-2027 Christoph Müller <distrochooser@chmr.eu>
+#
 # This program is free software: you can redistribute it and/or modify
 # it under the terms of the GNU Affero General Public License as published by
 # the Free Software Foundation, either version 3 of the License, or
 # (at your option) any later version.
-# 
+#
 # This program is distributed in the hope that it will be useful,
 # but WITHOUT ANY WARRANTY; without even the implied warranty of
 # MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
 # GNU Affero General Public License for more details.
-# 
+#
 # You should have received a copy of the GNU Affero General Public License
 # along with this program.  If not, see <http://www.gnu.org/licenses/>.
-
 
 [assignment.privacy-thirdparty-facette-privacy-no-connections-unless-wanted]
 facettes = ["privacy-no-connections-unless-wanted"]
 choosables = []
 how = "blocking"
 
-
-
-
 [assignment.user-selection-affects-privacy-facette-privacy-no-connections-unless-wanted]
 facettes = ["privacy-no-connections-unless-wanted"]
 choosables = [
-    "debian",
-    "tails",
-    "devuan",
-    "arch",
-    "mint",
-    "opensuse",
-    "solus",
-    "manjaro",
-    "pclinuxos",
-    "rocky",
-    "rhel",
-    "MXLinux",
-    "Fedora",
-    "Gentoo",
-    "Knoppix",
-    "CruxLinux",
-    "ZorinOS",
-    "qubesos",
-    "void",
-    "artix",
+  "debian",
+  "tails",
+  "devuan",
+  "arch",
+  "mint",
+  "opensuse",
+  "solus",
+  "manjaro",
+  "pclinuxos",
+  "rocky",
+  "rhel",
+  "MXLinux",
+  "Fedora",
+  "Gentoo",
+  "Knoppix",
+  "CruxLinux",
+  "ZorinOS",
+  "qubesos",
+  "void",
+  "artix",
 ]
 how = "positive"
-
-
-
 
 [assignment.supports-privacy-facette-privacy-no-connections-unless-wanted]
 facettes = ["privacy-no-connections-unless-wanted"]
 choosables = ["elementaryos", "emmabuntus", "parrot"]
 how = "positive"
 
-
-
-
 [assignment.privacy-thirdparty-facette-okay-when-working]
 facettes = ["okay-when-working"]
 choosables = ["ubuntu"]
 how = "negative"
 
-
-
-
 [assignment.appstore-facette-app-store-gui]
 facettes = ["app-store-gui"]
-choosables = [
-    "ubuntu",
-    "mint",
-    "opensuse",
-    "solus",
-    "manjaro",
-    "pclinuxos",
-    "ZorinOS",
-    "elementaryos",
-    "Xubuntu",
-    "Lubuntu",
-    "UbuntuMATE",
-    "kubuntu",
-    "popos",
-    "bazzite",
-    "nobara",
-    "cachyos",
-    "emmabuntus",
-    "parrot"
-]
+choosables = ["ubuntu", "mint", "opensuse", "solus", "manjaro", "pclinuxos", "ZorinOS", "elementaryos", "Xubuntu", "Lubuntu", "UbuntuMATE", "kubuntu", "popos", "bazzite", "nobara", "cachyos", "emmabuntus", "parrot"]
 how = "positive"
-
-
-
 
 [assignment.console-facette-software-admin-answer-console]
 facettes = ["software-admin-answer-console"]
 choosables = [
-    "ubuntu",
-    "elementaryos",
-    "Xubuntu",
-    "Lubuntu",
-    "UbuntuMATE",
-    "kubuntu",
-    "popos",
+  "ubuntu",
+  "elementaryos",
+  "Xubuntu",
+  "Lubuntu",
+  "UbuntuMATE",
+  "kubuntu",
+  "popos",
 ]
 how = "neutral"
-
-
-
 
 [assignment.administration-shell-facette-software-admin-answer-console]
 facettes = ["software-admin-answer-console"]
 choosables = [
-    "debian",
-    "tails",
-    "devuan",
-    "arch",
-    "rocky",
-    "rhel",
-    "MXLinux",
-    "Fedora",
-    "Gentoo",
-    "Knoppix",
-    "CruxLinux",
-    "qubesos",
-    "nixOS",
-    "void",
-    "artix",
+  "debian",
+  "tails",
+  "devuan",
+  "arch",
+  "rocky",
+  "rhel",
+  "MXLinux",
+  "Fedora",
+  "Gentoo",
+  "Knoppix",
+  "CruxLinux",
+  "qubesos",
+  "nixOS",
+  "void",
+  "artix",
 ]
 how = "positive"
 
 [assignment.stable-updates-facette-prefer-stable]
 facettes = ["prefer-stable"]
-choosables = [
-    "ubuntu",
-    "debian",
-    "tails",
-    "devuan",
-    "mint",
-    "opensuse",
-    "rocky",
-    "rhel",
-    "MXLinux",
-    "Knoppix",
-    "ZorinOS",
-    "elementaryos",
-    "nixOS",
-    "Xubuntu",
-    "Lubuntu",
-    "UbuntuMATE",
-    "kubuntu",
-    "popos",
-    "deepin",
-    "emmabuntus",
-    "parrot"
-]
+choosables = ["ubuntu", "debian", "tails", "devuan", "mint", "opensuse", "rocky", "rhel", "MXLinux", "Knoppix", "ZorinOS", "elementaryos", "nixOS", "Xubuntu", "Lubuntu", "UbuntuMATE", "kubuntu", "popos", "deepin", "emmabuntus", "parrot"]
 how = "positive"
-
-
-
-
-
-
 
 [assignment.runs-in-isolation-facette-privacy-isolation-usage]
 facettes = ["privacy-isolation-usage"]
 choosables = ["qubesos"]
 how = "positive"
 
-
-
-
 [assignment.knoppix-adriane-facette-impaired-view-usage]
 facettes = ["impaired-view-usage"]
 choosables = ["Knoppix"]
 how = "positive"
 
-
 [assignment.a11y-packages-included]
 facettes = ["impaired-view-usage"]
 choosables = ["emmabuntus"]
 how = "positive"
-sources = [
-    "emmabuntus;https://emmabuntus.org/accessibilite/"
-]
-
-
-
+sources = ["emmabuntus;https://emmabuntus.org/accessibilite/"]
 
 [assignment.has-software-for-blind-facette-impaired-view-usage]
 facettes = ["impaired-view-usage"]
-choosables = [
-    "ubuntu",
-    "debian",
-    "devuan",
-    "arch",
-    "mint",
-    "opensuse",
-    "solus",
-    "manjaro",
-    "pclinuxos",
-    "rocky",
-    "rhel",
-    "MXLinux",
-    "Fedora",
-    "Gentoo",
-    "CruxLinux",
-    "ZorinOS",
-    "elementaryos",
-    "qubesos",
-    "nixOS",
-    "Xubuntu",
-    "Lubuntu",
-    "UbuntuMATE",
-    "void",
-    "artix",
-    "popos",
-    "emmabuntus",
-    "parrot"
-]
+choosables = ["ubuntu", "debian", "devuan", "arch", "mint", "opensuse", "solus", "manjaro", "pclinuxos", "rocky", "rhel", "MXLinux", "Fedora", "Gentoo", "CruxLinux", "ZorinOS", "elementaryos", "qubesos", "nixOS", "Xubuntu", "Lubuntu", "UbuntuMATE", "void", "artix", "popos", "emmabuntus", "parrot"]
 how = "positive"
-
-
-
 
 [assignment.has-live-mode-facette-live-mode-usage]
 facettes = ["live-mode-usage"]
-choosables = [
-    "ubuntu",
-    "devuan",
-    "mint",
-    "opensuse",
-    "solus",
-    "manjaro",
-    "pclinuxos",
-    "Fedora",
-    "Knoppix",
-    "ZorinOS",
-    "elementaryos",
-    "qubesos",
-    "Xubuntu",
-    "Lubuntu",
-    "UbuntuMATE",
-    "void",
-    "popos",
-    "deepin",
-    "bazzite",
-    "parrot"
-]
+choosables = ["ubuntu", "devuan", "mint", "opensuse", "solus", "manjaro", "pclinuxos", "Fedora", "Knoppix", "ZorinOS", "elementaryos", "qubesos", "Xubuntu", "Lubuntu", "UbuntuMATE", "void", "popos", "deepin", "bazzite", "parrot"]
 how = "positive"
-
-
-
-
-
-
 
 [assignment.general-remark-additional-eula-facette-privacy-no-connections-unless-wanted]
 facettes = ["privacy-no-connections-unless-wanted"]
 choosables = ["deepin"]
 how = "neutral"
 
-
-
-
 [assignment.general-remark-additional-eula-facette-okay-when-working]
 facettes = ["okay-when-working"]
 choosables = ["ubuntu", "deepin"]
 how = "neutral"
 
-
-
-
-
 [behaviour.software-admin-answer-console-0]
 subjects = ["software-admin-answer-console"]
 objects = ["beginner-usage", "no-linux-contact"]
 
-
 [behaviour.software-admin-answer-console-1]
 subjects = ["software-admin-answer-console"]
 objects = ["beginner-usage", "no-linux-contact"]
-
 
 [behaviour.privacy-isolation-usage-0]
 subjects = ["privacy-isolation-usage"]

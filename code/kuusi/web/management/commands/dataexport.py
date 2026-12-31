@@ -1,6 +1,6 @@
 """
 distrochooser
-Copyright (C) 2014-2026 Christoph Müller <distrochooser@chmr.eu>
+Copyright (C) 2014-2027 Christoph Müller <distrochooser@chmr.eu>
 
 This program is free software: you can redistribute it and/or modify
 it under the terms of the GNU Affero General Public License as published by
@@ -39,6 +39,7 @@ from django.db.models import Sum
 from urllib.parse import urlparse
 from tld import get_tld
 from user_agents import parse
+from json import dumps
 
 
 class Command(BaseCommand):
@@ -250,7 +251,6 @@ class Command(BaseCommand):
                 # If a "Other" column was collected, append it
                 if "Other" not in columns:
                     columns.append("Other")
-
         for month_str, month_results in haystack.items():
             other_count = 0
             key: str
@@ -261,19 +261,19 @@ class Command(BaseCommand):
                 else:
                     other_count += value
             haystack[month_str]["Other"] = other_count
-        content = "month;" + ";".join(columns) + "\n"
+        results = {}
+
         for month, key_stats in haystack.items():
-            row = [month]
+            results[month] = {}
             for column in columns:
-                appened = False
+                results[month][column] = 0
                 for key, count in key_stats.items():
                     if column == key:
-                        row.append(str(count))
-                        appened = True
+                        results[month][column] = count
                         break
-                if not appened:
-                    row.append("0")
-            content += ";".join(row) + "\n"
+
+        return dumps(results)
+
         return content
 
     def generate_unique_backlinks_csv(self, only_ack: bool):

@@ -1,6 +1,6 @@
 """
 distrochooser
-Copyright (C) 2014-2026 Christoph Müller <distrochooser@chmr.eu>
+Copyright (C) 2014-2027 Christoph Müller <distrochooser@chmr.eu>
 
 This program is free software: you can redistribute it and/or modify
 it under the terms of the GNU Affero General Public License as published by
@@ -31,12 +31,22 @@ register = template.Library()
 def _i18n_get_value(language_code: str, key: str):
     value = None
     needle = None
-    default_value =  None
+    default_value = None
     if language_code == "favicon":
         return {"value": "", "needle": needle, "is_missing": True}
     if not str:
         raise Exception("Key is required")
-    default_value = TRANSLATIONS[DEFAULT_LANGUAGE_CODE][needle]  if needle in TRANSLATIONS[DEFAULT_LANGUAGE_CODE] and TRANSLATIONS[DEFAULT_LANGUAGE_CODE][needle] is not None else needle
-    value = TRANSLATIONS[language_code][needle] if needle in TRANSLATIONS[language_code] and TRANSLATIONS[language_code][needle] is not None else needle
+    default_value = (
+        TRANSLATIONS[DEFAULT_LANGUAGE_CODE][needle]
+        if needle in TRANSLATIONS[DEFAULT_LANGUAGE_CODE]
+        and TRANSLATIONS[DEFAULT_LANGUAGE_CODE][needle] is not None
+        else needle
+    )
+    value = (
+        TRANSLATIONS[language_code][needle]
+        if needle in TRANSLATIONS[language_code]
+        and TRANSLATIONS[language_code][needle] is not None
+        else needle
+    )
     is_missing = language_code != DEFAULT_LANGUAGE_CODE and default_value == value
     return {"value": value, "needle": needle, "is_missing": is_missing}

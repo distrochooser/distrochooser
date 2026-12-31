@@ -1,16 +1,16 @@
 # distrochooser
-# Copyright (C) 2014-2026 Christoph Müller <distrochooser@chmr.eu>
-# 
+# Copyright (C) 2014-2027 Christoph Müller <distrochooser@chmr.eu>
+#
 # This program is free software: you can redistribute it and/or modify
 # it under the terms of the GNU Affero General Public License as published by
 # the Free Software Foundation, either version 3 of the License, or
 # (at your option) any later version.
-# 
+#
 # This program is distributed in the hope that it will be useful,
 # but WITHOUT ANY WARRANTY; without even the implied warranty of
 # MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
 # GNU Affero General Public License for more details.
-# 
+#
 # You should have received a copy of the GNU Affero General Public License
 # along with this program.  If not, see <http://www.gnu.org/licenses/>.
 
@@ -18,204 +18,186 @@
 
 # FIXME: Assumption All
 [[meta]]
-choosable="ubuntu"
+choosable = "ubuntu"
 meta_name = "languages"
 meta_value = "__all__"
 
 # We orient here on the approach
 # of the Wikipedia page
-# which uses the installer languages 
+# which uses the installer languages
 # https://en.wikipedia.org/wiki/Debian#cite_note-4
 [[meta]]
-choosable="debian"
+choosable = "debian"
 meta_name = "languages"
 meta_value = "de,el,en,es,fi,fr,he,it,ja,nl,pl,pt,ru,sl,sv,th,tr,vi,zh-hans,zh-hant"
-meta_source = [
-    "https://d-i.debian.org/doc/languages.html"
-]
+meta_source = ["https://d-i.debian.org/doc/languages.html"]
 
 # Even as there might be a "more", I will stick to available information here
 [[meta]]
-choosable="tails"
+choosable = "tails"
 meta_name = "languages"
 meta_value = "en,fr,de,id,pt,ru,zh-hans,tr,es"
-meta_source  = [
-    "https://tails.net/doc/about/features/#index6h1",
-    "https://tails.net/contribute/how/translate/"
-]
+meta_source = ["https://tails.net/doc/about/features/#index6h1", "https://tails.net/contribute/how/translate/"]
 
 # Deriving the list of languages from the translation teams
 [[meta]]
-choosable="opensuse"
+choosable = "opensuse"
 meta_name = "languages"
 meta_value = "de,el,en,es,fi,fr,he,id,it,ja,nl,pl,pt,ru,sl,sv,th,tr,vi,zh-hans,zh-hant"
-meta_source  = [
-    "https://en.opensuse.org/openSUSE:Localization_team",
-    "https://doc.opensuse.org/documentation/leap/archive/42.2/startup/html/book.opensuse.startup/cha.inst.html"
-]
+meta_source = ["https://en.opensuse.org/openSUSE:Localization_team", "https://doc.opensuse.org/documentation/leap/archive/42.2/startup/html/book.opensuse.startup/cha.inst.html"]
 
 # FIXME: Assumption like Ubuntu: All
 [[meta]]
-choosable="debian"
+choosable = "debian"
 meta_name = "languages"
 meta_value = "__all__"
-meta_source  = [
-    "https://d-i.debian.org/doc/languages.html"
-]
+meta_source = ["https://d-i.debian.org/doc/languages.html"]
 
 [[meta]]
-choosable="devuan"
+choosable = "devuan"
 meta_name = "languages"
 meta_value = "__all__"
-meta_source  = [
-]
+meta_source = []
 
 # Deriving the list of languages fromt he manuals available
 [[meta]]
-choosable="mxlinux"
+choosable = "mxlinux"
 meta_name = "languages"
 meta_value = "en,nl,de,el,id,es,fr,it,ja,pl,pt,ru,tr,zh-hans"
-meta_source  = [
-    "https://mxlinux.org/manuals/"
-]
+meta_source = ["https://mxlinux.org/manuals/"]
 
 # Building blocks distro's are mapped with all here
 # Arch's Language support depends highly on what the user installs
 [[meta]]
-choosable="arch"
+choosable = "arch"
 meta_name = "languages"
 meta_value = "__all__"
-meta_source  = [
-    "https://mxlinux.org/manuals/"
-]
+meta_source = ["https://mxlinux.org/manuals/"]
 
 [[meta]]
-choosable="gentoo"
-meta_name = "languages"
-meta_value = "__all__"
-
-[[meta]]
-choosable="nixos"
+choosable = "gentoo"
 meta_name = "languages"
 meta_value = "__all__"
 
 [[meta]]
-choosable="artix"
+choosable = "nixos"
+meta_name = "languages"
+meta_value = "__all__"
+
+[[meta]]
+choosable = "artix"
 meta_name = "languages"
 meta_value = "__all__"
 
 # Below mapped choosables are in doubt mapped with __all__ unless something else is known
 
-
 [[meta]]
-choosable="mint"
+choosable = "mint"
 meta_name = "languages"
 meta_value = "__all__"
 
 [[meta]]
-choosable="manjaro"
+choosable = "manjaro"
 meta_name = "languages"
 meta_value = "__all__"
 
 [[meta]]
-choosable="solus"
+choosable = "solus"
 meta_name = "languages"
 meta_value = "__all__"
 
 [[meta]]
-choosable="pclinuxos"
+choosable = "pclinuxos"
 meta_name = "languages"
 meta_value = "__all__"
 
 [[meta]]
-choosable="rocky"
+choosable = "rocky"
 meta_name = "languages"
 meta_value = "__all__"
 
 [[meta]]
-choosable="rhel"
+choosable = "rhel"
 meta_name = "languages"
 meta_value = "__all__"
 
 [[meta]]
-choosable="fedora"
+choosable = "fedora"
 meta_name = "languages"
 meta_value = "__all__"
 
 [[meta]]
-choosable="knoppix"
+choosable = "knoppix"
 meta_name = "languages"
 meta_value = "__all__"
 
 [[meta]]
-choosable="cruxlinux"
+choosable = "cruxlinux"
 meta_name = "languages"
 meta_value = "__all__"
 
 [[meta]]
-choosable="zorinos"
+choosable = "zorinos"
 meta_name = "languages"
 meta_value = "__all__"
 
 [[meta]]
-choosable="elementaryos"
+choosable = "elementaryos"
 meta_name = "languages"
 meta_value = "__all__"
 
 [[meta]]
-choosable="qubesos"
+choosable = "qubesos"
 meta_name = "languages"
 meta_value = "__all__"
 
 [[meta]]
-choosable="qubesos"
+choosable = "qubesos"
 meta_name = "languages"
 meta_value = "__all__"
 
 [[meta]]
-choosable="xubuntu"
+choosable = "xubuntu"
 meta_name = "languages"
 meta_value = "__all__"
 
 [[meta]]
-choosable="xubuntu"
+choosable = "xubuntu"
 meta_name = "languages"
 meta_value = "__all__"
 
 [[meta]]
-choosable="lubuntu"
+choosable = "lubuntu"
 meta_name = "languages"
 meta_value = "__all__"
 
 [[meta]]
-choosable="ubuntumate"
+choosable = "ubuntumate"
 meta_name = "languages"
 meta_value = "__all__"
 
 [[meta]]
-choosable="void"
+choosable = "void"
 meta_name = "languages"
 meta_value = "__all__"
-meta_source = [
-    "https://docs.voidlinux.org/config/locales.html"
-]
+meta_source = ["https://docs.voidlinux.org/config/locales.html"]
 
 [[meta]]
-choosable="kubuntu"
-meta_name = "languages"
-meta_value = "__all__"
-
-[[meta]]
-choosable="popos"
+choosable = "kubuntu"
 meta_name = "languages"
 meta_value = "__all__"
 
 [[meta]]
-choosable="parrot"
+choosable = "popos"
 meta_name = "languages"
 meta_value = "__all__"
 
 [[meta]]
-choosable="deepin"
+choosable = "parrot"
+meta_name = "languages"
+meta_value = "__all__"
+
+[[meta]]
+choosable = "deepin"
 meta_name = "languages"
 meta_value = "__all__"

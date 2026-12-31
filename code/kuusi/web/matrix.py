@@ -1,6 +1,6 @@
 """
 distrochooser
-Copyright (C) 2014-2026 Christoph Müller <distrochooser@chmr.eu>
+Copyright (C) 2014-2027 Christoph Müller <distrochooser@chmr.eu>
 
 This program is free software: you can redistribute it and/or modify
 it under the terms of the GNU Affero General Public License as published by
@@ -19,6 +19,7 @@ along with this program.  If not, see <http://www.gnu.org/licenses/>.
 from pathlib import Path, PurePath
 from re import finditer, Match
 
+
 def get_matrix_content(file_path: str) -> str:
     """
     Return the TOML contents as a string, includes resolved.
@@ -26,7 +27,6 @@ def get_matrix_content(file_path: str) -> str:
     content = open(file_path, "r").read()
     path_file = Path(file_path)
     folder_path = path_file.parent.resolve()
-
 
     matches = finditer(r"#include\s{1,}([^\n]+)", content)
 

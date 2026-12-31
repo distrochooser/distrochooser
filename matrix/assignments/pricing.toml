@@ -1,60 +1,22 @@
 # distrochooser
-# Copyright (C) 2014-2026 Christoph Müller <distrochooser@chmr.eu>
-# 
+# Copyright (C) 2014-2027 Christoph Müller <distrochooser@chmr.eu>
+#
 # This program is free software: you can redistribute it and/or modify
 # it under the terms of the GNU Affero General Public License as published by
 # the Free Software Foundation, either version 3 of the License, or
 # (at your option) any later version.
-# 
+#
 # This program is distributed in the hope that it will be useful,
 # but WITHOUT ANY WARRANTY; without even the implied warranty of
 # MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
 # GNU Affero General Public License for more details.
-# 
+#
 # You should have received a copy of the GNU Affero General Public License
 # along with this program.  If not, see <http://www.gnu.org/licenses/>.
 
-
-
-
 [assignment.without-fee-facette-pricing-free]
 facettes = ["pricing-free"]
-choosables = [
-    "ubuntu",
-    "debian",
-    "tails",
-    "devuan",
-    "arch",
-    "mint",
-    "opensuse",
-    "solus",
-    "manjaro",
-    "pclinuxos",
-    "rocky",
-    "MXLinux",
-    "Fedora",
-    "Gentoo",
-    "Knoppix",
-    "CruxLinux",
-    "ZorinOS",
-    "elementaryos",
-    "qubesos",
-    "nixOS",
-    "Xubuntu",
-    "Lubuntu",
-    "UbuntuMATE",
-    "void",
-    "artix",
-    "kubuntu",
-    "popos",
-    "deepin",
-    "bazzite",
-    "nobara",
-    "cachyos",
-    "emmabuntus",
-    "parrot",
-    "slackware"
-]
+choosables = ["ubuntu", "debian", "tails", "devuan", "arch", "mint", "opensuse", "solus", "manjaro", "pclinuxos", "rocky", "MXLinux", "Fedora", "Gentoo", "Knoppix", "CruxLinux", "ZorinOS", "elementaryos", "qubesos", "nixOS", "Xubuntu", "Lubuntu", "UbuntuMATE", "void", "artix", "kubuntu", "popos", "deepin", "bazzite", "nobara", "cachyos", "emmabuntus", "parrot", "slackware"]
 how = "positive"
 
 [assignment.requires-payment-facette-pricing-free]
@@ -66,38 +28,28 @@ how = "blocking"
 facettes = ["paid-support-ok"]
 choosables = ["zorinos"]
 how = "positive"
-sources = [
-    "zorinos;https://zorin.com/os/pro/"
-]
+sources = ["zorinos;https://zorin.com/os/pro/"]
 
 [assignment.elementary-os-pay-what-you-can]
 facettes = ["paid-support-ok"]
 choosables = ["elementaryos"]
 how = "positive"
-sources = [
-    "elementaryos;https://elementary.io/"
-]
+sources = ["elementaryos;https://elementary.io/"]
 
 [assignment.ubuntu-pro]
 facettes = ["paid-support-ok"]
 choosables = ["ubuntu"]
 how = "positive"
-sources = [
-    "ubuntu;https://ubuntu.com/pricing/pro"
-]
+sources = ["ubuntu;https://ubuntu.com/pricing/pro"]
 
 [assignment.suse-enterprise]
 facettes = ["paid-support-ok"]
 choosables = ["opensuse"]
 how = "positive"
-sources = [
-    "opensuse;https://www.suse.com/shop/desktop/" 
-]
+sources = ["opensuse;https://www.suse.com/shop/desktop/"]
 
 [assignment.rhel-pricing]
 facettes = ["paid-support-ok"]
 choosables = ["rhel"]
 how = "positive"
-sources = [
-    "rhel;https://www.redhat.com/en/store/linux-platforms" 
-]
+sources = ["rhel;https://www.redhat.com/en/store/linux-platforms"]

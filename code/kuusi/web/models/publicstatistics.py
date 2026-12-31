@@ -1,6 +1,6 @@
 """
 distrochooser
-Copyright (C) 2014-2026 Christoph Müller <distrochooser@chmr.eu>
+Copyright (C) 2014-2027 Christoph Müller <distrochooser@chmr.eu>
 
 This program is free software: you can redistribute it and/or modify
 it under the terms of the GNU Affero General Public License as published by
@@ -18,17 +18,15 @@ along with this program.  If not, see <http://www.gnu.org/licenses/>.
 
 from django.db import models
 
+
 # public stats
 class Stats(models.Model):
     clicks = models.IntegerField(default=0)
     tests = models.IntegerField(default=0)
-    
+
     def get() -> Stats:
         stats = Stats.objects.first()
 
         if not stats:
-            stats = Stats(
-                clicks=0,
-                tests=0
-            )
+            stats = Stats(clicks=0, tests=0)
         return stats

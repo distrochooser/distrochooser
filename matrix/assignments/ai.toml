@@ -1,19 +1,18 @@
 # distrochooser
-# Copyright (C) 2014-2026 Christoph Müller <distrochooser@chmr.eu>
-# 
+# Copyright (C) 2014-2027 Christoph Müller <distrochooser@chmr.eu>
+#
 # This program is free software: you can redistribute it and/or modify
 # it under the terms of the GNU Affero General Public License as published by
 # the Free Software Foundation, either version 3 of the License, or
 # (at your option) any later version.
-# 
+#
 # This program is distributed in the hope that it will be useful,
 # but WITHOUT ANY WARRANTY; without even the implied warranty of
 # MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
 # GNU Affero General Public License for more details.
-# 
+#
 # You should have received a copy of the GNU Affero General Public License
 # along with this program.  If not, see <http://www.gnu.org/licenses/>.
-
 
 # if the user demands that there is no AI used in the distribution
 # this will be interpreted as a blocking issue which
@@ -27,97 +26,60 @@
 
 [assignment.has-ai-policy]
 facettes = ["no-ai"]
-choosables = [
-    "fedora",
-    "deepin"
-]
+choosables = ["fedora", "deepin"]
 how = "blocking"
 sources = [
-    "fedora;https://docs.fedoraproject.org/en-US/council/policy/ai-contribution-policy/",
-    "deepin;https://www.theregister.com/2026/01/23/deepin_25010/",
+  "fedora;https://docs.fedoraproject.org/en-US/council/policy/ai-contribution-policy/",
+  "deepin;https://www.theregister.com/2026/01/23/deepin_25010/",
 ]
 
 [assignment.ubuntu-ai-usage]
 facettes = ["no-ai"]
-choosables = [
-    "ubuntu"
-]
+choosables = ["ubuntu"]
 how = "blocking"
-sources = [
-    "ubuntu;https://ubuntu.com/os/docs/latest/contributing/ai-tools-in-this-project/",
-    "ubuntu;https://discourse.ubuntu.com/t/the-future-of-ai-in-ubuntu/81130"
-]
-
-
+sources = ["ubuntu;https://ubuntu.com/os/docs/latest/contributing/ai-tools-in-this-project/", "ubuntu;https://discourse.ubuntu.com/t/the-future-of-ai-in-ubuntu/81130"]
 
 [assignment.solus-ai-usage]
 facettes = ["no-ai"]
-choosables = [
-    "solus"
-]
+choosables = ["solus"]
 how = "blocking"
-sources = [
-    "solus;https://help.getsol.us/docs/packaging/ai-policy/"
-]
-
+sources = ["solus;https://help.getsol.us/docs/packaging/ai-policy/"]
 
 # The debian project decided on a resolution for responsible AI usage.
 # As the facette "no-ai" explicitly asks for "there is no AI",
 # This will result in a negative match as the project resolution
-# relies on the personal responsibility of the contributor, but not 
+# relies on the personal responsibility of the contributor, but not
 # explicitly forbirds AI usage per se.
 [assignment.debian-ai-usage]
 facettes = ["no-ai"]
-choosables = [
-    "debian"
-]
+choosables = ["debian"]
 how = "negative"
-sources = [
-    "debian;https://www.debian.org/vote/2026/vote_002"
-]
+sources = ["debian;https://www.debian.org/vote/2026/vote_002"]
 
 # Choosables forbidding AI usage
 
 [assignment.has-no-ai-policy]
 facettes = ["no-ai"]
-choosables = [
-    "gentoo",
-    "elementaryos"
-]
+choosables = ["gentoo", "elementaryos"]
 how = "positive"
-sources = [
-    "gentoo;https://wiki.gentoo.org/wiki/Project:Council/AI_policy",
-    "elementaryos;https://docs.elementary.io/contributor-guide/development/generative-ai-policy"
-]
+sources = ["gentoo;https://wiki.gentoo.org/wiki/Project:Council/AI_policy", "elementaryos;https://docs.elementary.io/contributor-guide/development/generative-ai-policy"]
 
 # Void has a AI policy stating "All contributions are expected to be made by humans."
 # Even as they allow translation by AI, I will map this as a positive "no AI" hit.
 [assignment.void-ai-usage]
 facettes = ["no-ai"]
-choosables = [
-    "void"
-]
+choosables = ["void"]
 how = "positive"
-sources = [
-    "void;https://github.com/void-linux/.github/blob/master/CONTRIBUTING.md#ai-usage"
-]
+sources = ["void;https://github.com/void-linux/.github/blob/master/CONTRIBUTING.md#ai-usage"]
 
 [assignment.asahi-ai-usage]
 facettes = ["no-ai"]
-choosables = [
-    "asahi"
-]
+choosables = ["asahi"]
 how = "positive"
-sources = [
-    "asahi;https://asahilinux.org/llm-policy/"
-]
+sources = ["asahi;https://asahilinux.org/llm-policy/"]
 
 [assignment.popos-ai-usage]
 facettes = ["no-ai"]
-choosables = [
-    "popos"
-]
+choosables = ["popos"]
 how = "positive"
-sources = [
-    "popos;https://github.com/pop-os/pop/blob/master/CONTRIBUTING.md#ai-contributions"
-]
+sources = ["popos;https://github.com/pop-os/pop/blob/master/CONTRIBUTING.md#ai-contributions"]

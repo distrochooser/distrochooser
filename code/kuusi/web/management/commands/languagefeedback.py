@@ -1,6 +1,6 @@
 """
 distrochooser
-Copyright (C) 2014-2026 Christoph Müller <distrochooser@chmr.eu>
+Copyright (C) 2014-2027 Christoph Müller <distrochooser@chmr.eu>
 
 This program is free software: you can redistribute it and/or modify
 it under the terms of the GNU Affero General Public License as published by
@@ -38,7 +38,7 @@ class Command(BaseCommand):
         parser.add_argument("--clear", action="store_true", default=False)
         parser.add_argument("--persist", action="store_true", default=False)
 
-    def update_locale_files(lang_code: str, lang_key: str, lang_value:str ): # type: ignore
+    def update_locale_files(lang_code: str, lang_key: str, lang_value: str):  # type: ignore
         lang_code = lang_code.strip()
         lang_key = lang_key.strip()
         lang_value = lang_value.strip()
@@ -48,9 +48,7 @@ class Command(BaseCommand):
         was_found = False
         for file in files:
             needs_update = False
-            if file.endswith("json") and file.endswith(
-                f"-{lang_code}.json"
-            ):
+            if file.endswith("json") and file.endswith(f"-{lang_code}.json"):
                 old_data = {}
                 json_path = join(target_path, file)
                 if exists(json_path):
@@ -67,7 +65,9 @@ class Command(BaseCommand):
 
         if not was_found:
             # Create and update the additional-<lang code>.json if needed
-            print(f"The value {lang_key} was not found. Putting it into additional json file")
+            print(
+                f"The value {lang_key} was not found. Putting it into additional json file"
+            )
             old_data = {}
             json_path = join(target_path, f"additional-{lang_code}.json")
             if exists(json_path):
@@ -77,8 +77,6 @@ class Command(BaseCommand):
             print(f"File {json_path} will be updated")
             with open(json_path, "w") as file:
                 file.write(dumps(old_data, ensure_ascii=False))
-            
-
 
     def handle(self, *args, **options):
         lang_code = options["lang_code"]
@@ -111,7 +109,5 @@ class Command(BaseCommand):
         if to_persist is not None:
             for element in data:
                 if element.is_approved:
-                    Command.update_locale_files(lang_code, element.language_key, element.value) # type: ignore
+                    Command.update_locale_files(lang_code, element.language_key, element.value)  # type: ignore
                     element.delete()
-
-

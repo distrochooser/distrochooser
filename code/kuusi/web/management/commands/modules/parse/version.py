@@ -1,6 +1,6 @@
 """
 distrochooser
-Copyright (C) 2014-2026 Christoph Müller <distrochooser@chmr.eu>
+Copyright (C) 2014-2027 Christoph Müller <distrochooser@chmr.eu>
 
 This program is free software: you can redistribute it and/or modify
 it under the terms of the GNU Affero General Public License as published by
@@ -20,7 +20,8 @@ from typing import Dict, List, Callable, Any
 from web.models import SessionVersion
 from logging import getLogger
 
-logger = getLogger('command')
+logger = getLogger("command")
+
 
 def create_version(_: Callable, haystack: Dict) -> List[SessionVersion]:
     """
@@ -34,13 +35,11 @@ def create_version(_: Callable, haystack: Dict) -> List[SessionVersion]:
         )
         if with_same_catalogue_id.count() == 0:
             new_version = SessionVersion(
-                catalogue_id = catalogue_id,
-                description = f"{catalogue_id}-description"
+                catalogue_id=catalogue_id, description=f"{catalogue_id}-description"
             )
             new_version.save()
             results.append(new_version)
         else:
             results.append(with_same_catalogue_id)
-    
+
     return results
-    

@@ -1,16 +1,16 @@
 # distrochooser
-# Copyright (C) 2014-2026 Christoph Müller <distrochooser@chmr.eu>
-# 
+# Copyright (C) 2014-2027 Christoph Müller <distrochooser@chmr.eu>
+#
 # This program is free software: you can redistribute it and/or modify
 # it under the terms of the GNU Affero General Public License as published by
 # the Free Software Foundation, either version 3 of the License, or
 # (at your option) any later version.
-# 
+#
 # This program is distributed in the hope that it will be useful,
 # but WITHOUT ANY WARRANTY; without even the implied warranty of
 # MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
 # GNU Affero General Public License for more details.
-# 
+#
 # You should have received a copy of the GNU Affero General Public License
 # along with this program.  If not, see <http://www.gnu.org/licenses/>.
 
@@ -18,32 +18,142 @@
 
 # Welcome Page
 
-
 [page.welcome-page]
-index=1
+index = 1
 can_be_marked = false
 next_page = "version-page"
 hide_text = true
 hide_help = true
 icon = "ion:arrow-forward-circle-outline"
+
+[page.version-page]
+index = 2
+icon = "ion:git-branch"
+can_be_marked = false
+next_page = "scenario-page"
+
+[page.scenario-page]
+index = 3
+next_page = "pc-knowledge-page"
+hide_help = true
+icon = "ion:stats-chart"
+
+[page.pc-knowledge-page]
+index = 4
+next_page = "linux-knowledge-page"
+hide_help = true
+icon = "ion:monitor"
+
+[page.linux-knowledge-page]
+index = 5
+next_page = "installation-page"
+hide_help = true
+icon = "ion:ios-list"
+
+[page.installation-guiding-page]
+index = 6
+next_page = "installation-presets-page"
+hide_help = true
+icon = "ion:download"
+
+[page.installation-presets-page]
+index = 7
+next_page = "personal-requirements-page"
+hide_help = true
+icon = "ion:ios-list"
+
+[page.personal-requirements-page]
+index = 8
+next_page = "help-page"
+not_in_versions = ["simplified"]
+icon = "ion:extension-puzzle"
+
+# selects use the syntax select.<field ID>.<server side selection function>.
+
+[page.help-page]
+index = 9
+next_page = "ux-page"
+hide_help = true
+icon = "ion:md-help-circle"
+
+[page.ux-page]
+index = 10
+next_page = "pricing-page"
+hide_help = true
+icon = "ion:logo-windows"
+
+[page.pricing-page]
+index = 11
+next_page = "scope-page"
+not_in_versions = ["simplified"]
+hide_help = true
+icon = "ion:ios-cart"
+
+[page.scope-page]
+index = 12
+hide_help = true
+next_page = "ideology-page"
+icon = "ion:checkbox-sharp"
+
+[page.ideology-page]
+index = 13
+next_page = "privacy-page"
+not_in_versions = ["simplified"]
+icon = "ion:md-globe"
+
+[page.privacy-page]
+index = 14
+hide_help = true
+next_page = "administration-page"
+icon = "ion:shield-checkmark-sharp"
+
+[page.administration-page]
+index = 15
+next_page = "advanced-administration-page"
+hide_help = true
+icon = "ion:settings-outline"
+
+[page.advanced-administration-page]
+index = 16
+icon = "ion:ios-settings-strong"
+next_page = "init-page"
+hide_help = true
+not_in_versions = ["simplified"]
+
+[page.init-page]
+index = 17
+icon = "ion:rocket-outline"
+next_page = "updates-page"
+not_in_versions = ["simplified"]
+hide_help = true
+
+[page.updates-page]
+index = 18
+next_page = "result-page"
+hide_help = false
+not_in_versions = ["simplified"]
+icon = "ion:md-cloud-download"
+
+[page.result-page]
+index = 19
+hide_help = true
+hide_text = true
+can_be_marked = false
+icon = "ion:ios-arrow-dropright-circle"
+
 [widget.html.welcome-page-widget-name]
 template = "welcomeHTML"
 pages = ["welcome-page"]
+
+[widget.html.result-page-language-list]
+template = "languageHTML"
+row = 3
+pages = ["result-page"]
 
 [widget.oldversion.welcome-page-old-version]
 pages = ["welcome-page"]
 
 # Version page
-
-
-
-
-
-[page.version-page]
-index=2
-icon = "ion:git-branch"
-can_be_marked = false
-next_page = "scenario-page"
 
 [widget.version.version-page-widget-name]
 pages = ["version-page"]
@@ -53,21 +163,53 @@ pages = ["version-page"]
 
 [widget.metafilter.ux-meta-filter]
 structure = [
-   [
-      "checkbox.must_match_language.filter_must_match_language",
-   ],
+  [
+    "checkbox.must_match_language.filter_must_match_language",
+  ],
 ]
 pages = ["version-page"]
 
 # Scenario page
 
+[widget.metafilter.personal-requirements-page]
+structure = [
+  [
+    "number.distro_age.filter_number_gt",
+  ],
+  [
+    "select.operational_center.filter_countries.countries",
+  ],
+]
+pages = ["personal-requirements-page"]
 
+# help page
 
-[page.scenario-page]
-index=3
-next_page = "pc-knowledge-page"
-hide_help = true
-icon = "ion:stats-chart"
+[widget.metafilter.package_manager-selection]
+structure = [
+  [
+    "select.package_manager.filter_package_manager.package_manager",
+  ],
+]
+not_in_versions = ["simplified"]
+pages = ["administration-page"]
+
+[widget.metafilter.arch-selection]
+structure = [
+  [
+    "select.archs.filter_archs.archs",
+  ],
+]
+pages = ["advanced-administration-page"]
+
+[widget.metafilter.major-update-interval]
+structure = [
+  [
+    "singleSelect.major_update_interval.filter_by_update_interval.major_update_interval",
+  ],
+]
+pages = ["updates-page"]
+
+# Results
 
 [widget.selection.scenario-page-widget-name]
 topic = "scenario"
@@ -75,101 +217,21 @@ pages = ["scenario-page"]
 
 # PC knowledge page
 
-
-
-[page.pc-knowledge-page]
-index=4
-next_page = "linux-knowledge-page"
-hide_help = true
-icon = "ion:monitor"
-
-[widget.radio.pc-knowledge-page-widget-name]
-topic = "pc-knowledge"
-pages = ["pc-knowledge-page"]
-
-# Linux knowledge page
-
-
-
-[page.linux-knowledge-page]
-index=5
-next_page = "installation-page"
-hide_help = true
-icon = "ion:ios-list"
-
-[widget.radio.linux-knowledge-page-widget-name]
-topic = "linux-knowledge"
-pages = ["linux-knowledge-page"]
-
-
-[page.installation-guiding-page]
-index=6
-next_page = "installation-presets-page"
-hide_help = true
-icon = "ion:download"
 [widget.selection.guiding-page-widget-name]
 topic = "guiding"
 pages = ["installation-guiding-page"]
-
-[page.installation-presets-page]
-index=7
-next_page = "personal-requirements-page"
-hide_help = true
-icon = "ion:ios-list"
 
 [widget.selection.installation-page-widget-name]
 topic = "presets"
 pages = ["installation-presets-page"]
 
-
 # Personal requirement page
-
-
-
-
-
-[page.personal-requirements-page]
-index=8
-next_page = "help-page"
-not_in_versions = ["simplified"]
-icon = "ion:extension-puzzle"
-
-# selects use the syntax select.<field ID>.<server side selection function>.
-
-[widget.metafilter.personal-requirements-page]
-structure = [
-   [
-      "number.distro_age.filter_number_gt",
-   ],
-   [
-      "select.operational_center.filter_countries.countries",
-   ],
-]
-pages = ["personal-requirements-page"]
-
-# help page
-
-
-
-[page.help-page]
-index=9
-next_page = "ux-page"
-hide_help = true
-icon = "ion:md-help-circle"
 
 [widget.selection.help-page-widget-name]
 topic = "help"
 pages = ["help-page"]
 
 # UX Page
-
-
-
-[page.ux-page]
-index=10
-next_page = "pricing-page"
-hide_help = true
-icon = "ion:logo-windows"
 
 [widget.selection.ux-windows-like-widget]
 topic = "ux-windows-like"
@@ -179,17 +241,7 @@ pages = ["ux-page"]
 topic = "ux-others"
 pages = ["ux-page"]
 
-
 # Pricing page
-
-
-
-[page.pricing-page]
-index=11
-next_page = "scope-page"
-not_in_versions = ["simplified"]
-hide_help = true
-icon = "ion:ios-cart"
 
 [widget.selection.pricing-page-widget-name]
 topic = "pricing"
@@ -197,29 +249,11 @@ pages = ["pricing-page"]
 
 # Scope
 
-
-
-[page.scope-page]
-index=12
-hide_help = true
-next_page = "ideology-page"
-icon = "ion:checkbox-sharp"
-
 [widget.selection.scope-page-widget-name]
 topic = "scope"
 pages = ["scope-page"]
 
 # Ideology
-
-
-
-
-
-[page.ideology-page]
-index=13
-next_page = "privacy-page"
-not_in_versions = ["simplified"]
-icon = "ion:md-globe"
 
 [widget.selection.ideology-page-widget-name]
 topic = "ideology"
@@ -228,106 +262,41 @@ pages = ["ideology-page"]
 
 # Privacy
 
-
-
-[page.privacy-page]
-index=14
-hide_help = true
-next_page = "administration-page"
-icon = "ion:shield-checkmark-sharp"
-
 [widget.selection.privacy-page-widget-name]
 topic = "privacy"
 pages = ["privacy-page"]
 
-# Administration 
-
-
-
-[page.administration-page]
-index=15
-next_page = "advanced-administration-page"
-hide_help = true
-icon = "ion:settings-outline"
+# Administration
 
 [widget.selection.administration-page-widget-name]
 topic = "administration"
 pages = ["administration-page"]
-
-[widget.metafilter.package_manager-selection]
-structure = [
-   [
-      "select.package_manager.filter_package_manager.package_manager",
-   ],
-]
-not_in_versions = ["simplified"]
-pages = ["administration-page"]
-
-[page.advanced-administration-page]
-index=16
-icon="ion:ios-settings-strong"
-next_page = "init-page"
-hide_help = true
-not_in_versions = ["simplified"]
 
 [widget.selection.advanced-administration-page-widget-name]
 topic = "advanced-administration"
 pages = ["advanced-administration-page"]
 not_in_versions = ["simplified"]
 
-[widget.metafilter.arch-selection]
-structure = [
-   [
-      "select.archs.filter_archs.archs",
-   ],
-]
-pages = ["advanced-administration-page"]
-
-[page.init-page]
-index=17
-icon="ion:rocket-outline"
-next_page = "updates-page"
-not_in_versions = ["simplified"]
-hide_help = true
-
 [widget.selection.init-widget]
 topic = "init"
 pages = ["init-page"]
 not_in_versions = ["simplified"]
 
-# Updates 
-
-
-
-[page.updates-page]
-index=18
-next_page = "result-page"
-hide_help = false
-not_in_versions = ["simplified"]
-icon = "ion:md-cloud-download"
+# Updates
 
 [widget.selection.updates-page-widget-name]
 topic = "updates"
 pages = ["updates-page"]
 
-[widget.metafilter.major-update-interval]
-structure = [
-   [
-      "singleSelect.major_update_interval.filter_by_update_interval.major_update_interval",
-   ],
-]
-pages = ["updates-page"]
+[widget.radio.pc-knowledge-page-widget-name]
+topic = "pc-knowledge"
+pages = ["pc-knowledge-page"]
 
-# Results
+# Linux knowledge page
 
-
-
-[page.result-page]
-index=19
-hide_help = true
-hide_text = true
-can_be_marked = false
-icon = "ion:ios-arrow-dropright-circle"
+[widget.radio.linux-knowledge-page-widget-name]
+topic = "linux-knowledge"
+pages = ["linux-knowledge-page"]
 
 [widget.share.result-page-widget-name]
 topic = "result"
@@ -336,11 +305,6 @@ pages = ["result-page"]
 [widget.feedback.result-page-feedback-widget]
 topic = "result"
 row = 2
-pages = ["result-page"]
-
-[widget.html.result-page-language-list]
-template = "languageHTML"
-row = 3
 pages = ["result-page"]
 
 [widget.result.result-page-widget-name]
@@ -353,23 +317,4 @@ pages = ["result-page"]
 [widget.navigation.global-nav]
 row = 4
 col = 1
-pages = [
-   "welcome-page",
-   "version-page",
-   "scenario-page",
-   "pc-knowledge-page",
-   "linux-knowledge-page",
-   "installation-guiding-page",
-   "installation-presets-page",
-   "personal-requirements-page",
-   "help-page",
-   "ux-page",
-   "pricing-page",
-   "scope-page",
-   "ideology-page",
-   "updates-page",
-   "administration-page",
-   "advanced-administration-page",
-   "privacy-page",
-   "init-page"
-]
+pages = ["welcome-page", "version-page", "scenario-page", "pc-knowledge-page", "linux-knowledge-page", "installation-guiding-page", "installation-presets-page", "personal-requirements-page", "help-page", "ux-page", "pricing-page", "scope-page", "ideology-page", "updates-page", "administration-page", "advanced-administration-page", "privacy-page", "init-page"]

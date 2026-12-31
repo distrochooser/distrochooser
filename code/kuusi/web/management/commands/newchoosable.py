@@ -1,6 +1,6 @@
 """
 distrochooser
-Copyright (C) 2014-2026 Christoph Müller <distrochooser@chmr.eu>
+Copyright (C) 2014-2027 Christoph Müller <distrochooser@chmr.eu>
 
 This program is free software: you can redistribute it and/or modify
 it under the terms of the GNU Affero General Public License as published by
@@ -19,6 +19,7 @@ along with this program.  If not, see <http://www.gnu.org/licenses/>.
 from django.core.management.base import BaseCommand
 from logging import getLogger
 from web.models import Choosable, ChoosableMeta
+
 logger = getLogger("command")
 
 
@@ -27,8 +28,13 @@ class Command(BaseCommand):
 
     def add_arguments(self, parser):
         parser.add_argument("file_path", type=str)
-        parser.add_argument("--catalogue_id", required=True, type=str, help="catalogue ID of the new choosable")
-    
+        parser.add_argument(
+            "--catalogue_id",
+            required=True,
+            type=str,
+            help="catalogue ID of the new choosable",
+        )
+
     def handle(self, *args, **options):
         file_path = options["file_path"]
 
@@ -50,8 +56,6 @@ class Command(BaseCommand):
 
             meta_data = m.as_toml()
             new_content += meta_data
-        
-        
 
         with open(file_path, "a") as file:
             file.write(new_content)
